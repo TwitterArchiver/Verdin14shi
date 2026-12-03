@@ -1,9 +1,9 @@
 {
-  "name": "Hoshine_yosa🏳️‍⚧️",
+  "name": "Hoshineyosa🏳️‍⚧️🍥",
   "username": "@Verdin14shi",
-  "bio": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号里推）@Hoshineyosa\n偶像是停电前夜",
+  "bio": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
   "location": "胶东半岛",
-  "link": "",
+  "link": "http://yosasky.com",
   "avatar": "avatar/avatar.jpg",
   "banner": "avatar/1500x500.jpg",
   "pinned": "",
@@ -11,8 +11,13 @@
   "bio_entities": {
     "mentions": [
       {
-        "end": 135,
-        "start": 123,
+        "end": 103,
+        "start": 87,
+        "username": "amber_medusozoa"
+      },
+      {
+        "end": 126,
+        "start": 114,
         "username": "Hoshineyosa"
       }
     ]
