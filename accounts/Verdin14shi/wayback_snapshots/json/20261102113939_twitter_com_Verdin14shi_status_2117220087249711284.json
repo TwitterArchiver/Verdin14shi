@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117209217404973164",
+    "created_at": "2026-11-02T11:39:39.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T12:39:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117220087249711284"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2056547558462480384",
+          "start": 0,
+          "username": "Aliestria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117220087249711284",
+    "in_reply_to_user_id": "2056547558462480384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117209217404973164",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aliestria 6块钱十八个月"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2117207875940753408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHVWIEboAAPgaA.jpg",
+        "width": 1253
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117209217404973164",
+        "created_at": "2026-11-02T11:39:39.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:39:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117220087249711284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2056547558462480384",
+              "start": 0,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117220087249711284",
+        "in_reply_to_user_id": "2056547558462480384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117209217404973164",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aliestria 6块钱十八个月"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117207875940753408"
+          ]
+        },
+        "author_id": "2056547558462480384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2117209217404973164",
+        "created_at": "2026-11-02T10:56:27.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T11:56:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117209217404973164"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mLNWQ6iL0Y",
+              "end": 83,
+              "expanded_url": "https://x.com/Aliestria/status/2117209217404973164/photo/1",
+              "media_key": "3_2117207875940753408",
+              "start": 60,
+              "url": "https://t.co/mLNWQ6iL0Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117209217404973164",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117207875940753408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 59,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Google AI家庭组成员招人啦，目前还有四个名额，可以一直用到明年8月份，付款资料需要是美国地区，有意向可以私聊~ https://t.co/mLNWQ6iL0Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2117220087249711284",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 806,
+          "following_count": 721,
+          "like_count": 3274,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 2540
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-19T01:28:57.000Z",
+        "description": "利兹小姐｜没落贵族｜INFJ｜钱性恋｜素食者🌱\n​践行新教伦理✝️与资本主义精神的理性利己主义者\n古典右翼｜秩序保守派｜☭⃠｜女性本位♀｜精英主义\n法兰西金百合正统派⚜️，笃信基因优选与自然等级秩序\nIn form of lies, bearing the soul of truth./分身: @Aliesmaria",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 148,
+                "username": "Aliesmaria"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Aliestria",
+                "end": 23,
+                "expanded_url": "http://t.me/Aliestria",
+                "start": 0,
+                "url": "https://t.co/UTWrj83veE"
+              }
+            ]
+          }
+        },
+        "id": "2056547558462480384",
+        "is_identity_verified": true,
+        "location": "炼狱山",
+        "most_recent_tweet_id": "2117209217404973164",
+        "name": "𝑨𝒍𝒊𝒆𝒔",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056547558462480384/1790674271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116074224750350336/N2t4NV0D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1518,
+          "following_count": 1305,
+          "like_count": 1490,
+          "listed_count": 2,
+          "media_count": 78,
+          "tweet_count": 1201
+        },
+        "url": "https://t.co/UTWrj83veE",
+        "username": "Aliestria",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

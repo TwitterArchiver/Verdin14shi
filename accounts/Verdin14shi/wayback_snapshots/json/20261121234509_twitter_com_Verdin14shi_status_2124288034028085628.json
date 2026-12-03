@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124288034028085628",
+    "created_at": "2026-11-21T23:45:09.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T00:45:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124288034028085628"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mtfxynmtf/stat…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/mtfxynmtf/status/2124163142527955330",
+          "start": 69,
+          "url": "https://t.co/isOGwWM5o2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124288034028085628",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124163142527955330",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跨圈的各位还是有点政治敏感度比较好吧，也不是说独善其身，国内不是国外，不能明目张胆的搞这些……抗议也不会有用的，最好方法就是赶快移民跑路 https://t.co/isOGwWM5o2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124288034028085628",
+        "created_at": "2026-11-21T23:45:09.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T00:45:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124288034028085628"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mtfxynmtf/stat…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/mtfxynmtf/status/2124163142527955330",
+              "start": 69,
+              "url": "https://t.co/isOGwWM5o2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124288034028085628",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124163142527955330",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跨圈的各位还是有点政治敏感度比较好吧，也不是说独善其身，国内不是国外，不能明目张胆的搞这些……抗议也不会有用的，最好方法就是赶快移民跑路 https://t.co/isOGwWM5o2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088873256132751360",
+        "conversation_id": "2124163142527955330",
+        "created_at": "2026-11-21T15:28:52.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:28:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124163142527955330"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 25,
+              "id": "2086703565448564736",
+              "start": 13,
+              "username": "You_Takashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124163142527955330",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2224,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "杨崇志失踪了\n电话也不接\n@You_Takashi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124288034028085628",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1006,
+          "following_count": 595,
+          "like_count": 4194,
+          "listed_count": 2,
+          "media_count": 176,
+          "tweet_count": 3027
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T06:21:25.000Z",
+        "description": "MtF 🏳️‍⚧️| 无证 🍥:2025/6/30|ENTP| 174厘米 | 62公斤| LGBT 🏳️‍🌈 | 不自残 | 不抽烟 | 不喝酒 |",
+        "id": "2088873256132751360",
+        "is_identity_verified": false,
+        "location": "抱着你！",
+        "most_recent_tweet_id": "2124192507642990666",
+        "name": "唐毓文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088873256132751360/1786861540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117361010772484096/uXRSw2VX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1047,
+          "following_count": 25,
+          "like_count": 20,
+          "listed_count": 2,
+          "media_count": 45,
+          "tweet_count": 548
+        },
+        "url": "",
+        "username": "mtfxynmtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

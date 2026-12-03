@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106878161225240703",
+    "created_at": "2026-10-04T22:44:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T23:44:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106878161225240703"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1314185614284197900",
+          "start": 3,
+          "username": "alleyxanny"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106878161225240703",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 488
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106705198706012182",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @alleyxanny: gender dysphoria is severely understudied and undertreated for a disorder that completely fucks with your sense of self 24/7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106878161225240703",
+        "created_at": "2026-10-04T22:44:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T23:44:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106878161225240703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1314185614284197900",
+              "start": 3,
+              "username": "alleyxanny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106878161225240703",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 488
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106705198706012182",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @alleyxanny: gender dysphoria is severely understudied and undertreated for a disorder that completely fucks with your sense of self 24/7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1314185614284197900",
+        "conversation_id": "2106705198706012182",
+        "created_at": "2026-10-04T11:17:14.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T12:17:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106705198706012182"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106705198706012182",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 181,
+          "impression_count": 21782,
+          "like_count": 3534,
+          "quote_count": 11,
+          "reply_count": 8,
+          "retweet_count": 488
+        },
+        "reply_settings": "everyone",
+        "text": "gender dysphoria is severely understudied and undertreated for a disorder that completely fucks with your sense of self 24/7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106878161225240703",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 735,
+          "following_count": 690,
+          "like_count": 2692,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2202
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-08T12:47:40.000Z",
+        "description": "🏳️‍⚧️ she/her • 21 • 🪦 03/01/2025\n🎃 transsexual undead girl that tweets random horrors",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "alleyxanny.straw.page",
+                "end": 23,
+                "expanded_url": "http://alleyxanny.straw.page",
+                "start": 0,
+                "url": "https://t.co/Msl3otPSdG"
+              }
+            ]
+          }
+        },
+        "id": "1314185614284197900",
+        "is_identity_verified": false,
+        "location": "🇵🇹",
+        "most_recent_tweet_id": "2106815534155350351",
+        "name": "xanna banana (halloween edition)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1314185614284197900/1786613770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106142882872672256/-yXHCrMB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 380,
+          "like_count": 10864,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 360
+        },
+        "url": "https://t.co/Msl3otPSdG",
+        "username": "alleyxanny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

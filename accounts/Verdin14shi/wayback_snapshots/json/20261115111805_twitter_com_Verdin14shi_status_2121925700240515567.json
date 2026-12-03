@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121627497108320741",
+    "created_at": "2026-11-15T11:18:05.000Z",
+    "display_text_range": [
+      28,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:18:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121925700240515567"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1713161866053292032",
+          "start": 0,
+          "username": "pater1832861"
+        },
+        {
+          "end": 27,
+          "id": "2046530162536357888",
+          "start": 14,
+          "username": "yueyechunxue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121925700240515567",
+    "in_reply_to_user_id": "1713161866053292032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121844770633060722",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pater1832861 @yueyechunxue 胶东地区还是很可以的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121627497108320741",
+        "created_at": "2026-11-15T11:18:05.000Z",
+        "display_text_range": [
+          28,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:18:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121925700240515567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1713161866053292032",
+              "start": 0,
+              "username": "pater1832861"
+            },
+            {
+              "end": 27,
+              "id": "2046530162536357888",
+              "start": 14,
+              "username": "yueyechunxue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121925700240515567",
+        "in_reply_to_user_id": "1713161866053292032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121844770633060722",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pater1832861 @yueyechunxue 胶东地区还是很可以的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1713161866053292032",
+        "conversation_id": "2121627497108320741",
+        "created_at": "2026-11-15T05:56:29.000Z",
+        "display_text_range": [
+          14,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:56:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121844770633060722"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2046530162536357888",
+              "start": 0,
+              "username": "yueyechunxue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121844770633060722",
+        "in_reply_to_user_id": "2046530162536357888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121802952482697631",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yueyechunxue OK，那我再攒攒钱8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121925700240515567",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 778,
+          "like_count": 3798,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 2820
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-14T11:56:43.000Z",
+        "description": "自分にとって、価値のあるもの...かな。\n胃が痛い、けど平気。",
+        "id": "1713161866053292032",
+        "is_identity_verified": false,
+        "location": "Chuo-ku, Tokyo",
+        "most_recent_tweet_id": "2121897654540292572",
+        "name": "三葉 惣助(probably)🍥",
+        "pinned_tweet_id": "2120875281825316902",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1713161866053292032/1791024167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099018691228864512/SzLTv6aP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 714,
+          "following_count": 2181,
+          "like_count": 18865,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 1870
+        },
+        "url": "",
+        "username": "pater1832861",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-21T10:04:01.000Z",
+        "description": "这里是春雪狐哦，是一只狐狸//狐块链//专注田鼠股//加密狐狸//fox3//狐工智能（Fi）探索//分享偷鸡信息差//数字游狐//狐狸金融//鸡蛋期货领域天才交易员//药娘//18周岁//亲姐姐 @ITN_NekoY\n本狐推文不够成任何建议，捕鼠有风险，偷鸡需谨慎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 99,
+                "username": "ITN_NekoY"
+              }
+            ]
+          }
+        },
+        "id": "2046530162536357888",
+        "is_identity_verified": true,
+        "location": "林海雪原的狐狸洞里",
+        "most_recent_tweet_id": "2121854313194754220",
+        "name": "春雪狐🌸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046530162536357888/1782780175",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121467038099263488/Mw1PMFMw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 861,
+          "following_count": 157,
+          "like_count": 2204,
+          "listed_count": 7,
+          "media_count": 328,
+          "tweet_count": 2351
+        },
+        "url": "",
+        "username": "yueyechunxue",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

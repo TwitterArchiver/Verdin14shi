@@ -1,0 +1,454 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121222067588604128",
+    "created_at": "2026-11-14T10:17:56.000Z",
+    "display_text_range": [
+      24,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T11:17:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121548176348127707"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1649863979563376646",
+          "start": 0,
+          "username": "BitcoinPulseX"
+        },
+        {
+          "end": 23,
+          "id": "1934956322698436608",
+          "start": 15,
+          "username": "coldtrz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121548176348127707",
+    "in_reply_to_user_id": "1649863979563376646",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121222067588604128",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BitcoinPulseX @coldtrz ME"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 889,
+        "media_key": "3_2121222060475080705",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAYOaxW4AEHojF.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121222067588604128",
+        "created_at": "2026-11-14T10:17:56.000Z",
+        "display_text_range": [
+          24,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T11:17:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121548176348127707"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1649863979563376646",
+              "start": 0,
+              "username": "BitcoinPulseX"
+            },
+            {
+              "end": 23,
+              "id": "1934956322698436608",
+              "start": 15,
+              "username": "coldtrz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121548176348127707",
+        "in_reply_to_user_id": "1649863979563376646",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121222067588604128",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BitcoinPulseX @coldtrz ME"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121222060475080705"
+          ]
+        },
+        "author_id": "1649863979563376646",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Stocks",
+              "id": "847894852779900928",
+              "name": "Stocks & indices"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1301195966125494272",
+              "name": "$BTC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491481998862348291",
+              "name": "Digital asset industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of stocks, e.g., $TRX, $QQQ",
+              "id": "166",
+              "name": "Stocks"
+            },
+            "entity": {
+              "id": "1301195966125494272",
+              "name": "$BTC"
+            }
+          }
+        ],
+        "conversation_id": "2121222067588604128",
+        "created_at": "2026-11-13T12:42:05.000Z",
+        "display_text_range": [
+          0,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:42:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121222067588604128"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 35,
+              "start": 31,
+              "tag": "BTC"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 141,
+              "id": "1934956322698436608",
+              "start": 133,
+              "username": "coldtrz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h9IcOCa36k",
+              "end": 204,
+              "expanded_url": "https://x.com/BitcoinPulseX/status/2121222067588604128/photo/1",
+              "media_key": "3_2121222060475080705",
+              "start": 181,
+              "url": "https://t.co/h9IcOCa36k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121222067588604128",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121222060475080705"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 44391,
+          "like_count": 661,
+          "quote_count": 4,
+          "reply_count": 712,
+          "retweet_count": 152
+        },
+        "reply_settings": "everyone",
+        "text": "My biggest giveaway yet! 🎁 \n\n1 $BTC ($69,000) will be shared between 25 winners \n\nLike this post, comment “ME” and you should follow @coldtrz\n\nYes, its for real. Ends in 24 hours ⏰ https://t.co/h9IcOCa36k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121548176348127707",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 938,
+          "following_count": 777,
+          "like_count": 3764,
+          "listed_count": 1,
+          "media_count": 158,
+          "tweet_count": 2795
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-22T19:53:55.000Z",
+        "description": "Bitcoin Trader | Crypto Activist | Web3 | DM for Promotions",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/PulseXBitcoin",
+                "end": 23,
+                "expanded_url": "https://t.me/PulseXBitcoin",
+                "start": 0,
+                "url": "https://t.co/rM4AE6DJ1Z"
+              }
+            ]
+          }
+        },
+        "id": "1649863979563376646",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121537525374226583",
+        "name": "Bitcoin PulseX",
+        "pinned_tweet_id": "2075187064652374487",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649863979563376646/1768418562",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107636416998002688/lSZSkgeA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 246660,
+          "following_count": 4,
+          "like_count": 3961,
+          "listed_count": 152,
+          "media_count": 3313,
+          "tweet_count": 6703
+        },
+        "url": "https://t.co/rM4AE6DJ1Z",
+        "username": "BitcoinPulseX",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T12:51:41.000Z",
+        "description": "Crypto since 2017 | Top memecoin caller 🧊 | Made over 7 figures trading | Sharing my alpha for free",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/coldsdiary",
+                "end": 23,
+                "expanded_url": "https://t.me/coldsdiary",
+                "start": 0,
+                "url": "https://t.co/mwQfLONprh"
+              }
+            ]
+          }
+        },
+        "id": "1934956322698436608",
+        "is_identity_verified": false,
+        "location": "my group ➤",
+        "most_recent_tweet_id": "2121533624667267442",
+        "name": "cold",
+        "pinned_tweet_id": "2083498749603483723",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934956322698436608/1788705899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077791457545527296/RW8FZlXM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85280,
+          "following_count": 878,
+          "like_count": 50743,
+          "listed_count": 168,
+          "media_count": 1568,
+          "tweet_count": 13995
+        },
+        "url": "https://t.co/mwQfLONprh",
+        "username": "coldtrz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

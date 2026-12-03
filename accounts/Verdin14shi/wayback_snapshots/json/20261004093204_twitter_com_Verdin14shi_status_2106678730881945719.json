@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106676165008310346",
+    "created_at": "2026-10-04T09:32:04.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T10:32:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106678730881945719"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2098782134307840000",
+          "start": 0,
+          "username": "tsinginlove"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106678730881945719",
+    "in_reply_to_user_id": "2098782134307840000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106676165008310346",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tsinginlove 你给马斯克了？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 502,
+        "media_key": "3_2106676155927732225",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxqzVrboAE-XTY.jpg",
+        "width": 597
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106676165008310346",
+        "created_at": "2026-10-04T09:32:04.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:32:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106678730881945719"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2098782134307840000",
+              "start": 0,
+              "username": "tsinginlove"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106678730881945719",
+        "in_reply_to_user_id": "2098782134307840000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106676165008310346",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tsinginlove 你给马斯克了？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106676155927732225"
+          ]
+        },
+        "author_id": "2098782134307840000",
+        "conversation_id": "2106676165008310346",
+        "created_at": "2026-10-04T09:21:52.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:21:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106676165008310346"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zZhLknhwZG",
+              "end": 30,
+              "expanded_url": "https://x.com/tsinginlove/status/2106676165008310346/photo/1",
+              "media_key": "3_2106676155927732225",
+              "start": 7,
+              "url": "https://t.co/zZhLknhwZG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106676165008310346",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106676155927732225"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 92,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "祝888fo https://t.co/zZhLknhwZG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106678730881945719",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 690,
+          "like_count": 2673,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2194
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T14:33:49.000Z",
+        "description": "想要和大家交朋友哦😘",
+        "id": "2098782134307840000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106677778397692102",
+        "name": "青音",
+        "pinned_tweet_id": "2106300136242680179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098782134307840000/1789224213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106299186862071808/MIx6n-1a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 895,
+          "following_count": 271,
+          "like_count": 178,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 89
+        },
+        "url": "",
+        "username": "tsinginlove",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2123276254984241277",
+    "created_at": "2026-11-19T07:13:29.000Z",
+    "display_text_range": [
+      21,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T08:13:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123313699821596700"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1415723957785796608",
+          "start": 0,
+          "username": "Hongyu_XAi"
+        },
+        {
+          "end": 20,
+          "id": "1912735843309219841",
+          "start": 12,
+          "username": "0xCzyan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123313699821596700",
+    "in_reply_to_user_id": "1415723957785796608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123280638598086938",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hongyu_XAi @0xCzyan 谁说没有完美犯罪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123276254984241277",
+        "created_at": "2026-11-19T07:13:29.000Z",
+        "display_text_range": [
+          21,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T08:13:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123313699821596700"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1415723957785796608",
+              "start": 0,
+              "username": "Hongyu_XAi"
+            },
+            {
+              "end": 20,
+              "id": "1912735843309219841",
+              "start": 12,
+              "username": "0xCzyan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123313699821596700",
+        "in_reply_to_user_id": "1415723957785796608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123280638598086938",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hongyu_XAi @0xCzyan 谁说没有完美犯罪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1415723957785796608",
+        "conversation_id": "2123276254984241277",
+        "created_at": "2026-11-19T05:02:07.000Z",
+        "display_text_range": [
+          9,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:02:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123280638598086938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1912735843309219841",
+              "start": 0,
+              "username": "0xCzyan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123280638598086938",
+        "in_reply_to_user_id": "1912735843309219841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 146,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123276254984241277",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xCzyan 亏的钱只是市场帮你存起来了。不玩了才是真的亏了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2123313699821596700",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 960,
+          "following_count": 560,
+          "like_count": 4024,
+          "listed_count": 1,
+          "media_count": 170,
+          "tweet_count": 2953
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-15T17:24:40.000Z",
+        "description": "X+TG:https://t.co/k6hErJS7r6\nAI代充：https://t.co/aj5eFSbyH9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ronvip.pages.dev",
+                "end": 28,
+                "expanded_url": "https://ronvip.pages.dev/",
+                "start": 5,
+                "url": "https://t.co/k6hErJS7r6"
+              },
+              {
+                "display_url": "hongyuhub.com",
+                "end": 57,
+                "expanded_url": "https://hongyuhub.com",
+                "start": 34,
+                "url": "https://t.co/aj5eFSbyH9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ronvip.pages.dev",
+                "end": 23,
+                "expanded_url": "https://ronvip.pages.dev/",
+                "start": 0,
+                "url": "https://t.co/k6hErJS7r6"
+              }
+            ]
+          }
+        },
+        "id": "1415723957785796608",
+        "is_identity_verified": true,
+        "location": "会员自助开通👉",
+        "most_recent_tweet_id": "2123302326891131196",
+        "name": "竑予（蓝 v+Ai 充值）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1415723957785796608/1781010683",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094467041411657732/3hvvAGwh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3591,
+          "following_count": 1258,
+          "like_count": 537,
+          "listed_count": 13,
+          "media_count": 191,
+          "tweet_count": 1151
+        },
+        "url": "https://t.co/k6hErJS7r6",
+        "username": "Hongyu_XAi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-17T05:12:33.000Z",
+        "description": "06年在校大学生｜边上课边研究赚钱\nAI会员网站：https://t.co/CXJ7cVecd9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "zyanai.cc",
+                "end": 48,
+                "expanded_url": "https://www.zyanai.cc/",
+                "start": 25,
+                "url": "https://t.co/CXJ7cVecd9"
+              }
+            ]
+          }
+        },
+        "id": "1912735843309219841",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123313386385789042",
+        "name": "子砚",
+        "pinned_tweet_id": "2120952213329838222",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912735843309219841/1767262592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107879503775354880/LZUQa3hQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11627,
+          "following_count": 2241,
+          "like_count": 8373,
+          "listed_count": 20,
+          "media_count": 963,
+          "tweet_count": 10282
+        },
+        "url": "",
+        "username": "0xCzyan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

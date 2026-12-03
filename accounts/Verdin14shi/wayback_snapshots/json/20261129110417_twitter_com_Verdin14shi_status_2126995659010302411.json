@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2126995659010302411",
+    "created_at": "2026-11-29T11:04:17.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T12:04:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126995659010302411"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lightboat111/s…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/lightboat111/status/2126653416147480627",
+          "start": 69,
+          "url": "https://t.co/wPPaosZ8HY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126995659010302411",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126653416147480627",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "别的药娘都是精神病，天天紫餐，而我完全心理健康，十分阳光健全。\n就很....\n\n别的药娘都是神人，而我，完全是个正常人哦！\n就很.... https://t.co/wPPaosZ8HY"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2126995659010302411",
+        "created_at": "2026-11-29T11:04:17.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T12:04:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126995659010302411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lightboat111/s…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/lightboat111/status/2126653416147480627",
+              "start": 69,
+              "url": "https://t.co/wPPaosZ8HY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126995659010302411",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126653416147480627",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "别的药娘都是精神病，天天紫餐，而我完全心理健康，十分阳光健全。\n就很....\n\n别的药娘都是神人，而我，完全是个正常人哦！\n就很.... https://t.co/wPPaosZ8HY"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1813188041793761280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2126653416147480627",
+        "created_at": "2026-11-28T12:24:20.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:24:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126653416147480627"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lightboat111/s…",
+              "end": 129,
+              "expanded_url": "https://twitter.com/lightboat111/status/2126650531103871015",
+              "start": 106,
+              "url": "https://t.co/5Gdb1TQXEM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126653416147480627",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2869,
+          "like_count": 83,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126650531103871015",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "别人都挂🍥和🏳️‍⚧️，而我就干干净净的，什么都没有。\n就很.....\n\n别的药娘都是精神病，天天紫餐，而我完全心理健康，十分阳光健全。\n就很....\n\n别的药娘都是神人，而我，完全是个正常人哦！\n就很.... https://t.co/5Gdb1TQXEM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126995659010302411",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1140,
+          "following_count": 593,
+          "like_count": 4699,
+          "listed_count": 2,
+          "media_count": 188,
+          "tweet_count": 3261
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-16T12:25:01.000Z",
+        "description": "05/176/57，infp/天秤/🍥2025.10.5/喜欢涩涩、文学、网文、音乐\n不要看亮点谢谢喵。\n跟风一个匿名信箱https://t.co/4cfDhoA5GZ\n一个尝试@lightship111",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 89,
+                "username": "lightship111"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/lightboat111",
+                "end": 84,
+                "expanded_url": "https://ngl.link/lightboat111",
+                "start": 61,
+                "url": "https://t.co/4cfDhoA5GZ"
+              }
+            ]
+          }
+        },
+        "id": "1813188041793761280",
+        "is_identity_verified": false,
+        "location": "月亮之上",
+        "most_recent_tweet_id": "2126968710212505815",
+        "name": "轻舟🍥🏳️‍⚧️",
+        "pinned_tweet_id": "1994693420875493416",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1931226453334712320/c0pIs-rI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 760,
+          "following_count": 1191,
+          "like_count": 3401,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 1795
+        },
+        "url": "",
+        "username": "lightboat111",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

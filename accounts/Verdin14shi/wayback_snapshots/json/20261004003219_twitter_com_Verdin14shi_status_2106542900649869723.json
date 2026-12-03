@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106407279222509853",
+    "created_at": "2026-10-04T00:32:19.000Z",
+    "display_text_range": [
+      21,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T01:32:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106542900649869723"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2032733401795694592",
+          "start": 0,
+          "username": "Yeahrtup"
+        },
+        {
+          "end": 20,
+          "id": "1882380522606972928",
+          "start": 10,
+          "username": "Ababayyds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106542900649869723",
+    "in_reply_to_user_id": "2032733401795694592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106450240459207050",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yeahrtup @Ababayyds 谁说没有完美犯罪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106407279222509853",
+        "created_at": "2026-10-04T00:32:19.000Z",
+        "display_text_range": [
+          21,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T01:32:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106542900649869723"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2032733401795694592",
+              "start": 0,
+              "username": "Yeahrtup"
+            },
+            {
+              "end": 20,
+              "id": "1882380522606972928",
+              "start": 10,
+              "username": "Ababayyds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106542900649869723",
+        "in_reply_to_user_id": "2032733401795694592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106450240459207050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yeahrtup @Ababayyds 谁说没有完美犯罪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032733401795694592",
+        "conversation_id": "2106407279222509853",
+        "created_at": "2026-10-03T18:24:07.000Z",
+        "display_text_range": [
+          11,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T19:24:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106450240459207050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1882380522606972928",
+              "start": 0,
+              "username": "Ababayyds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106450240459207050",
+        "in_reply_to_user_id": "1882380522606972928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 256,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106407279222509853",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ababayyds 你可以去黑工厂打工，一个月4000，继续坚持你的梦想，不要在意他人的眼光，加油！👍👍👍"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号里推）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 135,
+                "start": 123,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106542900649869723",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 717,
+          "following_count": 684,
+          "like_count": 2535,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 2149
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-14T08:20:38.000Z",
+        "description": "",
+        "id": "2032733401795694592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106450240459207050",
+        "name": "AusoAd",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032733401795694592/1784742460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079986841873420288/vJi_VPeL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 53,
+          "like_count": 475,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 369
+        },
+        "url": "",
+        "username": "Yeahrtup",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-23T10:51:13.000Z",
+        "description": "喵喵... 生产日期2012.7.28 hrt2026.5.21 我是小药娘喵...",
+        "id": "1882380522606972928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106407279222509853",
+        "name": "小小约🏳️‍⚧️🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096132069646872576/_gZwN1Ab_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 73,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 40
+        },
+        "url": "",
+        "username": "Ababayyds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

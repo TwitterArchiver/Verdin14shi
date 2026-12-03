@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122481672084242432"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2122481682720989549",
+    "created_at": "2026-11-17T00:07:21.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T01:07:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122481682720989549"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/JyHT4VgnTC",
+          "end": 131,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122481682720989549/photo/1",
+          "media_key": "3_2122481672084242432",
+          "start": 108,
+          "url": "https://t.co/JyHT4VgnTC"
+        },
+        {
+          "display_url": "x.com/Poca2381/statu…",
+          "end": 155,
+          "expanded_url": "https://twitter.com/Poca2381/status/2122378254980104429",
+          "start": 132,
+          "url": "https://t.co/8AyEDC5L7c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122481682720989549",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2122481672084242432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122378254980104429",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "In china,Jinan,Someone sent 67 to the taxi advertising lights，it leads 67 at all when taxi wait their trade https://t.co/JyHT4VgnTC https://t.co/8AyEDC5L7c"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1063,
+        "media_key": "3_2122481672084242432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSR1drbwAAhHYp.jpg",
+        "width": 1156
+      },
+      {
+        "height": 958,
+        "media_key": "3_2122378050495250432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXQzl5LbAAAoKKD.jpg",
+        "width": 1278
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122481672084242432"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2122481682720989549",
+        "created_at": "2026-11-17T00:07:21.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122481682720989549"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JyHT4VgnTC",
+              "end": 131,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122481682720989549/photo/1",
+              "media_key": "3_2122481672084242432",
+              "start": 108,
+              "url": "https://t.co/JyHT4VgnTC"
+            },
+            {
+              "display_url": "x.com/Poca2381/statu…",
+              "end": 155,
+              "expanded_url": "https://twitter.com/Poca2381/status/2122378254980104429",
+              "start": 132,
+              "url": "https://t.co/8AyEDC5L7c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122481682720989549",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122481672084242432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122378254980104429",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "In china,Jinan,Someone sent 67 to the taxi advertising lights，it leads 67 at all when taxi wait their trade https://t.co/JyHT4VgnTC https://t.co/8AyEDC5L7c"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122378050495250432"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2122378254980104429",
+        "created_at": "2026-11-16T17:16:22.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T18:16:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122378254980104429"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TAzh0oM70N",
+              "end": 57,
+              "expanded_url": "https://x.com/Poca2381/status/2122378254980104429/photo/1",
+              "media_key": "3_2122378050495250432",
+              "start": 34,
+              "url": "https://t.co/TAzh0oM70N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122378254980104429",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122378050495250432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 10366,
+          "like_count": 339,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "以防你们不知道，有神秘人给济南出租车投广告，现在济南出租车全是67 https://t.co/TAzh0oM70N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122481682720989549",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 575,
+          "like_count": 3862,
+          "listed_count": 1,
+          "media_count": 164,
+          "tweet_count": 2863
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2122412709111300505",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27272,
+          "following_count": 12384,
+          "like_count": 160376,
+          "listed_count": 57,
+          "media_count": 8421,
+          "tweet_count": 67944
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2116465162773291011",
+    "created_at": "2026-10-31T11:21:15.000Z",
+    "display_text_range": [
+      11,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:21:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116490681359401232"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2056547558462480384",
+          "start": 0,
+          "username": "Aliestria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116490681359401232",
+    "in_reply_to_user_id": "2056547558462480384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116481267952959805",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aliestria 你开头的话就有矛盾，财富的统一支配者在共产主义社会就绝对不可能存在"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2116465162773291011",
+        "created_at": "2026-10-31T11:21:15.000Z",
+        "display_text_range": [
+          11,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:21:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116490681359401232"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2056547558462480384",
+              "start": 0,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116490681359401232",
+        "in_reply_to_user_id": "2056547558462480384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116481267952959805",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aliestria 你开头的话就有矛盾，财富的统一支配者在共产主义社会就绝对不可能存在"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2056547558462480384",
+        "conversation_id": "2116465162773291011",
+        "created_at": "2026-10-31T10:43:51.000Z",
+        "display_text_range": [
+          13,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:43:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116481267952959805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116481267952959805",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "孩子你醒醒吧，社会分工就是这样的。总有人是顶层，制度的设计者，整个社会运行规则就是他们制定的。总有人是上层，财富的支配者，由他们控制着各个行业的经济命脉。总有人是中层，绝大多数人都属于广大中产阶级中的一员，是社会的中间力量，他们带动了整个社会的经济活力。总有人属于底层，从事低贱的工作，他们的工作就是为上面阶层的人服务，也是组成这个社会不可或缺的存在。人类社会的运行规则一直都是如此，在进入文明后就自动划分好了各个阶层，每一个阶层的人都有自己该做的事，这样整个社会分工才有有条不紊的运行下去。不管是民主国家还是威权国家，社会主义还是资本主义，阶级永远存在，只要有人的地方就会划分出三六九等。你所说的平等不过只存在你想象中罢了，只要还有人存在，平等是永远不可能实现的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116477018317689241",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 孩子你醒醒吧，社会分工就是这样的。总有人是顶层，制度的设计者，整个社会运行规则就是他们制定的。总有人是上层，财富的支配者，由他们控制着各个行业的经济命脉。总有人是中层，绝大多数人都属于广大中产阶级中的一员，是社会的中间力量，他们带动了整个社会的经济活力。总有人属于底层，从事低贱的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2116490681359401232",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 708,
+          "like_count": 3190,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 2456
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-19T01:28:57.000Z",
+        "description": "利兹小姐｜没落贵族｜INFJ｜钱性恋｜素食者🌱\n​践行新教伦理✝️与资本主义精神的理性利己主义者\n古典右翼｜秩序保守派｜☭⃠｜女性本位♀｜精英主义\n法兰西金百合正统派⚜️，笃信基因优选与自然等级秩序\nIn form of lies, bearing the soul of truth./分身: @Aliesmaria",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 148,
+                "username": "Aliesmaria"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Aliestria",
+                "end": 23,
+                "expanded_url": "http://t.me/Aliestria",
+                "start": 0,
+                "url": "https://t.co/UTWrj83veE"
+              }
+            ]
+          }
+        },
+        "id": "2056547558462480384",
+        "is_identity_verified": true,
+        "location": "炼狱山",
+        "most_recent_tweet_id": "2116484737066020968",
+        "name": "𝑨𝒍𝒊𝒆𝒔",
+        "pinned_tweet_id": "2114772609233793039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056547558462480384/1790674271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116074224750350336/N2t4NV0D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1466,
+          "following_count": 1260,
+          "like_count": 1448,
+          "listed_count": 2,
+          "media_count": 76,
+          "tweet_count": 1090
+        },
+        "url": "https://t.co/UTWrj83veE",
+        "username": "Aliestria",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124698041378877772",
+    "created_at": "2026-11-23T02:54:22.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T03:54:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124698041378877772"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2124460860550918144",
+          "start": 3,
+          "username": "Aech9528"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124698041378877772",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 103
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124491635874845172",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Aech9528: 同圈互关互fo\n本次第二期还是二十抽\n一等奖pr*1（折60r）   抽一人\n二等奖ym*1（折20r） 抽四人\n三等奖红包8.8r              抽六人\n安慰奖红包5.2r              抽九人\n参与条件关注+点赞+评论+转…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124698041378877772",
+        "created_at": "2026-11-23T02:54:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T03:54:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124698041378877772"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2124460860550918144",
+              "start": 3,
+              "username": "Aech9528"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124698041378877772",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 103
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124491635874845172",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Aech9528: 同圈互关互fo\n本次第二期还是二十抽\n一等奖pr*1（折60r）   抽一人\n二等奖ym*1（折20r） 抽四人\n三等奖红包8.8r              抽六人\n安慰奖红包5.2r              抽九人\n参与条件关注+点赞+评论+转…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124460860550918144",
+        "conversation_id": "2124491635874845172",
+        "created_at": "2026-11-22T13:14:11.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:14:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124491635874845172"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124491635874845172",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2215,
+          "like_count": 112,
+          "quote_count": 0,
+          "reply_count": 107,
+          "retweet_count": 103
+        },
+        "reply_settings": "everyone",
+        "text": "同圈互关互fo\n本次第二期还是二十抽\n一等奖pr*1（折60r）   抽一人\n二等奖ym*1（折20r） 抽四人\n三等奖红包8.8r              抽六人\n安慰奖红包5.2r              抽九人\n参与条件关注+点赞+评论+转帖\n抽到的没满足以上条件作废重新抽一个\n11月30号准时开奖❤️❤️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124698041378877772",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1029,
+          "following_count": 602,
+          "like_count": 4365,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3131
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T11:13:07.000Z",
+        "description": "大号@Aech9527 也是小路/02年执证医师/中抑/利他属性互关互fo必回/会去互关串门/下面是我纸飞机联系方式可以加/万一封号有地方联系  （抽奖可以折现的宝宝们）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Aech9527"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+1js8MtFVCpBkM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+1js8MtFVCpBkMDg1",
+                "start": 0,
+                "url": "https://t.co/BNXq5QvUUF"
+              }
+            ]
+          }
+        },
+        "id": "2124460860550918144",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2124649739601990009",
+        "name": "Aech（小路2.0）（原账号冻结在申诉）",
+        "pinned_tweet_id": "2124491635874845172",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124460860550918144/1795346214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124462064857182208/fpvIz0Kp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115,
+          "following_count": 157,
+          "like_count": 127,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 104
+        },
+        "url": "https://t.co/BNXq5QvUUF",
+        "username": "Aech9528",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

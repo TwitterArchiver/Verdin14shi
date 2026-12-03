@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2115339738370724185",
+    "created_at": "2026-10-28T09:09:24.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T10:09:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115370337097723914"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1843718242621370371",
+          "start": 0,
+          "username": "hiruhikari"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115370337097723914",
+    "in_reply_to_user_id": "1843718242621370371",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115339738370724185",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hiruhikari 分母"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2115339738370724185",
+        "created_at": "2026-10-28T09:09:24.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:09:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115370337097723914"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1843718242621370371",
+              "start": 0,
+              "username": "hiruhikari"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115370337097723914",
+        "in_reply_to_user_id": "1843718242621370371",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115339738370724185",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hiruhikari 分母"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1843718242621370371",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2115339738370724185",
+        "created_at": "2026-10-28T07:07:49.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T08:07:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115339738370724185"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115339738370724185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 210,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "宝贝们我200fo啦\n关注➕转赞评抽：\n一个23.3一个17.8和一个7.8\n抽到互关或者眼熟的宝宝再额外送一杯奶茶喵喵喵\n然后然后 后天中午12点grok开奖ww\n我会视奸账号不让机器人抽到的👁️👁️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115370337097723914",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 712,
+          "like_count": 3099,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2416
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-08T18:21:07.000Z",
+        "description": "人生に期待をしてはいけない:)",
+        "id": "1843718242621370371",
+        "is_identity_verified": false,
+        "location": "地獄",
+        "most_recent_tweet_id": "2115339738370724185",
+        "name": "HikariA",
+        "pinned_tweet_id": "2091474006528360668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843718242621370371/1728414773",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1843719187233157120/JJ80CMOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 213,
+          "following_count": 51,
+          "like_count": 2490,
+          "listed_count": 1,
+          "media_count": 195,
+          "tweet_count": 783
+        },
+        "url": "",
+        "username": "hiruhikari",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

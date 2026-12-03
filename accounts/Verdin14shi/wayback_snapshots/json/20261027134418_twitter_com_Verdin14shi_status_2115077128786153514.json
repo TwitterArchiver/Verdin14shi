@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2115077128786153514",
+    "created_at": "2026-10-27T13:44:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T14:44:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115077128786153514"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2893374305",
+          "start": 3,
+          "username": "CitImmCanFR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115077128786153514",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 355
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114718936675598826",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CitImmCanFR: Le Canada est à la recherche de travailleurs qualifiés et expérimentés pour répondre aux pénuries critiques de main-d’œuvr…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2115077128786153514",
+        "created_at": "2026-10-27T13:44:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:44:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115077128786153514"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2893374305",
+              "start": 3,
+              "username": "CitImmCanFR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115077128786153514",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 355
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114718936675598826",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CitImmCanFR: Le Canada est à la recherche de travailleurs qualifiés et expérimentés pour répondre aux pénuries critiques de main-d’œuvr…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2893374305",
+        "conversation_id": "2114718936675598826",
+        "created_at": "2026-10-26T14:00:58.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T15:00:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114718936675598826"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114718936675598826",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "bit.ly/423NyW9",
+                "end": 745,
+                "expanded_url": "https://bit.ly/423NyW9",
+                "start": 722,
+                "url": "https://t.co/dktZyjI5A1"
+              }
+            ]
+          },
+          "text": "Le Canada est à la recherche de travailleurs qualifiés et expérimentés pour répondre aux pénuries critiques de main-d’œuvre, renforcer des secteurs clés de l’économie et répondre aux besoins diversifiés de la main-d’œuvre partout au pays.\n\nNous utilisons un système appelé Entrée express pour gérer les demandes et inviter les travailleurs qualifiés dans des catégories prioritaires à présenter une demande de résidence permanente.\n\nCréez votre profil dès aujourd’hui et commencez à vous préparer pour:\n• faire reconnaître vos diplômes si vous avez étudié à l’extérieur du Canada;\n• passer votre évaluation linguistique;\n• bâtir votre nouvelle vie au Canada.\n\nApprenez-en davantage sur le fonctionnement d’Entrée express: https://t.co/dktZyjI5A1"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3523,
+          "impression_count": 609194,
+          "like_count": 3796,
+          "quote_count": 65,
+          "reply_count": 214,
+          "retweet_count": 355
+        },
+        "reply_settings": "everyone",
+        "text": "Le Canada est à la recherche de travailleurs qualifiés et expérimentés pour répondre aux pénuries critiques de main-d’œuvre, renforcer des secteurs clés de l’économie et répondre aux besoins diversifiés de la main-d’œuvre partout au pays.\n\nNous utilisons un système appelé Entrée"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115077128786153514",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 778,
+          "following_count": 711,
+          "like_count": 3082,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 2397
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/991722006759464960/oZEoAKAh_bigger.jpg",
+          "description": "IRCC",
+          "url": "https://twitter.com/CitImmCanada",
+          "user_id": [
+            "91193025"
+          ]
+        },
+        "created_at": "2014-11-26T14:34:37.000Z",
+        "description": "Immigration, Réfugiés et Citoyenneté Canada\nQuestions? Contactez-nous via Facebook: https://t.co/5ciNfJ5pVM\nEnglish: @CitImmCanada Avis: https://t.co/MRnoa0WeKu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 130,
+                "start": 117,
+                "username": "CitImmCanada"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bit.ly/43UtaoP",
+                "end": 107,
+                "expanded_url": "http://bit.ly/43UtaoP",
+                "start": 84,
+                "url": "https://t.co/5ciNfJ5pVM"
+              },
+              {
+                "display_url": "j.mp/1mhzREF",
+                "end": 160,
+                "expanded_url": "http://j.mp/1mhzREF",
+                "start": 137,
+                "url": "https://t.co/MRnoa0WeKu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Canada.ca/immigration",
+                "end": 23,
+                "expanded_url": "http://Canada.ca/immigration",
+                "start": 0,
+                "url": "https://t.co/o0kiVvlswF"
+              }
+            ]
+          }
+        },
+        "id": "2893374305",
+        "is_identity_verified": false,
+        "location": "Canada",
+        "most_recent_tweet_id": "2114809369263026328",
+        "name": "IRCC",
+        "pinned_tweet_id": "2107818357147734309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2893374305/1777033761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/991722365645131778/zq9Dyspn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 243362,
+          "following_count": 315,
+          "like_count": 59,
+          "listed_count": 353,
+          "media_count": 5425,
+          "tweet_count": 17443
+        },
+        "url": "https://t.co/o0kiVvlswF",
+        "username": "CitImmCanFR",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

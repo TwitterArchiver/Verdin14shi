@@ -1,0 +1,545 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118379456452767744"
+      ],
+      "media_source_tweet_id": [
+        "2118379491663962559"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Author",
+          "id": "1136984326640287744",
+          "name": "Charlie Kirk"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Author",
+          "id": "1136984326640287744",
+          "name": "Charlie Kirk"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Texas",
+          "id": "855432197297192961",
+          "name": "Texas"
+        }
+      }
+    ],
+    "conversation_id": "2118708650411966749",
+    "created_at": "2026-11-06T14:14:40.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T15:14:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118708650411966749"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1380276680380444677",
+          "start": 3,
+          "username": "imJustRed"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VVr1tdxFV5",
+          "end": 89,
+          "expanded_url": "https://x.com/imJustRed/status/2118379491663962559/video/1",
+          "media_key": "13_2118379456452767744",
+          "start": 66,
+          "url": "https://t.co/VVr1tdxFV5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118708650411966749",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2118379456452767744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6169
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118379491663962559",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @imJustRed: Texas became blue and Charlie Kirk neck became red https://t.co/VVr1tdxFV5"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16298,
+        "height": 720,
+        "media_key": "13_2118379456452767744",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118379456452767744/img/i9NTArreygBAkj0L.jpg",
+        "public_metrics": {
+          "view_count": 200284
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118379456452767744/vid/avc1/480x270/s6BOWJLYFJ2Q-4Vy.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118379456452767744/vid/avc1/640x360/g4YTYV-uV755sKoK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118379456452767744/vid/avc1/1280x720/m_DYmEX2KdIdFAnL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118379456452767744/pl/9hDUbuL8YbWBUou-.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118379456452767744"
+          ],
+          "media_source_tweet_id": [
+            "2118379491663962559"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Author",
+              "id": "1136984326640287744",
+              "name": "Charlie Kirk"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Author",
+              "id": "1136984326640287744",
+              "name": "Charlie Kirk"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2118708650411966749",
+        "created_at": "2026-11-06T14:14:40.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:14:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118708650411966749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1380276680380444677",
+              "start": 3,
+              "username": "imJustRed"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VVr1tdxFV5",
+              "end": 89,
+              "expanded_url": "https://x.com/imJustRed/status/2118379491663962559/video/1",
+              "media_key": "13_2118379456452767744",
+              "start": 66,
+              "url": "https://t.co/VVr1tdxFV5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118708650411966749",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118379456452767744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6169
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118379491663962559",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @imJustRed: Texas became blue and Charlie Kirk neck became red https://t.co/VVr1tdxFV5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118379456452767744"
+          ]
+        },
+        "author_id": "1380276680380444677",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Author",
+              "id": "1136984326640287744",
+              "name": "Charlie Kirk"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Author",
+              "id": "1136984326640287744",
+              "name": "Charlie Kirk"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2118379491663962559",
+        "created_at": "2026-11-05T16:26:43.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:26:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118379491663962559"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VVr1tdxFV5",
+              "end": 74,
+              "expanded_url": "https://x.com/imJustRed/status/2118379491663962559/video/1",
+              "media_key": "13_2118379456452767744",
+              "start": 51,
+              "url": "https://t.co/VVr1tdxFV5"
+            },
+            {
+              "display_url": "x.com/charliekirk11/…",
+              "end": 98,
+              "expanded_url": "https://twitter.com/charliekirk11/status/1323811769609981953",
+              "start": 75,
+              "url": "https://t.co/EsGGGW9be8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118379491663962559",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118379456452767744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1858,
+          "impression_count": 310583,
+          "like_count": 51066,
+          "quote_count": 31,
+          "reply_count": 94,
+          "retweet_count": 6169
+        },
+        "referenced_tweets": [
+          {
+            "id": "1323811769609981953",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Texas became blue and Charlie Kirk neck became red https://t.co/VVr1tdxFV5 https://t.co/EsGGGW9be8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118708650411966749",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 742,
+          "like_count": 3424,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 2645
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-08T21:49:51.000Z",
+        "description": "Just posting about some anime , movies , comic books and sports follow if you like any of these things 🫨 @fcbarcelona",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 105,
+                "username": "fcbarcelona"
+              }
+            ]
+          }
+        },
+        "id": "1380276680380444677",
+        "is_identity_verified": false,
+        "location": "dm for notis or promo 📩",
+        "most_recent_tweet_id": "2118487384631423272",
+        "name": "Red ❤️‍🔥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1380276680380444677/1785517466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057851581648027648/ppii477A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76962,
+          "following_count": 4151,
+          "like_count": 207901,
+          "listed_count": 334,
+          "media_count": 29183,
+          "tweet_count": 80549
+        },
+        "url": "",
+        "username": "imJustRed",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

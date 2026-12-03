@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124450040584552637",
+    "created_at": "2026-11-22T10:28:54.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T11:28:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124450040584552637"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Rococo90933671…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/Rococo90933671/status/2124083358393381329",
+          "start": 3,
+          "url": "https://t.co/p88VoHP8Hm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124450040584552637",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124083358393381329",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "林彪 https://t.co/p88VoHP8Hm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1022,
+        "media_key": "3_2124083339305099264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpCixCbIAAyDtU.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124450040584552637",
+        "created_at": "2026-11-22T10:28:54.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:28:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124450040584552637"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Rococo90933671…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/Rococo90933671/status/2124083358393381329",
+              "start": 3,
+              "url": "https://t.co/p88VoHP8Hm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124450040584552637",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124083358393381329",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "林彪 https://t.co/p88VoHP8Hm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124083339305099264"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "conversation_id": "2124083358393381329",
+        "created_at": "2026-11-21T10:11:50.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:11:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124083358393381329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F8XhAfeOwc",
+              "end": 72,
+              "expanded_url": "https://x.com/Rococo90933671/status/2124083358393381329/photo/1",
+              "media_key": "3_2124083339305099264",
+              "start": 49,
+              "url": "https://t.co/F8XhAfeOwc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124083358393381329",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124083339305099264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 21413,
+          "like_count": 450,
+          "quote_count": 2,
+          "reply_count": 16,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "即将坠毁的飞机，会有尖叫，会有砸窗，会有哭声，你的爱人如果这都没醒，不如先看看还有没有心跳和呼吸 https://t.co/F8XhAfeOwc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124450040584552637",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1008,
+          "following_count": 597,
+          "like_count": 4285,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3057
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，不是学生，本科退学。\n7岁开始玩war3至今的语言爱好者，梦想是成为polyglot。\n椎名林檎を愛する。\n不会屏蔽任何账号。\nLangues: 🇬🇧🇯🇵🇫🇷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2124447062049890451",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1794837533",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17013,
+          "following_count": 3280,
+          "like_count": 58383,
+          "listed_count": 47,
+          "media_count": 6523,
+          "tweet_count": 30632
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

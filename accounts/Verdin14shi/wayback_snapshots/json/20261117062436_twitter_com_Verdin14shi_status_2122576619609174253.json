@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2122540929148149817",
+    "created_at": "2026-11-17T06:24:36.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T07:24:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122576619609174253"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1854921049990643712",
+          "start": 0,
+          "username": "QanQan77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122576619609174253",
+    "in_reply_to_user_id": "1854921049990643712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122540929148149817",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QanQan77 傻逼东西"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2122540795526025217",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTHm5qakAEw3mE.jpg",
+        "width": 1885
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2122540929148149817",
+        "created_at": "2026-11-17T06:24:36.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T07:24:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122576619609174253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1854921049990643712",
+              "start": 0,
+              "username": "QanQan77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122576619609174253",
+        "in_reply_to_user_id": "1854921049990643712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122540929148149817",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QanQan77 傻逼东西"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122540795526025217"
+          ]
+        },
+        "author_id": "1854921049990643712",
+        "conversation_id": "2122540929148149817",
+        "created_at": "2026-11-17T04:02:47.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:02:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122540929148149817"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ceNPaoeADm",
+              "end": 48,
+              "expanded_url": "https://x.com/QanQan77/status/2122540929148149817/photo/1",
+              "media_key": "3_2122540795526025217",
+              "start": 25,
+              "url": "https://t.co/ceNPaoeADm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122540929148149817",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122540795526025217"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 260,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么要充电才能看圣遗言😭还有这tag是什么玩意。 https://t.co/ceNPaoeADm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122576619609174253",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 553,
+          "like_count": 3879,
+          "listed_count": 1,
+          "media_count": 167,
+          "tweet_count": 2874
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-08T16:17:05.000Z",
+        "description": "带证含糖🍥/同类互fo喵/偶尔发点涩涩~/中科院某所硕士在读/独立开发者/控梦高手/多意识体(四位)/性瘾/双相但永远不发负面情绪内容\n杯子:@Mag1ceye\nhttps://t.co/a372fwR2AG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "Mag1ceye"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/github154737",
+                "end": 104,
+                "expanded_url": "https://github.com/github154737",
+                "start": 81,
+                "url": "https://t.co/a372fwR2AG"
+              }
+            ]
+          }
+        },
+        "id": "1854921049990643712",
+        "is_identity_verified": false,
+        "location": "London, England",
+        "most_recent_tweet_id": "2122540929148149817",
+        "name": "蛋挞喵（卖凝胶版）🍥🏳‍⚧️",
+        "pinned_tweet_id": "2113694858057548224",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084165169987600384/fNQKSoHb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7361,
+          "following_count": 2762,
+          "like_count": 594,
+          "listed_count": 17,
+          "media_count": 53,
+          "tweet_count": 492
+        },
+        "url": "",
+        "username": "QanQan77",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112119362161418240"
+      ],
+      "media_source_tweet_id": [
+        "2112119375750889704"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2112175191140770209",
+    "created_at": "2026-10-19T13:33:02.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:33:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112175191140770209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1846368308767105024",
+          "start": 3,
+          "username": "AmekuraNina"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2jblz37hqv",
+          "end": 121,
+          "expanded_url": "https://x.com/AmekuraNina/status/2112119375750889704/photo/1",
+          "media_key": "3_2112119362161418240",
+          "start": 98,
+          "url": "https://t.co/2jblz37hqv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112175191140770209",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112119362161418240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112119375750889704",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AmekuraNina: 别挂这个老登的号，根本不想给你开证，甚至懒得给你做检查…聊两句就不耐烦，开点抗抑郁药就把人打发走了！挂他还贼贵(800元)避雷避雷避雷！\n上海精神卫生中心 陆铮 https://t.co/2jblz37hqv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3200,
+        "media_key": "3_2112119362161418240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU_BXpDbIAATGxI.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112119362161418240"
+          ],
+          "media_source_tweet_id": [
+            "2112119375750889704"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2112175191140770209",
+        "created_at": "2026-10-19T13:33:02.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112175191140770209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1846368308767105024",
+              "start": 3,
+              "username": "AmekuraNina"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2jblz37hqv",
+              "end": 121,
+              "expanded_url": "https://x.com/AmekuraNina/status/2112119375750889704/photo/1",
+              "media_key": "3_2112119362161418240",
+              "start": 98,
+              "url": "https://t.co/2jblz37hqv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112175191140770209",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112119362161418240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112119375750889704",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AmekuraNina: 别挂这个老登的号，根本不想给你开证，甚至懒得给你做检查…聊两句就不耐烦，开点抗抑郁药就把人打发走了！挂他还贼贵(800元)避雷避雷避雷！\n上海精神卫生中心 陆铮 https://t.co/2jblz37hqv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112119362161418240"
+          ]
+        },
+        "author_id": "1846368308767105024",
+        "conversation_id": "2112119375750889704",
+        "created_at": "2026-10-19T09:51:15.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:51:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112119375750889704"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2jblz37hqv",
+              "end": 104,
+              "expanded_url": "https://x.com/AmekuraNina/status/2112119375750889704/photo/1",
+              "media_key": "3_2112119362161418240",
+              "start": 81,
+              "url": "https://t.co/2jblz37hqv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112119375750889704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112119362161418240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 50445,
+          "like_count": 381,
+          "quote_count": 6,
+          "reply_count": 69,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "别挂这个老登的号，根本不想给你开证，甚至懒得给你做检查…聊两句就不耐烦，开点抗抑郁药就把人打发走了！挂他还贼贵(800元)避雷避雷避雷！\n上海精神卫生中心 陆铮 https://t.co/2jblz37hqv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2112175191140770209",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 774,
+          "following_count": 706,
+          "like_count": 3010,
+          "listed_count": 0,
+          "media_count": 114,
+          "tweet_count": 2329
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T01:51:52.000Z",
+        "description": "一具错误的躯壳，和一个被困其中的残缺灵魂。\n活在每片褪色的记忆里，却在最美好的年华逝去。\n正因心存对死亡的向往，才更能抱起决心努力活下去。\n——————————\n出厂:2010/04/07  hrt:2026/08/29  180/54\n梦想是交到好多朋友，也憧憬着能被温柔以待\n渴望大家来找我聊天，仁奈爱着世间每一个人",
+        "id": "1846368308767105024",
+        "is_identity_verified": false,
+        "location": "中国上海",
+        "most_recent_tweet_id": "2112175151957819786",
+        "name": "仁奈nina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110207417216798949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846368308767105024/1792327150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068802788235378688/gIGTmQJV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 461,
+          "following_count": 562,
+          "like_count": 371,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 271
+        },
+        "url": "",
+        "username": "AmekuraNina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

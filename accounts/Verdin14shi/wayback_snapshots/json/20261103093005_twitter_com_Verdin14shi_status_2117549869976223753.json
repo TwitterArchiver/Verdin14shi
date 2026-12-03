@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117549869976223753",
+    "created_at": "2026-11-03T09:30:05.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T10:30:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117549869976223753"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1798174138156097536",
+          "start": 3,
+          "username": "dumdeedum0_o"
+        },
+        {
+          "end": 30,
+          "id": "1876297991738335232",
+          "start": 18,
+          "username": "halalboozee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117549869976223753",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117329739748897145",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dumdeedum0_o: @halalboozee The world is such a shitty place that they'll blame the woman for getting raped and not the man for raping t…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117549869976223753",
+        "created_at": "2026-11-03T09:30:05.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:30:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117549869976223753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1798174138156097536",
+              "start": 3,
+              "username": "dumdeedum0_o"
+            },
+            {
+              "end": 30,
+              "id": "1876297991738335232",
+              "start": 18,
+              "username": "halalboozee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117549869976223753",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117329739748897145",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dumdeedum0_o: @halalboozee The world is such a shitty place that they'll blame the woman for getting raped and not the man for raping t…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1798174138156097536",
+        "conversation_id": "2117264836409094550",
+        "created_at": "2026-11-02T18:55:22.000Z",
+        "display_text_range": [
+          13,
+          246
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T19:55:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117329739748897145"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1876297991738335232",
+              "start": 0,
+              "username": "halalboozee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117329739748897145",
+        "in_reply_to_user_id": "1876297991738335232",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2343,
+          "like_count": 100,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117264836409094550",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@halalboozee The world is such a shitty place that they'll blame the woman for getting raped and not the man for raping the woman. If only these trashy males learn to keep their damn dick tucked in their pants...the world would work better today."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2117549876590616774",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 814,
+          "following_count": 725,
+          "like_count": 3296,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2559
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-05T02:05:18.000Z",
+        "description": "What you need twin\nsesky nemjoooon",
+        "id": "1798174138156097536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117519104391147708",
+        "name": "Lost in joon's eyes⁷",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1798174138156097536/1793686287",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044065963021324288/5eN4QaN6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 40,
+          "like_count": 14378,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 1130
+        },
+        "url": "",
+        "username": "dumdeedum0_o",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-06T16:01:49.000Z",
+        "description": "doomed",
+        "id": "1876297991738335232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117511262384918933",
+        "name": "m✧",
+        "pinned_tweet_id": "2108576344376570254",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1876297991738335232/1793464245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116567661488549888/TXJDcb4q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2642,
+          "following_count": 2305,
+          "like_count": 37901,
+          "listed_count": 14,
+          "media_count": 110,
+          "tweet_count": 22177
+        },
+        "url": "",
+        "username": "halalboozee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

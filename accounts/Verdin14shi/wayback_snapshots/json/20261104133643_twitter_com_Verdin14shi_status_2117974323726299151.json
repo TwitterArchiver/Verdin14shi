@@ -1,0 +1,563 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117956947685306368"
+      ],
+      "media_source_tweet_id": [
+        "2117957566403879178"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117974323726299151",
+    "created_at": "2026-11-04T13:36:43.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T14:36:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117974323726299151"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 19,
+          "tag": "酥式音乐"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1737507370031611904",
+          "start": 3,
+          "username": "Fennel_Homura"
+        },
+        {
+          "end": 76,
+          "id": "2065814331250651136",
+          "start": 65,
+          "username": "RenChanXoX"
+        },
+        {
+          "end": 88,
+          "id": "2037575598730584064",
+          "start": 77,
+          "username": "RenChanT_T"
+        },
+        {
+          "end": 106,
+          "id": "2102934288392232960",
+          "start": 90,
+          "username": "tangangqinmao20"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qfZCItPa3a",
+          "end": 130,
+          "expanded_url": "https://x.com/Fennel_Homura/status/2117957566403879178/video/1",
+          "media_key": "13_2117956947685306368",
+          "start": 107,
+          "url": "https://t.co/qfZCItPa3a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117974323726299151",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2117956947685306368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117957566403879178",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Fennel_Homura: #酥式音乐【升级2.0】\n\n一人一合酥为了再次讨好弹钢琴，亲自再演唱\n《天上太阳红彤彤》\n\n@RenChanXoX @RenChanT_T \n@tangangqinmao20 https://t.co/qfZCItPa3a"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 89489,
+        "height": 480,
+        "media_key": "13_2117956947685306368",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117956947685306368/img/aDLXlR3MkHU1cwnB.jpg",
+        "public_metrics": {
+          "view_count": 33
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117956947685306368/vid/avc1/360x270/7-KxpfOeUXhDG4JY.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117956947685306368/vid/avc1/480x360/lWsSJVz_O3ssmVFa.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117956947685306368/vid/avc1/640x480/bmIU7stEAmeQdE0q.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117956947685306368/pl/X0_ie6FR6jMS7tTm.m3u8?tag=14"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117956947685306368"
+          ],
+          "media_source_tweet_id": [
+            "2117957566403879178"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117974323726299151",
+        "created_at": "2026-11-04T13:36:43.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:36:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117974323726299151"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "酥式音乐"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1737507370031611904",
+              "start": 3,
+              "username": "Fennel_Homura"
+            },
+            {
+              "end": 76,
+              "id": "2065814331250651136",
+              "start": 65,
+              "username": "RenChanXoX"
+            },
+            {
+              "end": 88,
+              "id": "2037575598730584064",
+              "start": 77,
+              "username": "RenChanT_T"
+            },
+            {
+              "end": 106,
+              "id": "2102934288392232960",
+              "start": 90,
+              "username": "tangangqinmao20"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qfZCItPa3a",
+              "end": 130,
+              "expanded_url": "https://x.com/Fennel_Homura/status/2117957566403879178/video/1",
+              "media_key": "13_2117956947685306368",
+              "start": 107,
+              "url": "https://t.co/qfZCItPa3a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117974323726299151",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117956947685306368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117957566403879178",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Fennel_Homura: #酥式音乐【升级2.0】\n\n一人一合酥为了再次讨好弹钢琴，亲自再演唱\n《天上太阳红彤彤》\n\n@RenChanXoX @RenChanT_T \n@tangangqinmao20 https://t.co/qfZCItPa3a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117956947685306368"
+          ]
+        },
+        "author_id": "1737507370031611904",
+        "conversation_id": "2117957566403879178",
+        "created_at": "2026-11-04T12:30:08.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:30:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117957566403879178"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "酥式音乐"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 57,
+              "id": "2065814331250651136",
+              "start": 46,
+              "username": "RenChanXoX"
+            },
+            {
+              "end": 69,
+              "id": "2037575598730584064",
+              "start": 58,
+              "username": "RenChanT_T"
+            },
+            {
+              "end": 87,
+              "id": "2102934288392232960",
+              "start": 71,
+              "username": "tangangqinmao20"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qfZCItPa3a",
+              "end": 111,
+              "expanded_url": "https://x.com/Fennel_Homura/status/2117957566403879178/video/1",
+              "media_key": "13_2117956947685306368",
+              "start": 88,
+              "url": "https://t.co/qfZCItPa3a"
+            },
+            {
+              "display_url": "x.com/Fennel_Homura/…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/Fennel_Homura/status/2108791620321882264",
+              "start": 112,
+              "url": "https://t.co/T5nBrOW1qW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117957566403879178",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117956947685306368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108791620321882264",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#酥式音乐【升级2.0】\n\n一人一合酥为了再次讨好弹钢琴，亲自再演唱\n《天上太阳红彤彤》\n\n@RenChanXoX @RenChanT_T \n@tangangqinmao20 https://t.co/qfZCItPa3a https://t.co/T5nBrOW1qW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2117974323726299151",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "pinned_tweet_id": "2117963631925289255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 842,
+          "following_count": 735,
+          "like_count": 3338,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 2597
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-20T16:17:08.000Z",
+        "description": "我在天上摘棉花糖\n#我的跨观 #窝的史观 #窝的三观 #为赋新词强说愁\n一个正常人/理科诗人/赛博古人/右倾左人/左倾右人\n普通朋友@AlexJINDER\n偶尔批发疯话",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 14,
+                "start": 9,
+                "tag": "我的跨观"
+              },
+              {
+                "end": 20,
+                "start": 15,
+                "tag": "窝的史观"
+              },
+              {
+                "end": 26,
+                "start": 21,
+                "tag": "窝的三观"
+              },
+              {
+                "end": 35,
+                "start": 27,
+                "tag": "为赋新词强说愁"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 77,
+                "start": 66,
+                "username": "AlexJINDER"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "drive.google.com/file/d/1FMsjjb…",
+                "end": 23,
+                "expanded_url": "http://drive.google.com/file/d/1FMsjjb_hNdIzv_Oxl-UJNbZcoAHKuMwk/view",
+                "start": 0,
+                "url": "https://t.co/jOMUx795k4"
+              }
+            ]
+          }
+        },
+        "id": "1737507370031611904",
+        "is_identity_verified": false,
+        "location": "二号降落场",
+        "most_recent_tweet_id": "2117973868321329284",
+        "name": "轩缘·晓虹焰🌹🍥",
+        "pinned_tweet_id": "2116921065410814243",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737507370031611904/1786456348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116909241281978368/kqsTUYu5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 548,
+          "following_count": 581,
+          "like_count": 3936,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 2018
+        },
+        "url": "https://t.co/jOMUx795k4",
+        "username": "Fennel_Homura",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T15:12:55.000Z",
+        "description": "Chinese🇨🇳🇹🇼/14y./Socialist🌹/#StandWithUkraine 🇺🇦💪/LGBTQIA+🏳️‍🌈🏳️‍⚧️\n@RenChanT_T ⬅️💗我是蓮花酥呀！\n🐱：@misumikaede3 @asuka_ra1n",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 45,
+                "start": 28,
+                "tag": "StandWithUkraine"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 79,
+                "start": 68,
+                "username": "RenChanT_T"
+              },
+              {
+                "end": 106,
+                "start": 93,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 118,
+                "start": 107,
+                "username": "asuka_ra1n"
+              }
+            ]
+          }
+        },
+        "id": "2065814331250651136",
+        "is_identity_verified": false,
+        "location": "China🇨🇳",
+        "most_recent_tweet_id": "2117936580069609734",
+        "name": "汪洋蓮花酥🌹🏳️‍🌈",
+        "pinned_tweet_id": "2114440580482879556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065814331250651136/1793542589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116872431008874496/Qvypxy8x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 873,
+          "following_count": 481,
+          "like_count": 13606,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1793
+        },
+        "url": "",
+        "username": "RenChanXoX",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-27T17:01:04.000Z",
+        "description": "\"Liberté, égalité, fraternité\"\n\nSocDem🌹⬅️/🏳️‍🌈🏳️‍⚧️ 撑平权✊/地球无国界🇺🇳🌍☮️❤️🤝🕊️/Anti-Fascist👊🚫⚡️\n\n想要变得更可爱💛🤍💜🖤🥺",
+        "id": "2037575598730584064",
+        "is_identity_verified": false,
+        "location": "人人友爱的天国",
+        "most_recent_tweet_id": "2117961327335641248",
+        "name": "東洋蓮花酥🏳️‍🌈🏳️‍⚧️🌹⚙️",
+        "pinned_tweet_id": "2116028053478633613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037575598730584064/1787783909",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079425858989912064/VLFzMkJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1323,
+          "following_count": 600,
+          "like_count": 25920,
+          "listed_count": 2,
+          "media_count": 187,
+          "tweet_count": 2405
+        },
+        "url": "",
+        "username": "RenChanT_T",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T01:34:15.000Z",
+        "description": "老公@tangangqinmao12\n反毛贼我操你妈逼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 2,
+                "username": "tangangqinmao12"
+              }
+            ]
+          }
+        },
+        "id": "2102934288392232960",
+        "is_identity_verified": false,
+        "location": "反毛贱畜屠宰场",
+        "most_recent_tweet_id": "2110291108257546435",
+        "name": "弹钢琴",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102934288392232960/1790213732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106968956355653632/Vfa5TASP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 7,
+          "like_count": 329,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "tangangqinmao20",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

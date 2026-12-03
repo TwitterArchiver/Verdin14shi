@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123610444329803776",
+        "3_2123610452781309953"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2123610462625337429",
+    "created_at": "2026-11-20T02:52:43.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T03:52:31.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123610410905387497",
+      "2123610462625337429"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/bH7gkNRvvj",
+          "end": 106,
+          "expanded_url": "https://x.com/Verdin14shi/status/2123610462625337429/photo/1",
+          "media_key": "3_2123610444329803776",
+          "start": 83,
+          "url": "https://t.co/bH7gkNRvvj"
+        },
+        {
+          "display_url": "pic.x.com/bH7gkNRvvj",
+          "end": 106,
+          "expanded_url": "https://x.com/Verdin14shi/status/2123610462625337429/photo/2",
+          "media_key": "3_2123610452781309953",
+          "start": 83,
+          "url": "https://t.co/bH7gkNRvvj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123610462625337429",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123610444329803776"
+      },
+      {
+        "media_key": "3_2123610452781309953"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "急需一个 Muse 邀请码喵\n\n如果你有邀请码，还没达到满额度喵\n\n评论区留下你的邀请码喵\n\n一起来互助喵\n我的邀请码：DDGNS5，还有三十次额度喵，欢迎来使用喵 https://t.co/bH7gkNRvvj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 830,
+        "media_key": "3_2123610395785015296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXiUZ1IXsAArmz4.jpg",
+        "width": 870
+      },
+      {
+        "height": 830,
+        "media_key": "3_2123610444329803776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXiUcp-WYAAtFbn.jpg",
+        "width": 870
+      },
+      {
+        "height": 2510,
+        "media_key": "3_2123610452781309953",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXiUdJdWIAEf5da.jpg",
+        "width": 1156
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123610395785015296"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123610410905387497",
+        "created_at": "2026-11-20T02:52:31.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:52:31.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123610410905387497",
+          "2123610462625337429"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mhG0wzCwZt",
+              "end": 106,
+              "expanded_url": "https://x.com/Verdin14shi/status/2123610410905387497/photo/1",
+              "media_key": "3_2123610395785015296",
+              "start": 83,
+              "url": "https://t.co/mhG0wzCwZt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123610410905387497",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123610395785015296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "急需一个 Muse 邀请码喵\n\n如果你有邀请码，还没达到满额度喵\n\n评论区留下你的邀请码喵\n\n一起来互助喵\n我的邀请码：DDGNS5，还有三十次额度喵，欢迎来使用喵 https://t.co/mhG0wzCwZt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123610444329803776",
+            "3_2123610452781309953"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123610462625337429",
+        "created_at": "2026-11-20T02:52:43.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:52:31.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123610410905387497",
+          "2123610462625337429"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bH7gkNRvvj",
+              "end": 106,
+              "expanded_url": "https://x.com/Verdin14shi/status/2123610462625337429/photo/1",
+              "media_key": "3_2123610444329803776",
+              "start": 83,
+              "url": "https://t.co/bH7gkNRvvj"
+            },
+            {
+              "display_url": "pic.x.com/bH7gkNRvvj",
+              "end": 106,
+              "expanded_url": "https://x.com/Verdin14shi/status/2123610462625337429/photo/2",
+              "media_key": "3_2123610452781309953",
+              "start": 83,
+              "url": "https://t.co/bH7gkNRvvj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123610462625337429",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123610444329803776"
+          },
+          {
+            "media_key": "3_2123610452781309953"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "急需一个 Muse 邀请码喵\n\n如果你有邀请码，还没达到满额度喵\n\n评论区留下你的邀请码喵\n\n一起来互助喵\n我的邀请码：DDGNS5，还有三十次额度喵，欢迎来使用喵 https://t.co/bH7gkNRvvj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2123610462625337429",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 978,
+          "following_count": 571,
+          "like_count": 4058,
+          "listed_count": 1,
+          "media_count": 175,
+          "tweet_count": 2973
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

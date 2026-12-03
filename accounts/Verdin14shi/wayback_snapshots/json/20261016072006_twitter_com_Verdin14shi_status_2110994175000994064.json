@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2110994175000994064",
+    "created_at": "2026-10-16T07:20:06.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T08:20:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110994175000994064"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2086703565448564736",
+          "start": 3,
+          "username": "You_Takashi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110994175000994064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110764447816098276",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @You_Takashi: 开小证大证被拒？教你怎样闹的比家长还凶！证是闹出来的！\n注意：本文所提到的“闹”，并非指寻衅滋事，而是通过合法手段争取自己的权益，不涉及违法行为，特此声明。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2110994175000994064",
+        "created_at": "2026-10-16T07:20:06.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:20:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110994175000994064"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2086703565448564736",
+              "start": 3,
+              "username": "You_Takashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110994175000994064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110764447816098276",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @You_Takashi: 开小证大证被拒？教你怎样闹的比家长还凶！证是闹出来的！\n注意：本文所提到的“闹”，并非指寻衅滋事，而是通过合法手段争取自己的权益，不涉及违法行为，特此声明。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086703565448564736",
+        "conversation_id": "2110764447816098276",
+        "created_at": "2026-10-15T16:07:15.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:07:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110764447816098276"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110764447816098276",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "开小证大证被拒？教你怎样闹的比家长还凶！证是闹出来的！\n注意：本文所提到的“闹”，并非指寻衅滋事，而是通过合法手段争取自己的权益，不涉及违法行为，特此声明。\n开小证大证被拒，无非就是两种情况，要么因为家长，要么因为共病，最典型的一个例子，某家长因为医院给其子女开了证，闹到公安局，于是医院不敢开了。\n这表示什么？一个人对医院的医疗决策不满意，可以要求公安介入，且最终医院会对此作出改变，记住这一点。\n破局之法也十分简单，不给开证你也闹到公安局，闹的比家长还凶，医院权衡之下自然就给你开证了，这是按闹分配的一种实践。\n怎么操作呢？医生表示拒绝开小证大证后，向其再次确定原因及态度，仍拒绝开具的，当场掏出手机拨打110，对接线员说：“xx医院x号楼x层x诊室发生医疗纠纷，请立刻派警员处理。xx医院x号楼x层x诊室发生医疗纠纷，请立刻派警员处理。”并询问接线员是否听清，回答听清后直接挂断电话，等待警员到来。你的报警内容每一句都是事实，并非报假警。\n警察到达后说明情况，表示自己确实患有易性症，医院理应向你开具带有此诊断的病历及诊断证明，这是你的合法权利。医院却已xx为由拒绝开具，你不认可医院的行为，自己有医疗决策自主权，不接受医院的说法。自己已得知其他人通过要求公安机关介入最终成功改变医院决策的例子，所以此次报警是完全合情合理的。你要求医院立刻为你出具带有易性症的病历及诊断证明。\n接下来自由发挥，就是不妥协，最后大概率进公安局调解室，此时成功拿到证就罢，不能拿到证就离开，回家后在12345市长热线及国内外社交媒体上反馈。\n这一套连招下来什么证开不到？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 2242,
+          "like_count": 54,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "开小证大证被拒？教你怎样闹的比家长还凶！证是闹出来的！\n注意：本文所提到的“闹”，并非指寻衅滋事，而是通过合法手段争取自己的权益，不涉及违法行为，特此声明。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2110994175000994064",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 769,
+          "following_count": 705,
+          "like_count": 2990,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 2320
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜二次HRT 26.10.13｜小证5张大证1张｜双相停药｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110984786806538346",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 487,
+          "following_count": 36,
+          "like_count": 973,
+          "listed_count": 2,
+          "media_count": 41,
+          "tweet_count": 361
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

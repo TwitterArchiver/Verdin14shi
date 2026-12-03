@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2127346657826365562",
+    "created_at": "2026-11-30T10:35:20.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T11:35:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127350763496296506"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2091101910791081984",
+          "start": 0,
+          "username": "yuyanyukymn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127350763496296506",
+    "in_reply_to_user_id": "2091101910791081984",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127346657826365562",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuyanyukymn 扎啤吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2127346657826365562",
+        "created_at": "2026-11-30T10:35:20.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:35:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127350763496296506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2091101910791081984",
+              "start": 0,
+              "username": "yuyanyukymn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127350763496296506",
+        "in_reply_to_user_id": "2091101910791081984",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127346657826365562",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuyanyukymn 扎啤吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091101910791081984",
+        "conversation_id": "2127346657826365562",
+        "created_at": "2026-11-30T10:19:02.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:19:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127346657826365562"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127346657826365562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 59,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我被我妈批迷信了……太奇怪了，她跟我说她是基督徒，然后又说了句不能信迷信。。why？emmmmmm，她的意思是说信基督是科学的是这样吗？，，好吧她年纪大了随她去吧，开心就好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2127350763496296506",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 596,
+          "like_count": 4726,
+          "listed_count": 2,
+          "media_count": 190,
+          "tweet_count": 3283
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T09:56:49.000Z",
+        "description": "雨燕羽，英文名的话是illusion cytheron，大家叫我羽酱或者IC就可以啦\n匿名信箱：https://t.co/f3CW4iL78Z",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuyanyukym",
+                "end": 71,
+                "expanded_url": "https://ngl.link/yuyanyukym",
+                "start": 48,
+                "url": "https://t.co/f3CW4iL78Z"
+              }
+            ]
+          }
+        },
+        "id": "2091101910791081984",
+        "is_identity_verified": false,
+        "location": "Veritate ·仙女座",
+        "most_recent_tweet_id": "2127350683959746841",
+        "name": "yuyanyu",
+        "pinned_tweet_id": "2116334357891973480",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091101910791081984/1787552872",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120199236713402368/WEvSRebO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 1458,
+          "like_count": 1693,
+          "listed_count": 3,
+          "media_count": 46,
+          "tweet_count": 1456
+        },
+        "url": "",
+        "username": "yuyanyukymn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124615353108254994",
+    "created_at": "2026-11-23T01:10:01.000Z",
+    "display_text_range": [
+      27,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T02:10:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124671780950564868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2122772308293197824",
+          "start": 0,
+          "username": "SIChinalove"
+        },
+        {
+          "end": 26,
+          "id": "164224930",
+          "start": 13,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124671780950564868",
+    "in_reply_to_user_id": "2122772308293197824",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124618484139307296",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SIChinalove @MinakoOikawa 扎啤，那他妈是社会压迫导致的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124615353108254994",
+        "created_at": "2026-11-23T01:10:01.000Z",
+        "display_text_range": [
+          27,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T02:10:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124671780950564868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2122772308293197824",
+              "start": 0,
+              "username": "SIChinalove"
+            },
+            {
+              "end": 26,
+              "id": "164224930",
+              "start": 13,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124671780950564868",
+        "in_reply_to_user_id": "2122772308293197824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124618484139307296",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SIChinalove @MinakoOikawa 扎啤，那他妈是社会压迫导致的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122772308293197824",
+        "conversation_id": "2124615353108254994",
+        "created_at": "2026-11-22T21:38:14.000Z",
+        "display_text_range": [
+          14,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T22:38:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124618484139307296"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "164224930",
+              "start": 0,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124618484139307296",
+        "in_reply_to_user_id": "164224930",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 178,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124617768142303622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinakoOikawa 从开始只是想变性 到后来的吃糖 最后到改花刀自毁 我看到过无数这样的例子 我希望你能意识到这一点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124671780950564868",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 601,
+          "like_count": 4329,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3080
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T19:23:32.000Z",
+        "description": "正常人",
+        "id": "2122772308293197824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124627088296837374",
+        "name": "祀SI",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122773055697309696/kt3JjWK8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 11,
+          "like_count": 2,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 437
+        },
+        "url": "",
+        "username": "SIChinalove",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2124623023458394417",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29016,
+          "following_count": 6392,
+          "like_count": 100798,
+          "listed_count": 155,
+          "media_count": 2878,
+          "tweet_count": 70721
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

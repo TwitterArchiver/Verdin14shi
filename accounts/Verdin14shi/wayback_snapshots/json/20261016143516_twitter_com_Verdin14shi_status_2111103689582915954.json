@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111053716937670656",
+        "3_2111053740513914881"
+      ],
+      "media_source_tweet_id": [
+        "2111053756041232856",
+        "2111053756041232856"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2111103689582915954",
+    "created_at": "2026-10-16T14:35:16.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T15:35:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111103689582915954"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2092971438521077760",
+          "start": 3,
+          "username": "zza2ku"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Following the fall of the Soviet Union, several legal changes were made in Russia that strengthened LGBTQ rights. Radzhana Buyantueva writes that while these changes had a positive impact during the 1990s, their legacy has largely been undone during Vladimir Putin’s leadership. The fall of the Soviet Union was accompanied by the liberalisation of society, including the legalisation of homosexuality in 1993. A few years later, Russian criminal law made heterosexual and same-sex relations equal in terms of",
+          "display_url": "blogs.lse.ac.uk/europpblog/202…",
+          "end": 82,
+          "expanded_url": "https://blogs.lse.ac.uk/europpblog/2023/02/21/a-history-of-lgbtq-rights-in-modern-russia-from-progress-to-despair/#1",
+          "images": [
+            {
+              "height": 335,
+              "url": "https://pbs.twimg.com/news_img/2111053758121512960/B1vugShY?format=jpg&name=orig",
+              "width": 670
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2111053758121512960/B1vugShY?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 59,
+          "status": 200,
+          "title": "A history of LGBTQ rights in modern Russia: From progress to despair - LSE European Politics",
+          "unwound_url": "https://blogs.lse.ac.uk/europpblog/2023/02/21/a-history-of-lgbtq-rights-in-modern-russia-from-progress-to-despair/#1",
+          "url": "https://t.co/ezkvimELLs"
+        },
+        {
+          "display_url": "zh.wikipedia.org/zh-cn/%E4%BF%8…",
+          "end": 106,
+          "expanded_url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%BE%85%E6%96%AFLGBT%E6%AC%8A%E7%9B%8A",
+          "images": [
+            {
+              "height": 745,
+              "url": "https://pbs.twimg.com/news_img/2111051228964651008/j5mxoDo_?format=jpg&name=orig",
+              "width": 1280
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2111051228964651008/j5mxoDo_?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 83,
+          "status": 200,
+          "title": "俄罗斯LGBT权益 - 维基百科，自由的百科全书",
+          "unwound_url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%BE%85%E6%96%AFLGBT%E6%AC%8A%E7%9B%8A",
+          "url": "https://t.co/sBC08HoIll"
+        },
+        {
+          "display_url": "pic.x.com/HCM99XeHTi",
+          "end": 130,
+          "expanded_url": "https://x.com/zza2ku/status/2111053756041232856/photo/1",
+          "media_key": "3_2111053716937670656",
+          "start": 107,
+          "url": "https://t.co/HCM99XeHTi"
+        },
+        {
+          "display_url": "pic.x.com/HCM99XeHTi",
+          "end": 130,
+          "expanded_url": "https://x.com/zza2ku/status/2111053756041232856/photo/1",
+          "media_key": "3_2111053740513914881",
+          "start": 107,
+          "url": "https://t.co/HCM99XeHTi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111103689582915954",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111053716937670656"
+      },
+      {
+        "media_key": "3_2111053740513914881"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111053756041232856",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zza2ku: 冷知识：2018后，2023年前，俄罗斯跨性别者更改法侓性别无需手术，甚至连激素治疗都不需要\nhttps://t.co/ezkvimELLs\nhttps://t.co/sBC08HoIll https://t.co/HCM99XeHTi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1113,
+        "media_key": "3_2111053716937670656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUv4K7PWgAAKHyn.jpg",
+        "width": 1080
+      },
+      {
+        "height": 846,
+        "media_key": "3_2111053740513914881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUv4MTEXcAEr9kN.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111053716937670656",
+            "3_2111053740513914881"
+          ],
+          "media_source_tweet_id": [
+            "2111053756041232856",
+            "2111053756041232856"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2111103689582915954",
+        "created_at": "2026-10-16T14:35:16.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:35:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111103689582915954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2092971438521077760",
+              "start": 3,
+              "username": "zza2ku"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Following the fall of the Soviet Union, several legal changes were made in Russia that strengthened LGBTQ rights. Radzhana Buyantueva writes that while these changes had a positive impact during the 1990s, their legacy has largely been undone during Vladimir Putin’s leadership. The fall of the Soviet Union was accompanied by the liberalisation of society, including the legalisation of homosexuality in 1993. A few years later, Russian criminal law made heterosexual and same-sex relations equal in terms of",
+              "display_url": "blogs.lse.ac.uk/europpblog/202…",
+              "end": 82,
+              "expanded_url": "https://blogs.lse.ac.uk/europpblog/2023/02/21/a-history-of-lgbtq-rights-in-modern-russia-from-progress-to-despair/#1",
+              "images": [
+                {
+                  "height": 335,
+                  "url": "https://pbs.twimg.com/news_img/2111053758121512960/B1vugShY?format=jpg&name=orig",
+                  "width": 670
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111053758121512960/B1vugShY?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 59,
+              "status": 200,
+              "title": "A history of LGBTQ rights in modern Russia: From progress to despair - LSE European Politics",
+              "unwound_url": "https://blogs.lse.ac.uk/europpblog/2023/02/21/a-history-of-lgbtq-rights-in-modern-russia-from-progress-to-despair/#1",
+              "url": "https://t.co/ezkvimELLs"
+            },
+            {
+              "display_url": "zh.wikipedia.org/zh-cn/%E4%BF%8…",
+              "end": 106,
+              "expanded_url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%BE%85%E6%96%AFLGBT%E6%AC%8A%E7%9B%8A",
+              "images": [
+                {
+                  "height": 745,
+                  "url": "https://pbs.twimg.com/news_img/2111051228964651008/j5mxoDo_?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111051228964651008/j5mxoDo_?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 83,
+              "status": 200,
+              "title": "俄罗斯LGBT权益 - 维基百科，自由的百科全书",
+              "unwound_url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%BE%85%E6%96%AFLGBT%E6%AC%8A%E7%9B%8A",
+              "url": "https://t.co/sBC08HoIll"
+            },
+            {
+              "display_url": "pic.x.com/HCM99XeHTi",
+              "end": 130,
+              "expanded_url": "https://x.com/zza2ku/status/2111053756041232856/photo/1",
+              "media_key": "3_2111053716937670656",
+              "start": 107,
+              "url": "https://t.co/HCM99XeHTi"
+            },
+            {
+              "display_url": "pic.x.com/HCM99XeHTi",
+              "end": 130,
+              "expanded_url": "https://x.com/zza2ku/status/2111053756041232856/photo/1",
+              "media_key": "3_2111053740513914881",
+              "start": 107,
+              "url": "https://t.co/HCM99XeHTi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111103689582915954",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111053716937670656"
+          },
+          {
+            "media_key": "3_2111053740513914881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111053756041232856",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zza2ku: 冷知识：2018后，2023年前，俄罗斯跨性别者更改法侓性别无需手术，甚至连激素治疗都不需要\nhttps://t.co/ezkvimELLs\nhttps://t.co/sBC08HoIll https://t.co/HCM99XeHTi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111053716937670656",
+            "3_2111053740513914881"
+          ]
+        },
+        "author_id": "2092971438521077760",
+        "conversation_id": "2111053756041232856",
+        "created_at": "2026-10-16T11:16:51.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T12:16:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111053756041232856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Following the fall of the Soviet Union, several legal changes were made in Russia that strengthened LGBTQ rights. Radzhana Buyantueva writes that while these changes had a positive impact during the 1990s, their legacy has largely been undone during Vladimir Putin’s leadership. The fall of the Soviet Union was accompanied by the liberalisation of society, including the legalisation of homosexuality in 1993. A few years later, Russian criminal law made heterosexual and same-sex relations equal in terms of",
+              "display_url": "blogs.lse.ac.uk/europpblog/202…",
+              "end": 70,
+              "expanded_url": "https://blogs.lse.ac.uk/europpblog/2023/02/21/a-history-of-lgbtq-rights-in-modern-russia-from-progress-to-despair/#1",
+              "images": [
+                {
+                  "height": 335,
+                  "url": "https://pbs.twimg.com/news_img/2111053758121512960/B1vugShY?format=jpg&name=orig",
+                  "width": 670
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111053758121512960/B1vugShY?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 47,
+              "status": 200,
+              "title": "A history of LGBTQ rights in modern Russia: From progress to despair - LSE European Politics",
+              "unwound_url": "https://blogs.lse.ac.uk/europpblog/2023/02/21/a-history-of-lgbtq-rights-in-modern-russia-from-progress-to-despair/#1",
+              "url": "https://t.co/ezkvimELLs"
+            },
+            {
+              "display_url": "zh.wikipedia.org/zh-cn/%E4%BF%8…",
+              "end": 94,
+              "expanded_url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%BE%85%E6%96%AFLGBT%E6%AC%8A%E7%9B%8A",
+              "images": [
+                {
+                  "height": 745,
+                  "url": "https://pbs.twimg.com/news_img/2111051228964651008/j5mxoDo_?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111051228964651008/j5mxoDo_?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 71,
+              "status": 200,
+              "title": "俄罗斯LGBT权益 - 维基百科，自由的百科全书",
+              "unwound_url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%BE%85%E6%96%AFLGBT%E6%AC%8A%E7%9B%8A",
+              "url": "https://t.co/sBC08HoIll"
+            },
+            {
+              "display_url": "pic.x.com/HCM99XeHTi",
+              "end": 118,
+              "expanded_url": "https://x.com/zza2ku/status/2111053756041232856/photo/1",
+              "media_key": "3_2111053716937670656",
+              "start": 95,
+              "url": "https://t.co/HCM99XeHTi"
+            },
+            {
+              "display_url": "pic.x.com/HCM99XeHTi",
+              "end": 118,
+              "expanded_url": "https://x.com/zza2ku/status/2111053756041232856/photo/1",
+              "media_key": "3_2111053740513914881",
+              "start": 95,
+              "url": "https://t.co/HCM99XeHTi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111053756041232856",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111053716937670656"
+          },
+          {
+            "media_key": "3_2111053740513914881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1007,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "冷知识：2018后，2023年前，俄罗斯跨性别者更改法侓性别无需手术，甚至连激素治疗都不需要\nhttps://t.co/ezkvimELLs\nhttps://t.co/sBC08HoIll https://t.co/HCM99XeHTi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2111103689582915954",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 770,
+          "following_count": 706,
+          "like_count": 2992,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 2323
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T13:46:37.000Z",
+        "description": "",
+        "id": "2092971438521077760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111086595847704970",
+        "name": "拆腻丝🏳️‍⚧️",
+        "pinned_tweet_id": "2110561371599307157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092971438521077760/1789967218",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094769799742267392/T7q_fo6d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 487,
+          "following_count": 220,
+          "like_count": 530,
+          "listed_count": 1,
+          "media_count": 783,
+          "tweet_count": 1659
+        },
+        "url": "",
+        "username": "zza2ku",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

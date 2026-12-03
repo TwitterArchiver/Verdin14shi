@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2119436625944224078",
+    "created_at": "2026-11-09T02:09:50.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:09:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119613404457603374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2088873256132751360",
+          "start": 0,
+          "username": "mtfxynmtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119613404457603374",
+    "in_reply_to_user_id": "2088873256132751360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119436625944224078",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mtfxynmtf 不会泄漏信息吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2119436618096603137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnAX_macAEvjNl.jpg",
+        "width": 1254
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119436618167894016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnAX_3aQAAKgGM.jpg",
+        "width": 1182
+      },
+      {
+        "height": 1695,
+        "media_key": "3_2119436618096611328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnAX_makAABwfh.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1753,
+        "media_key": "3_2119436618088267777",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnAX_kbQAElhjW.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2119436625944224078",
+        "created_at": "2026-11-09T02:09:50.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:09:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119613404457603374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2088873256132751360",
+              "start": 0,
+              "username": "mtfxynmtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119613404457603374",
+        "in_reply_to_user_id": "2088873256132751360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119436625944224078",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mtfxynmtf 不会泄漏信息吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119436618096603137",
+            "3_2119436618167894016",
+            "3_2119436618096611328",
+            "3_2119436618088267777"
+          ]
+        },
+        "author_id": "2088873256132751360",
+        "conversation_id": "2119436625944224078",
+        "created_at": "2026-11-08T14:27:23.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:27:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119436625944224078"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "药娘云的官方通知频道 我们的聊天群：t.me/MTFVPN 官方网站：药娘云.com",
+              "display_url": "t.me/YaoNiangYun",
+              "end": 104,
+              "expanded_url": "https://t.me/YaoNiangYun",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2119372716516212736/8lxSIE2H?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119372716516212736/8lxSIE2H?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 81,
+              "status": 200,
+              "title": "药娘云通知📢",
+              "unwound_url": "https://t.me/YaoNiangYun",
+              "url": "https://t.co/uRqx715GXs"
+            },
+            {
+              "description": "100GB 月付 ¥1.99 起 · 流媒体解锁 · 全平台客户端 · 支付宝 / 微信 / USDT",
+              "display_url": "药娘云.com",
+              "end": 130,
+              "expanded_url": "https://xn--9kqv4zdq7a.com/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2118532207572889600/f5WwtZxe?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2118532207572889600/f5WwtZxe?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 107,
+              "status": 200,
+              "title": "药娘云™官网｜高性价比机场，100GB 月付 ¥1.99 起",
+              "unwound_url": "https://xn--9kqv4zdq7a.com/",
+              "url": "https://t.co/9x2aiOypps"
+            },
+            {
+              "display_url": "pic.x.com/T6Uedc1641",
+              "end": 154,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2119436625944224078/photo/1",
+              "media_key": "3_2119436618096603137",
+              "start": 131,
+              "url": "https://t.co/T6Uedc1641"
+            },
+            {
+              "display_url": "pic.x.com/T6Uedc1641",
+              "end": 154,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2119436625944224078/photo/1",
+              "media_key": "3_2119436618167894016",
+              "start": 131,
+              "url": "https://t.co/T6Uedc1641"
+            },
+            {
+              "display_url": "pic.x.com/T6Uedc1641",
+              "end": 154,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2119436625944224078/photo/1",
+              "media_key": "3_2119436618096611328",
+              "start": 131,
+              "url": "https://t.co/T6Uedc1641"
+            },
+            {
+              "display_url": "pic.x.com/T6Uedc1641",
+              "end": 154,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2119436625944224078/photo/1",
+              "media_key": "3_2119436618088267777",
+              "start": 131,
+              "url": "https://t.co/T6Uedc1641"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119436625944224078",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119436618096603137"
+          },
+          {
+            "media_key": "3_2119436618167894016"
+          },
+          {
+            "media_key": "3_2119436618096611328"
+          },
+          {
+            "media_key": "3_2119436618088267777"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": true,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1735,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "各位买一下药娘云吧😭\n\n100G 每月 ¥1.99 起，1000G 每月只要 ¥5.55！这个价格有家宽是全网最低！\n\n有家宽！两块一个月有家宽！有家宽！\n\n💬 https://t.co/uRqx715GXs\n👉 https://t.co/9x2aiOypps https://t.co/T6Uedc1641"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2119613404457603374",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 913,
+          "following_count": 762,
+          "like_count": 3553,
+          "listed_count": 0,
+          "media_count": 149,
+          "tweet_count": 2700
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T06:21:25.000Z",
+        "description": "MtF 🏳️‍⚧️| 无证 🍥:2025/6/30|ENTP| 174厘米 | 65公斤| LGBT 🏳️‍🌈 | 不自残 | 不抽烟 | 不喝酒 |",
+        "id": "2088873256132751360",
+        "is_identity_verified": false,
+        "location": "抱着你！",
+        "most_recent_tweet_id": "2119587392432791843",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2117452479130673299",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088873256132751360/1786861540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117361010772484096/uXRSw2VX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 11,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 256
+        },
+        "url": "",
+        "username": "mtfxynmtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

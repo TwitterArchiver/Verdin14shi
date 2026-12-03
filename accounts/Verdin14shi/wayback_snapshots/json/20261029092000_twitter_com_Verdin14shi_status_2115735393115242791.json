@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2115735393115242791",
+    "created_at": "2026-10-29T09:20:00.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T10:20:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115735393115242791"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "130320246",
+          "start": 3,
+          "username": "DariusRochebin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115735393115242791",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 194
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115380489926160752",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DariusRochebin: «Mao, poète, prophète»\n\nLa presse française très louangeuse, à la mort de Mao en 1976. \n\nLe rappel que l’indulgence et…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 665,
+        "media_key": "3_2115380485744467968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtXWBGXoAAWCsL.jpg",
+        "width": 573
+      },
+      {
+        "height": 665,
+        "media_key": "3_2115380485710852096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtXWA-WsAAAtYC.jpg",
+        "width": 492
+      },
+      {
+        "height": 665,
+        "media_key": "3_2115380485752811520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtXWBIW8AAFDit.jpg",
+        "width": 761
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2115735393115242791",
+        "created_at": "2026-10-29T09:20:00.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115735393115242791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "130320246",
+              "start": 3,
+              "username": "DariusRochebin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115735393115242791",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 194
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115380489926160752",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DariusRochebin: «Mao, poète, prophète»\n\nLa presse française très louangeuse, à la mort de Mao en 1976. \n\nLe rappel que l’indulgence et…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115380485744467968",
+            "3_2115380485710852096",
+            "3_2115380485752811520"
+          ]
+        },
+        "author_id": "130320246",
+        "conversation_id": "2115380489926160752",
+        "created_at": "2026-10-28T09:49:45.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T10:49:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115380489926160752"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VY2xlxu99B",
+              "end": 301,
+              "expanded_url": "https://x.com/DariusRochebin/status/2115380489926160752/photo/1",
+              "media_key": "3_2115380485744467968",
+              "start": 278,
+              "url": "https://t.co/VY2xlxu99B"
+            },
+            {
+              "display_url": "pic.x.com/VY2xlxu99B",
+              "end": 301,
+              "expanded_url": "https://x.com/DariusRochebin/status/2115380489926160752/photo/1",
+              "media_key": "3_2115380485710852096",
+              "start": 278,
+              "url": "https://t.co/VY2xlxu99B"
+            },
+            {
+              "display_url": "pic.x.com/VY2xlxu99B",
+              "end": 301,
+              "expanded_url": "https://x.com/DariusRochebin/status/2115380489926160752/photo/1",
+              "media_key": "3_2115380485752811520",
+              "start": 278,
+              "url": "https://t.co/VY2xlxu99B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115380489926160752",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2115380485744467968"
+          },
+          {
+            "media_key": "3_2115380485710852096"
+          },
+          {
+            "media_key": "3_2115380485752811520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "«Mao, poète, prophète»\n\nLa presse française très louangeuse, à la mort de Mao en 1976. \n\nLe rappel que l’indulgence et même l’admiration pour Mao fut aussi le fait de milieux établis et même conservateurs (par Realpolitik, par certitude qu’il faut «tenir» la Chine, etc.). Jean d’Ormesson avouait lui-même ces ambiguïtés en les regrettant parfois. Tout anticommuniste qu’il fût, il bénéficiait de la sympathie du parti communiste chinois pour ses vues compréhensives. Scène surréaliste quand il était à l’UNESCO: «Nous voulons voir Monsieur d’Ormesson et lui seul», avait demandé la délégation du PCC - qui a toujours la mémoire longue…"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 257,
+          "impression_count": 133437,
+          "like_count": 1695,
+          "quote_count": 31,
+          "reply_count": 97,
+          "retweet_count": 194
+        },
+        "reply_settings": "everyone",
+        "text": "«Mao, poète, prophète»\n\nLa presse française très louangeuse, à la mort de Mao en 1976. \n\nLe rappel que l’indulgence et même l’admiration pour Mao fut aussi le fait de milieux établis et même conservateurs (par Realpolitik, par certitude qu’il faut «tenir» la Chine, etc.). Jean https://t.co/VY2xlxu99B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115735393115242791",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 709,
+          "like_count": 3130,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2434
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-04-06T23:57:39.000Z",
+        "description": "#Le20hdeDariusRochebin et le Grand Entretien",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 22,
+                "start": 0,
+                "tag": "Le20hdeDariusRochebin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/darius_rochebi…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/darius_rochebin/?hl=fr",
+                "start": 0,
+                "url": "https://t.co/RJevYUBYjZ"
+              }
+            ]
+          }
+        },
+        "id": "130320246",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115380489926160752",
+        "name": "Darius Rochebin",
+        "pinned_tweet_id": "2002435167718453396",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/130320246/1706655200",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1297519377630339072/U8XaoM-V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171840,
+          "following_count": 14091,
+          "like_count": 26956,
+          "listed_count": 861,
+          "media_count": 12563,
+          "tweet_count": 64998
+        },
+        "url": "https://t.co/RJevYUBYjZ",
+        "username": "DariusRochebin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

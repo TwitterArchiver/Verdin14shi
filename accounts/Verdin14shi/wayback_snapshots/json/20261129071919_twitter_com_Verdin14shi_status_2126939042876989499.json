@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126662452423069976",
+    "created_at": "2026-11-29T07:19:19.000Z",
+    "display_text_range": [
+      27,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T08:19:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126939042876989499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2083907119385067520",
+          "start": 0,
+          "username": "Yukizomecat"
+        },
+        {
+          "end": 26,
+          "id": "1300828282061877249",
+          "start": 13,
+          "username": "HANLIANYI331"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126939042876989499",
+    "in_reply_to_user_id": "2083907119385067520",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126938071895826872",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yukizomecat @HANLIANYI331 气笑了，贵圈真乱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126662452423069976",
+        "created_at": "2026-11-29T07:19:19.000Z",
+        "display_text_range": [
+          27,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:19:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126939042876989499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2083907119385067520",
+              "start": 0,
+              "username": "Yukizomecat"
+            },
+            {
+              "end": 26,
+              "id": "1300828282061877249",
+              "start": 13,
+              "username": "HANLIANYI331"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126939042876989499",
+        "in_reply_to_user_id": "2083907119385067520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126938071895826872",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yukizomecat @HANLIANYI331 气笑了，贵圈真乱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083907119385067520",
+        "conversation_id": "2126662452423069976",
+        "created_at": "2026-11-29T07:15:27.000Z",
+        "display_text_range": [
+          41,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:15:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126938071895826872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            },
+            {
+              "end": 26,
+              "id": "1300828282061877249",
+              "start": 13,
+              "username": "HANLIANYI331"
+            },
+            {
+              "end": 40,
+              "id": "164224930",
+              "start": 27,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126938071895826872",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126662452423069976",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi @HANLIANYI331 @MinakoOikawa 没事，还有反转"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126939042876989499",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 593,
+          "like_count": 4673,
+          "listed_count": 2,
+          "media_count": 187,
+          "tweet_count": 3255
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-08-02T13:26:37.000Z",
+        "description": "构建社区和 AI 工具 | 开发者，高三生，坐标长沙\n\nINFP，She/It。\n@Moonrend_com\n我会一直恨平台不公的判决和举报的人......",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 41,
+                "username": "Moonrend_com"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "moonrend.com",
+                "end": 23,
+                "expanded_url": "http://moonrend.com",
+                "start": 0,
+                "url": "https://t.co/hNxi8wPoXp"
+              }
+            ]
+          }
+        },
+        "id": "2083907119385067520",
+        "is_identity_verified": false,
+        "location": "Moonrend LLC",
+        "most_recent_tweet_id": "2126938071895826872",
+        "name": "孙悟元🍥",
+        "pinned_tweet_id": "2118229435887579539",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083907119385067520/1788101824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118231950335033344/OQ7AEVWf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 709,
+          "following_count": 602,
+          "like_count": 505,
+          "listed_count": 1,
+          "media_count": 104,
+          "tweet_count": 306
+        },
+        "url": "https://t.co/hNxi8wPoXp",
+        "username": "Yukizomecat",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-01T16:10:13.000Z",
+        "description": "跨性别女性｜01年｜艺术学本科毕业、法学在读｜约十年危机干预和救助经历，曾为此散尽了个人的所有青春和财富\n\n我会记录十几年来的跨性别女性社群的生存境况，她们又是如何燃尽生命帮助其他人的。还有我自己的见闻和救助经历，如果想了解，可以查看我的很多早期的历史推文\n\n如果想和我互相关注，可以转发我的推文，我会关注转我推文的人",
+        "id": "1300828282061877249",
+        "is_identity_verified": true,
+        "location": "涟漪危机干预小组",
+        "most_recent_tweet_id": "2126696828913721731",
+        "name": "寒涟漪",
+        "pinned_tweet_id": "1883074968147431756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1300828282061877249/1683794048",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1701586146395127808/nXiZPlAl_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44174,
+          "following_count": 4661,
+          "like_count": 3150,
+          "listed_count": 5,
+          "media_count": 476,
+          "tweet_count": 3613
+        },
+        "url": "",
+        "username": "HANLIANYI331",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

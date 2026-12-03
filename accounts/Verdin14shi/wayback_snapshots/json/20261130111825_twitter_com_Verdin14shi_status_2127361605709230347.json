@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2127353891184676945",
+    "created_at": "2026-11-30T11:18:25.000Z",
+    "display_text_range": [
+      15,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T12:18:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127361605709230347"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1716000108003946496",
+          "start": 0,
+          "username": "steampork_114"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127361605709230347",
+    "in_reply_to_user_id": "1716000108003946496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127353891184676945",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@steampork_114 这什么傻逼文章"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2127353891184676945",
+        "created_at": "2026-11-30T11:18:25.000Z",
+        "display_text_range": [
+          15,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:18:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127361605709230347"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1716000108003946496",
+              "start": 0,
+              "username": "steampork_114"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127361605709230347",
+        "in_reply_to_user_id": "1716000108003946496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127353891184676945",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@steampork_114 这什么傻逼文章"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1716000108003946496",
+        "conversation_id": "2127353891184676945",
+        "created_at": "2026-11-30T10:47:46.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:47:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127353891184676945"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127353891184676945",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 191,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天语文议论文阅读练习有一篇关于教育部发布《关于防止青少年男性女性化的决定》的议论文\n读到这篇文章的时候，全体同学齐刷刷的看向了我。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2127361605709230347",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 596,
+          "like_count": 4732,
+          "listed_count": 2,
+          "media_count": 190,
+          "tweet_count": 3287
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-22T07:54:52.000Z",
+        "description": "老婆💗: @luna4rzd\n———————————\nMTF｜HRT2026.2.22🏳️‍⚧️🍥｜找了三次晶的学生｜昵称：猪排，stmpk｜生产日期2012.3.18｜靠老婆的泰补活着…｜坐标北京｜出柜2026.4｜家长党",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "luna4rzd"
+              }
+            ]
+          }
+        },
+        "id": "1716000108003946496",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2127355713303572867",
+        "name": "stmpk_114挽柔 🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2104875906754113982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1716000108003946496/1785297663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082311453407944704/q1IRSlvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1979,
+          "following_count": 1547,
+          "like_count": 6298,
+          "listed_count": 2,
+          "media_count": 99,
+          "tweet_count": 545
+        },
+        "url": "",
+        "username": "steampork_114",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

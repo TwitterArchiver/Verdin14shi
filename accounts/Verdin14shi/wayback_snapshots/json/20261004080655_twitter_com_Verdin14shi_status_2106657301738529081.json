@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+          "id": "1552291412820893697",
+          "name": "Education Business"
+        }
+      }
+    ],
+    "conversation_id": "2106657301738529081",
+    "created_at": "2026-10-04T08:06:55.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T09:06:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106657301738529081"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhoujunhong202…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/zhoujunhong2024/status/2106617994252325359",
+          "start": 35,
+          "url": "https://t.co/20nnuH3KGd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106657301738529081",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106617994252325359",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "过程全错\n答案对了只给一分\n这是遗传🤣🤣🤣\n⏰教育问题都黑不到点上😅 https://t.co/20nnuH3KGd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106617989558833152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTw15nEaEAAqioi.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          }
+        ],
+        "conversation_id": "2106657301738529081",
+        "created_at": "2026-10-04T08:06:55.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T09:06:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106657301738529081"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhoujunhong202…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/zhoujunhong2024/status/2106617994252325359",
+              "start": 35,
+              "url": "https://t.co/20nnuH3KGd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106657301738529081",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106617994252325359",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "过程全错\n答案对了只给一分\n这是遗传🤣🤣🤣\n⏰教育问题都黑不到点上😅 https://t.co/20nnuH3KGd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106617989558833152"
+          ]
+        },
+        "author_id": "1766722039795294208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          }
+        ],
+        "conversation_id": "2106617994252325359",
+        "created_at": "2026-10-04T05:30:43.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:30:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106617994252325359"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LB4ZGJcwMk",
+              "end": 141,
+              "expanded_url": "https://x.com/zhoujunhong2024/status/2106617994252325359/photo/1",
+              "media_key": "3_2106617989558833152",
+              "start": 118,
+              "url": "https://t.co/LB4ZGJcwMk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106617994252325359",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106617989558833152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "中国的中小学教育，真的有毒！☠️\n\n今天和孩子视频，才知道大儿子的近视已经涨到400度了，他还不满10岁，正在读小学四年级，老二也已经接近200度，还不满8岁，正在读小学二年级。\n\n我和孩子爸爸也都是近视眼。一家五口，四个人戴着眼镜。\n\n看着孩子们小小年纪就戴上厚厚的镜片，做母亲的心里满是无奈与酸楚。孩子本该拥有明亮的眼睛和快乐的童年，而不是过早被沉重的学习负担和长时间用眼占据。可身处这样的教育大环境，他们被迫承受着许多本不该承受的压力，连宝贵的视力，也在一点点被牺牲。\n\n身在异国，鞭长莫及，除了心疼，更多的是对中国应试教育模式的痛恨。\n\n神啊，求你保守我的孩子，也愿中国的应试教育制度早日终结。🙏"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4184,
+          "like_count": 33,
+          "quote_count": 1,
+          "reply_count": 34,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "中国的中小学教育，真的有毒！☠️\n\n今天和孩子视频，才知道大儿子的近视已经涨到400度了，他还不满10岁，正在读小学四年级，老二也已经接近200度，还不满8岁，正在读小学二年级。\n\n我和孩子爸爸也都是近视眼。一家五口，四个人戴着眼镜。 https://t.co/LB4ZGJcwMk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106657301738529081",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 689,
+          "like_count": 2651,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2186
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-10T07:05:44.000Z",
+        "description": "周君红，海外律盟创始人，民主党党员，湖南人，基督徒，三孩妈，系北大学士、法大硕士，24年发表反共言论走红，迫于因言获罪留美，致骨肉分离。书籍预购收款Zelle: z185221331@gmail.com（邮箱），PayPal: https://t.co/6mxFa8ZIhx,反共群：https://t.co/jzZo3Grouq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "paypal.me/zhoujunhong2024",
+                "end": 137,
+                "expanded_url": "http://paypal.me/zhoujunhong2024",
+                "start": 114,
+                "url": "https://t.co/6mxFa8ZIhx"
+              },
+              {
+                "display_url": "t.me/junhong2025",
+                "end": 165,
+                "expanded_url": "http://t.me/junhong2025",
+                "start": 142,
+                "url": "https://t.co/jzZo3Grouq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "renquanlvshi.org",
+                "end": 23,
+                "expanded_url": "https://renquanlvshi.org/",
+                "start": 0,
+                "url": "https://t.co/lC5qNg5WLJ"
+              }
+            ]
+          }
+        },
+        "id": "1766722039795294208",
+        "is_identity_verified": true,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2106632714233467082",
+        "name": "周君红（原深圳律师）",
+        "pinned_tweet_id": "2102886298352775424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766722039795294208/1749891797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095291065976934400/3vfVd0mv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34128,
+          "following_count": 746,
+          "like_count": 14061,
+          "listed_count": 148,
+          "media_count": 6408,
+          "tweet_count": 21533
+        },
+        "url": "https://t.co/lC5qNg5WLJ",
+        "username": "zhoujunhong2024",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126259454597378048",
+        "3_2126259488139157504"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2126259519692894557",
+    "created_at": "2026-11-27T10:19:08.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:19:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126259519692894557"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/x8vG6gvzJT",
+          "end": 156,
+          "expanded_url": "https://x.com/Verdin14shi/status/2126259519692894557/photo/1",
+          "media_key": "3_2126259454597378048",
+          "start": 133,
+          "url": "https://t.co/x8vG6gvzJT"
+        },
+        {
+          "display_url": "pic.x.com/x8vG6gvzJT",
+          "end": 156,
+          "expanded_url": "https://x.com/Verdin14shi/status/2126259519692894557/photo/2",
+          "media_key": "3_2126259488139157504",
+          "start": 133,
+          "url": "https://t.co/x8vG6gvzJT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126259519692894557",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126259454597378048"
+      },
+      {
+        "media_key": "3_2126259488139157504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "这个国家的青少年身心健康与心理问题已经快接近垂危的地步了，这是两个14岁孩子的对话\n一次心理咨询1000块钱，普通家庭根本负担不起，治疗药物也很贵，重度抑郁症要投入十几万不止才能完全恢复\n中国迫切需要一场大规模把恶根狠狠拔除的改革豪赌，与革命效果与影响相匹配的行动\n90，80后与00后已经出现了严重的认知断代，这种情况会越来越严重\n00后与10后的很多孩子是丧失了青春亦或是麻木混乱的一代\n中国半死不活的麻木的社会气氛还会持续五六年不止，这是我保守的估计"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这个国家的青少年身心健康与心理问题已经快接近垂危的地步了，这是两个14岁孩子的对话\n一次心理咨询1000块钱，普通家庭根本负担不起，治疗药物也很贵，重度抑郁症要投入十几万不止才能完全恢复\n中国迫切需要一场大规模把恶根狠狠拔除的改革豪赌，与革命效果与影响相匹配的行动 https://t.co/x8vG6gvzJT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1969,
+        "media_key": "3_2126259454597378048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH9tWOXsAA2KYB.jpg",
+        "width": 1010
+      },
+      {
+        "height": 1978,
+        "media_key": "3_2126259488139157504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH9vTLWoAAnSpk.jpg",
+        "width": 1005
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126259454597378048",
+            "3_2126259488139157504"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2126259519692894557",
+        "created_at": "2026-11-27T10:19:08.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:19:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126259519692894557"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/x8vG6gvzJT",
+              "end": 156,
+              "expanded_url": "https://x.com/Verdin14shi/status/2126259519692894557/photo/1",
+              "media_key": "3_2126259454597378048",
+              "start": 133,
+              "url": "https://t.co/x8vG6gvzJT"
+            },
+            {
+              "display_url": "pic.x.com/x8vG6gvzJT",
+              "end": 156,
+              "expanded_url": "https://x.com/Verdin14shi/status/2126259519692894557/photo/2",
+              "media_key": "3_2126259488139157504",
+              "start": 133,
+              "url": "https://t.co/x8vG6gvzJT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126259519692894557",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126259454597378048"
+          },
+          {
+            "media_key": "3_2126259488139157504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这个国家的青少年身心健康与心理问题已经快接近垂危的地步了，这是两个14岁孩子的对话\n一次心理咨询1000块钱，普通家庭根本负担不起，治疗药物也很贵，重度抑郁症要投入十几万不止才能完全恢复\n中国迫切需要一场大规模把恶根狠狠拔除的改革豪赌，与革命效果与影响相匹配的行动\n90，80后与00后已经出现了严重的认知断代，这种情况会越来越严重\n00后与10后的很多孩子是丧失了青春亦或是麻木混乱的一代\n中国半死不活的麻木的社会气氛还会持续五六年不止，这是我保守的估计"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个国家的青少年身心健康与心理问题已经快接近垂危的地步了，这是两个14岁孩子的对话\n一次心理咨询1000块钱，普通家庭根本负担不起，治疗药物也很贵，重度抑郁症要投入十几万不止才能完全恢复\n中国迫切需要一场大规模把恶根狠狠拔除的改革豪赌，与革命效果与影响相匹配的行动 https://t.co/x8vG6gvzJT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126259519692894557",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1102,
+          "following_count": 589,
+          "like_count": 4593,
+          "listed_count": 2,
+          "media_count": 187,
+          "tweet_count": 3227
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

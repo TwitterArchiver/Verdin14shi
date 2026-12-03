@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108543604973002753"
+      ],
+      "media_source_tweet_id": [
+        "2108543623977725954"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2108902208398090680",
+    "created_at": "2026-10-10T12:47:22.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T13:47:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108902208398090680"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1889764595796934656",
+          "start": 3,
+          "username": "FemboyArtworks"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4dUSQyqtq8",
+          "end": 54,
+          "expanded_url": "https://x.com/FemboyArtworks/status/2108543623977725954/photo/1",
+          "media_key": "3_2108543604973002753",
+          "start": 31,
+          "url": "https://t.co/4dUSQyqtq8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108902208398090680",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2108543604973002753"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 845
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108543623977725954",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FemboyArtworks: men's bath https://t.co/4dUSQyqtq8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 861,
+        "media_key": "3_2108543604973002753",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMNPLfWYAE5sRo.jpg",
+        "width": 1259
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108543604973002753"
+          ],
+          "media_source_tweet_id": [
+            "2108543623977725954"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2108902208398090680",
+        "created_at": "2026-10-10T12:47:22.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:47:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108902208398090680"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1889764595796934656",
+              "start": 3,
+              "username": "FemboyArtworks"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4dUSQyqtq8",
+              "end": 54,
+              "expanded_url": "https://x.com/FemboyArtworks/status/2108543623977725954/photo/1",
+              "media_key": "3_2108543604973002753",
+              "start": 31,
+              "url": "https://t.co/4dUSQyqtq8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108902208398090680",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108543604973002753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 845
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108543623977725954",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FemboyArtworks: men's bath https://t.co/4dUSQyqtq8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108543604973002753"
+          ]
+        },
+        "author_id": "1889764595796934656",
+        "conversation_id": "2108543623977725954",
+        "created_at": "2026-10-09T13:02:29.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108543623977725954"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4dUSQyqtq8",
+              "end": 34,
+              "expanded_url": "https://x.com/FemboyArtworks/status/2108543623977725954/photo/1",
+              "media_key": "3_2108543604973002753",
+              "start": 11,
+              "url": "https://t.co/4dUSQyqtq8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108543623977725954",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108543604973002753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2861,
+          "impression_count": 273378,
+          "like_count": 21050,
+          "quote_count": 46,
+          "reply_count": 51,
+          "retweet_count": 845
+        },
+        "reply_settings": "everyone",
+        "text": "men's bath https://t.co/4dUSQyqtq8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2108902208398090680",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 774,
+          "following_count": 708,
+          "like_count": 2968,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 2304
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-02-12T19:52:53.000Z",
+        "description": "Posts femboy artwork, memes, cosplay, etc.\nDisclaimer: this account is automated. Follow the link in the replies to find the original source for the artworks.",
+        "id": "1889764595796934656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108757422097719328",
+        "name": "Femboy Artworks",
+        "pinned_tweet_id": "1944376809358827968",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106799250906521600/4tE-fs8G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53717,
+          "following_count": 645,
+          "like_count": 13725,
+          "listed_count": 80,
+          "media_count": 4888,
+          "tweet_count": 11865
+        },
+        "url": "",
+        "username": "FemboyArtworks",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

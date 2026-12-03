@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2114707885779517882",
+    "created_at": "2026-10-26T13:17:03.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T14:17:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114707885779517882"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "764288327713452032",
+          "start": 3,
+          "username": "lindabrasilse"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114707885779517882",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3824
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113640612192723150",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lindabrasilse: Toda a minha solidariedade à família, às amigas e aos amigos de Paolla Paullyne Freitas de Araújo, mulher trans de 34 an…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1344,
+        "media_key": "3_2113636487606460416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUlL9wWYAAG464.jpg",
+        "width": 1088
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2114707885779517882",
+        "created_at": "2026-10-26T13:17:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:17:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114707885779517882"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "764288327713452032",
+              "start": 3,
+              "username": "lindabrasilse"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114707885779517882",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3824
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113640612192723150",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lindabrasilse: Toda a minha solidariedade à família, às amigas e aos amigos de Paolla Paullyne Freitas de Araújo, mulher trans de 34 an…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113636487606460416"
+          ]
+        },
+        "author_id": "764288327713452032",
+        "conversation_id": "2113640612192723150",
+        "created_at": "2026-10-23T14:36:06.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:36:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113640612192723150"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ePmOfCjQi3",
+              "end": 303,
+              "expanded_url": "https://x.com/lindabrasilse/status/2113640612192723150/photo/1",
+              "media_key": "3_2113636487606460416",
+              "start": 280,
+              "url": "https://t.co/ePmOfCjQi3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113640612192723150",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2113636487606460416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Toda a minha solidariedade à família, às amigas e aos amigos de Paolla Paullyne Freitas de Araújo, mulher trans de 34 anos e ativista LGBTQIA+, brutalmente assassinada a tiros no Centro de Santa Luzia do Norte, na Região Metropolitana de Maceió.\n\nPaolla foi candidata a vereadora em 2024. Exigimos uma investigação rigorosa e a responsabilização de todos os envolvidos nesse crime.\n\nA vida de uma pessoa trans merece respeito, proteção e dignidade. Nenhuma forma de violência pode ser naturalizada, e não podemos permitir que sua memória seja esquecida.\n\nÉ por justiça, cidadania e pelo direito à nossa existência! 🏳️‍⚧️"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 457,
+          "impression_count": 137924,
+          "like_count": 10447,
+          "quote_count": 157,
+          "reply_count": 83,
+          "retweet_count": 3824
+        },
+        "reply_settings": "everyone",
+        "text": "Toda a minha solidariedade à família, às amigas e aos amigos de Paolla Paullyne Freitas de Araújo, mulher trans de 34 anos e ativista LGBTQIA+, brutalmente assassinada a tiros no Centro de Santa Luzia do Norte, na Região Metropolitana de Maceió.\n\nPaolla foi candidata a vereadora https://t.co/ePmOfCjQi3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2114707885779517882",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 776,
+          "following_count": 709,
+          "like_count": 3056,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2378
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-13T02:31:51.000Z",
+        "description": "Deputada Estadual por Sergipe\n🌈 Ativista LGBTQIA+ e Transfeminista\n✊🏼 Ex-vereadora de Aracaju\n👩🏼‍🎓 Mestra em Educação",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "docs.google.com/forms/d/e/1FAI…",
+                "end": 23,
+                "expanded_url": "https://docs.google.com/forms/d/e/1FAIpQLSd-QpM76hSw7LHdISjxG5BZkc2s7brPGTYwLXxVwm6mOs_uRA/viewform",
+                "start": 0,
+                "url": "https://t.co/HjACrWfnsh"
+              }
+            ]
+          }
+        },
+        "id": "764288327713452032",
+        "is_identity_verified": false,
+        "location": "Sergipe, Brasil",
+        "most_recent_tweet_id": "2114707307074621810",
+        "name": "Linda Brasil 🪭",
+        "pinned_tweet_id": "2113762531474911297",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/764288327713452032/1792012867",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109989625628389376/gls3Ef8G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17482,
+          "following_count": 1948,
+          "like_count": 26152,
+          "listed_count": 50,
+          "media_count": 6261,
+          "tweet_count": 20931
+        },
+        "url": "https://t.co/HjACrWfnsh",
+        "username": "lindabrasilse",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

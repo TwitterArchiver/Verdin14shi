@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106559520944402639",
+    "created_at": "2026-10-04T01:38:22.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T02:38:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106559520944402639"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/natalie_1202/s…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/natalie_1202/status/2106367468566405525",
+          "start": 5,
+          "url": "https://t.co/ug2t6spFi9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106559520944402639",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106367468566405525",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我爱女同 https://t.co/ug2t6spFi9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1050,
+        "media_key": "3_2106367465395548160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtSDL1XcAAeFEI.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106559520944402639",
+        "created_at": "2026-10-04T01:38:22.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T02:38:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106559520944402639"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/natalie_1202/s…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/natalie_1202/status/2106367468566405525",
+              "start": 5,
+              "url": "https://t.co/ug2t6spFi9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106559520944402639",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106367468566405525",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我爱女同 https://t.co/ug2t6spFi9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106367465395548160"
+          ]
+        },
+        "author_id": "2088381281209860097",
+        "conversation_id": "2106367468566405525",
+        "created_at": "2026-10-03T12:55:13.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T13:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106367468566405525"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eMvkm8v8g8",
+              "end": 23,
+              "expanded_url": "https://x.com/natalie_1202/status/2106367468566405525/photo/1",
+              "media_key": "3_2106367465395548160",
+              "start": 0,
+              "url": "https://t.co/eMvkm8v8g8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106367468566405525",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106367465395548160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 469,
+          "impression_count": 39051,
+          "like_count": 5548,
+          "quote_count": 18,
+          "reply_count": 22,
+          "retweet_count": 413
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/eMvkm8v8g8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号里推）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 135,
+                "start": 123,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106559520944402639",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 717,
+          "following_count": 684,
+          "like_count": 2561,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 2164
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-14T21:45:08.000Z",
+        "description": "problematic transsexual girl. enjoyer of cross-sex hormones. simultaneously the greatest philosopher of our time and a babbling idiot",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/natalie1202",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/natalie1202",
+                "start": 0,
+                "url": "https://t.co/ZnifFvbalo"
+              }
+            ]
+          }
+        },
+        "id": "2088381281209860097",
+        "is_identity_verified": false,
+        "location": "disappointment island",
+        "most_recent_tweet_id": "2106518537686986947",
+        "name": "natalie 🏳️‍⚧️ (evil)",
+        "pinned_tweet_id": "2105824087176335634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088381281209860097/1788406649",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105751603198169088/Mws5Rcio_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 689,
+          "following_count": 96,
+          "like_count": 2768,
+          "listed_count": 3,
+          "media_count": 125,
+          "tweet_count": 2018
+        },
+        "url": "https://t.co/ZnifFvbalo",
+        "username": "natalie_1202",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

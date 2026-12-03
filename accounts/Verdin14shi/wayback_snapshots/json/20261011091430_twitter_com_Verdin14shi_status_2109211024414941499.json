@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2109205523774279719",
+    "created_at": "2026-10-11T09:14:30.000Z",
+    "display_text_range": [
+      15,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T10:14:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109211024414941499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2091916146199105536",
+          "start": 0,
+          "username": "Leninbeliever"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109211024414941499",
+    "in_reply_to_user_id": "2091916146199105536",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109205523774279719",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Leninbeliever 有一说一我没看完你的这篇文章就去我看他的东西了\n我第一感觉是他逻辑不过关，而且读的书比较少\n没想到还真是😅"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2736,
+        "media_key": "3_2109205513703690240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUVnPVqakAAa5zH.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2109205523774279719",
+        "created_at": "2026-10-11T09:14:30.000Z",
+        "display_text_range": [
+          15,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T10:14:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109211024414941499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2091916146199105536",
+              "start": 0,
+              "username": "Leninbeliever"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109211024414941499",
+        "in_reply_to_user_id": "2091916146199105536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109205523774279719",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Leninbeliever 有一说一我没看完你的这篇文章就去我看他的东西了\n我第一感觉是他逻辑不过关，而且读的书比较少\n没想到还真是😅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109205513703690240"
+          ]
+        },
+        "author_id": "2091916146199105536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109205523774279719",
+        "created_at": "2026-10-11T08:52:38.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T09:51:57.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109205350570430606",
+          "2109205523774279719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gqJsw68VEu",
+              "end": 65,
+              "expanded_url": "https://x.com/Leninbeliever/status/2109205523774279719/photo/1",
+              "media_key": "3_2109205513703690240",
+              "start": 42,
+              "url": "https://t.co/gqJsw68VEu"
+            },
+            {
+              "display_url": "x.com/Jueshengshenla…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/Jueshengshenlan/status/2108467529559445527",
+              "start": 66,
+              "url": "https://t.co/9ySYBYh5Rg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109205523774279719",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109205513703690240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "经典顺直思想：中国人不生了都是lgbt害的！只要打压lgbt，中国生育率就提高了！\n\n链条大佐在直播间自爆没读过任何一本左派书籍，这下子看来是连正规教育都没接触过了🤣你但凡学一点高中人文地理都能明白人口老龄化基本上是经济发展出现的必然问题，和lgbt没有半毛钱关系，因为随着国民经济发展，民众生育观念开始转变（提倡精细化抚养），育儿成本提高，女性劳动率提升和女性独立思想传播普及，这些多种因素多因一果，造成中国生育率下降\n \n如果生育率低下和LGBT强相关，那为什么日本这种不像西方那样强调性少数权利的国家也存在生育率降低的情况？\n\n但是链条大佐不敢直面真正的社会问题，只能把问题转移到lgbt身上，霸凌社会少数群体，不仅没能实际有效解决社会发展问题，还加剧了性少数群体和性多数群体的对立，激化社会矛盾撕裂社会，就你这种玩意还中国的列宁，一本左派书籍没读过毫无理论水平不学无术的酒桌油腻男能代表中国左派真的太搞笑了🤣🤣"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 172,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108467529559445527",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "经典顺直思想：中国人不生了都是lgbt害的！只要打压lgbt，中国生育率就提高了！ https://t.co/gqJsw68VEu https://t.co/9ySYBYh5Rg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2109211024414941499",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 710,
+          "like_count": 2976,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 2311
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-24T15:53:50.000Z",
+        "description": "中国深圳女高中生/高二/列宁梦女/列宁狂热爱好者/马克思主义—女性主义/LGBTQ友好/支持各民族种族平等\n只支持文明交流，朝我骂脏话的我会骂完你之后立马拉黑\n厌女者，顺直，民粹和狗坐一桌",
+        "id": "2091916146199105536",
+        "is_identity_verified": false,
+        "location": "中华人民共和国",
+        "most_recent_tweet_id": "2109205523774279719",
+        "name": "伯恩施坦谈治国理政",
+        "pinned_tweet_id": "2100187042764509193",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091916146199105536/1788718129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098861687982227456/7BuLpXoh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 400,
+          "following_count": 26,
+          "like_count": 1092,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 662
+        },
+        "url": "",
+        "username": "Leninbeliever",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

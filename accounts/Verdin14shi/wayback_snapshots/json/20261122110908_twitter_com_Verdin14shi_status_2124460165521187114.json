@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2123987373252133129",
+    "created_at": "2026-11-22T11:09:08.000Z",
+    "display_text_range": [
+      30,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T12:09:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124460165521187114"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2106469921383485440",
+          "start": 0,
+          "username": "wuzuiyouli723"
+        },
+        {
+          "end": 29,
+          "id": "1573704119516176384",
+          "start": 15,
+          "username": "SnozakiSakura"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124460165521187114",
+    "in_reply_to_user_id": "2106469921383485440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124109669610262886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wuzuiyouli723 @SnozakiSakura 傻逼，无出你妈死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123987373252133129",
+        "created_at": "2026-11-22T11:09:08.000Z",
+        "display_text_range": [
+          30,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:09:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124460165521187114"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2106469921383485440",
+              "start": 0,
+              "username": "wuzuiyouli723"
+            },
+            {
+              "end": 29,
+              "id": "1573704119516176384",
+              "start": 15,
+              "username": "SnozakiSakura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124460165521187114",
+        "in_reply_to_user_id": "2106469921383485440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124109669610262886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wuzuiyouli723 @SnozakiSakura 傻逼，无出你妈死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106469921383485440",
+        "conversation_id": "2123987373252133129",
+        "created_at": "2026-11-21T11:56:23.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:56:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124109669610262886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1573704119516176384",
+              "start": 0,
+              "username": "SnozakiSakura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124109669610262886",
+        "in_reply_to_user_id": "1573704119516176384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4990,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123987373252133129",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SnozakiSakura 资本的原因，和国家无关"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124460165521187114",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1008,
+          "following_count": 597,
+          "like_count": 4287,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3063
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T19:48:38.000Z",
+        "description": "共产主义必将胜利！\n让垂死的资产阶级和依附它的猪狗们骂去吧\n理论是灰色的，而生活之树常青\n小号：@wuzuiyouli1966\n英文账号：@wuzuiyouli1976\n互关私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 48,
+                "username": "wuzuiyouli1966"
+              },
+              {
+                "end": 84,
+                "start": 69,
+                "username": "wuzuiyouli1976"
+              }
+            ]
+          }
+        },
+        "id": "2106469921383485440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124447472034492831",
+        "name": "无罪有理",
+        "pinned_tweet_id": "2117890973007257746",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106469921383485440/1791057326",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116468309340413954/nkHqp8T8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 792,
+          "following_count": 665,
+          "like_count": 2210,
+          "listed_count": 1,
+          "media_count": 122,
+          "tweet_count": 2344
+        },
+        "url": "",
+        "username": "wuzuiyouli723",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-24T16:01:21.000Z",
+        "description": "Just a jirai-kei girl~ 🌸 | She/Her | Sharing memes, jokes & fun stories | Some content sourced from the web. Removal upon request | Contact me: ame@amesaku.cc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amesaku.cc",
+                "end": 23,
+                "expanded_url": "http://amesaku.cc",
+                "start": 0,
+                "url": "https://t.co/H1Gt3MUVE5"
+              }
+            ]
+          }
+        },
+        "id": "1573704119516176384",
+        "is_identity_verified": false,
+        "location": "魔女岛",
+        "most_recent_tweet_id": "2124458920236453977",
+        "name": "草莓泡芙🍀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573704119516176384/1664107354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097264541671542784/gDDAaJwQ_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101074,
+          "following_count": 3358,
+          "like_count": 10164,
+          "listed_count": 205,
+          "media_count": 2362,
+          "tweet_count": 8193
+        },
+        "url": "https://t.co/H1Gt3MUVE5",
+        "username": "SnozakiSakura",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

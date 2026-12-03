@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126999897333432320",
+        "3_2127000002233061376",
+        "3_2127000063209857024",
+        "3_2127000157829165057",
+        "3_2127000218722054144"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2127000368639050220",
+    "created_at": "2026-11-29T11:23:00.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T12:23:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127000368639050220"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IVAbr5PFra",
+          "end": 73,
+          "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/1",
+          "media_key": "3_2126999897333432320",
+          "start": 50,
+          "url": "https://t.co/IVAbr5PFra"
+        },
+        {
+          "display_url": "pic.x.com/IVAbr5PFra",
+          "end": 73,
+          "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/2",
+          "media_key": "3_2127000002233061376",
+          "start": 50,
+          "url": "https://t.co/IVAbr5PFra"
+        },
+        {
+          "display_url": "pic.x.com/IVAbr5PFra",
+          "end": 73,
+          "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/3",
+          "media_key": "3_2127000063209857024",
+          "start": 50,
+          "url": "https://t.co/IVAbr5PFra"
+        },
+        {
+          "display_url": "pic.x.com/IVAbr5PFra",
+          "end": 73,
+          "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/4",
+          "media_key": "3_2127000157829165057",
+          "start": 50,
+          "url": "https://t.co/IVAbr5PFra"
+        },
+        {
+          "display_url": "pic.x.com/IVAbr5PFra",
+          "end": 73,
+          "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/5",
+          "media_key": "3_2127000218722054144",
+          "start": 50,
+          "url": "https://t.co/IVAbr5PFra"
+        },
+        {
+          "display_url": "x.com/pteqwb/status/…",
+          "end": 97,
+          "expanded_url": "https://twitter.com/pteqwb/status/2126387580581077092",
+          "start": 74,
+          "url": "https://t.co/UMnb9j4WMH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127000368639050220",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126999897333432320"
+      },
+      {
+        "media_key": "3_2127000002233061376"
+      },
+      {
+        "media_key": "3_2127000063209857024"
+      },
+      {
+        "media_key": "3_2127000157829165057"
+      },
+      {
+        "media_key": "3_2127000218722054144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126387580581077092",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "能想出这个法子的也不是人类了\n中建制再怎么心里也是有数的\n没一点政治与经济常识的人才能说出来这种话 https://t.co/IVAbr5PFra https://t.co/UMnb9j4WMH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1460,
+        "media_key": "3_2126999897333432320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSfIyXaAAAkPB8.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2127000002233061376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSfO5JbUAAMNUE.jpg",
+        "width": 1080
+      },
+      {
+        "height": 512,
+        "media_key": "3_2127000063209857024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSfScTbYAAUR9C.jpg",
+        "width": 850
+      },
+      {
+        "height": 1179,
+        "media_key": "3_2127000157829165057",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSfX8ybcAEs_PU.jpg",
+        "width": 1179
+      },
+      {
+        "height": 993,
+        "media_key": "3_2127000218722054144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSfbfobMAAgtOq.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126999897333432320",
+            "3_2127000002233061376",
+            "3_2127000063209857024",
+            "3_2127000157829165057",
+            "3_2127000218722054144"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2127000368639050220",
+        "created_at": "2026-11-29T11:23:00.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T12:23:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127000368639050220"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IVAbr5PFra",
+              "end": 73,
+              "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/1",
+              "media_key": "3_2126999897333432320",
+              "start": 50,
+              "url": "https://t.co/IVAbr5PFra"
+            },
+            {
+              "display_url": "pic.x.com/IVAbr5PFra",
+              "end": 73,
+              "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/2",
+              "media_key": "3_2127000002233061376",
+              "start": 50,
+              "url": "https://t.co/IVAbr5PFra"
+            },
+            {
+              "display_url": "pic.x.com/IVAbr5PFra",
+              "end": 73,
+              "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/3",
+              "media_key": "3_2127000063209857024",
+              "start": 50,
+              "url": "https://t.co/IVAbr5PFra"
+            },
+            {
+              "display_url": "pic.x.com/IVAbr5PFra",
+              "end": 73,
+              "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/4",
+              "media_key": "3_2127000157829165057",
+              "start": 50,
+              "url": "https://t.co/IVAbr5PFra"
+            },
+            {
+              "display_url": "pic.x.com/IVAbr5PFra",
+              "end": 73,
+              "expanded_url": "https://x.com/Verdin14shi/status/2127000368639050220/photo/5",
+              "media_key": "3_2127000218722054144",
+              "start": 50,
+              "url": "https://t.co/IVAbr5PFra"
+            },
+            {
+              "display_url": "x.com/pteqwb/status/…",
+              "end": 97,
+              "expanded_url": "https://twitter.com/pteqwb/status/2126387580581077092",
+              "start": 74,
+              "url": "https://t.co/UMnb9j4WMH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127000368639050220",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126999897333432320"
+          },
+          {
+            "media_key": "3_2127000002233061376"
+          },
+          {
+            "media_key": "3_2127000063209857024"
+          },
+          {
+            "media_key": "3_2127000157829165057"
+          },
+          {
+            "media_key": "3_2127000218722054144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126387580581077092",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "能想出这个法子的也不是人类了\n中建制再怎么心里也是有数的\n没一点政治与经济常识的人才能说出来这种话 https://t.co/IVAbr5PFra https://t.co/UMnb9j4WMH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101318474404683777",
+        "conversation_id": "2126387580581077092",
+        "created_at": "2026-11-27T18:48:00.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:48:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126387580581077092"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126387580581077092",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 137970,
+          "like_count": 4186,
+          "quote_count": 15,
+          "reply_count": 173,
+          "retweet_count": 72
+        },
+        "reply_settings": "everyone",
+        "text": "一想到我们交的税\n\n说不定会被拿去支持塔利班政权\n\n我就想吐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2127000368639050220",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1140,
+          "following_count": 593,
+          "like_count": 4702,
+          "listed_count": 2,
+          "media_count": 189,
+          "tweet_count": 3263
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-19T14:34:46.000Z",
+        "description": "社会观察｜现实吐槽｜风是自由的\n不讨好任何人，也不求任何人理解",
+        "id": "2101318474404683777",
+        "is_identity_verified": false,
+        "location": "0.01km",
+        "most_recent_tweet_id": "2126994418905559064",
+        "name": "风间澈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101318474404683777/1795226322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101319188069650432/xs4kQGo9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8477,
+          "following_count": 7610,
+          "like_count": 1493,
+          "listed_count": 1,
+          "media_count": 559,
+          "tweet_count": 3850
+        },
+        "url": "",
+        "username": "pteqwb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

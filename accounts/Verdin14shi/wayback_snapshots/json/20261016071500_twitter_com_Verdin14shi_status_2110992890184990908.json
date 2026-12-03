@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2110992890184990908",
+    "created_at": "2026-10-16T07:15:00.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T08:15:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110992890184990908"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1882671462210998272",
+          "start": 3,
+          "username": "HosinoEJ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "MTF.LGBT",
+          "end": 52,
+          "expanded_url": "https://MTF.LGBT",
+          "start": 29,
+          "status": 200,
+          "title": "HosinoNeko's Blog",
+          "unwound_url": "https://MTF.LGBT",
+          "url": "https://t.co/bHqqFzEdDN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110992890184990908",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110969517669302673",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HosinoEJ: 星野花了重金购买了极品域名：\nhttps://t.co/bHqqFzEdDN\n现本人个人网站重制后使用该域名，并且改名。\n具体业务正在建设中，之后大家可以用上包括但不限于.mtf.lgbt后缀的三级域名、@mtf.lgbt后缀的电子邮箱！…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2110992890184990908",
+        "created_at": "2026-10-16T07:15:00.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110992890184990908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1882671462210998272",
+              "start": 3,
+              "username": "HosinoEJ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "MTF.LGBT",
+              "end": 52,
+              "expanded_url": "https://MTF.LGBT",
+              "start": 29,
+              "status": 200,
+              "title": "HosinoNeko's Blog",
+              "unwound_url": "https://MTF.LGBT",
+              "url": "https://t.co/bHqqFzEdDN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110992890184990908",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110969517669302673",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HosinoEJ: 星野花了重金购买了极品域名：\nhttps://t.co/bHqqFzEdDN\n现本人个人网站重制后使用该域名，并且改名。\n具体业务正在建设中，之后大家可以用上包括但不限于.mtf.lgbt后缀的三级域名、@mtf.lgbt后缀的电子邮箱！…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1882671462210998272",
+        "conversation_id": "2110969517669302673",
+        "created_at": "2026-10-16T05:42:07.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T06:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110969517669302673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "MTF.LGBT",
+              "end": 38,
+              "expanded_url": "https://MTF.LGBT",
+              "start": 15,
+              "status": 200,
+              "title": "HosinoNeko's Blog",
+              "unwound_url": "https://MTF.LGBT",
+              "url": "https://t.co/bHqqFzEdDN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110969517669302673",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "MTF.LGBT",
+                "end": 38,
+                "expanded_url": "http://MTF.LGBT",
+                "start": 15,
+                "url": "https://t.co/mUAaffv9x7"
+              },
+              {
+                "display_url": "github.com/HosinoEJ/Hosin…",
+                "end": 191,
+                "expanded_url": "https://github.com/HosinoEJ/HosinoNeko-Blog/issues",
+                "start": 168,
+                "url": "https://t.co/eOKuHtYW6a"
+              }
+            ]
+          },
+          "text": "星野花了重金购买了极品域名：\nhttps://t.co/mUAaffv9x7\n现本人个人网站重制后使用该域名，并且改名。\n具体业务正在建设中，之后大家可以用上包括但不限于.mtf.lgbt后缀的三级域名、@mtf.lgbt后缀的电子邮箱！\n目前三级域名项目在今后24小时内免费申请，网站投稿也同步开始收集。若想申请域名或者投稿文章，请在https://t.co/eOKuHtYW6a 提交ISSUE！\n\n-HosinoNeko"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1272,
+          "like_count": 24,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "星野花了重金购买了极品域名：\nhttps://t.co/bHqqFzEdDN\n现本人个人网站重制后使用该域名，并且改名。\n具体业务正在建设中，之后大家可以用上包括但不限于.mtf.lgbt后缀的三级域名、@mtf.lgbt后缀的电子邮箱！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2110992890184990908",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 769,
+          "following_count": 705,
+          "like_count": 2988,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 2319
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-24T06:07:32.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mtf.lgbt",
+                "end": 23,
+                "expanded_url": "https://mtf.lgbt",
+                "start": 0,
+                "url": "https://t.co/zzskjhUXw2"
+              }
+            ]
+          }
+        },
+        "id": "1882671462210998272",
+        "is_identity_verified": false,
+        "location": "TaiPei",
+        "most_recent_tweet_id": "2110969536669503807",
+        "name": "HosinoNeko",
+        "pinned_tweet_id": "2104926841668768056",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882671462210998272/1744719573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078823944208195584/ihFWiaXO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 630,
+          "like_count": 4879,
+          "listed_count": 3,
+          "media_count": 998,
+          "tweet_count": 4980
+        },
+        "url": "https://t.co/zzskjhUXw2",
+        "username": "HosinoEJ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

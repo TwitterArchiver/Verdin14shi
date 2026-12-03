@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124810823444938859",
+    "created_at": "2026-11-23T10:22:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:22:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124810823444938859"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1931984445864898560",
+          "start": 3,
+          "username": "AbdulA13499"
+        },
+        {
+          "end": 29,
+          "id": "2040516492479823872",
+          "start": 17,
+          "username": "Verdin14shi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124810823444938859",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124810470356074676",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AbdulA13499: @Verdin14shi 这帮子反跨的家伙当中一堆低认知老登见到帽子就哈气，和爱女姐、魔怔跨也是苦命鸳鸯\n话又说回来，岛娘到底会怎样，已经不取决于她自己的表态了--各方极端派都是“如果不能把她变成自己的神像那就毁了她”。不是我阴谋论，但是这味道…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124810823444938859",
+        "created_at": "2026-11-23T10:22:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:22:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124810823444938859"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1931984445864898560",
+              "start": 3,
+              "username": "AbdulA13499"
+            },
+            {
+              "end": 29,
+              "id": "2040516492479823872",
+              "start": 17,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124810823444938859",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124810470356074676",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AbdulA13499: @Verdin14shi 这帮子反跨的家伙当中一堆低认知老登见到帽子就哈气，和爱女姐、魔怔跨也是苦命鸳鸯\n话又说回来，岛娘到底会怎样，已经不取决于她自己的表态了--各方极端派都是“如果不能把她变成自己的神像那就毁了她”。不是我阴谋论，但是这味道…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1931984445864898560",
+        "conversation_id": "2124459600850338071",
+        "created_at": "2026-11-23T10:21:07.000Z",
+        "display_text_range": [
+          13,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:21:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124810470356074676"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124810470356074676",
+        "in_reply_to_user_id": "1931984445864898560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124809237369160073",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 这帮子反跨的家伙当中一堆低认知老登见到帽子就哈气，和爱女姐、魔怔跨也是苦命鸳鸯\n话又说回来，岛娘到底会怎样，已经不取决于她自己的表态了--各方极端派都是“如果不能把她变成自己的神像那就毁了她”。不是我阴谋论，但是这味道真TM的像民主党搞黄仁勋手笔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124810831418282112",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1034,
+          "following_count": 605,
+          "like_count": 4411,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3147
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T07:59:43.000Z",
+        "description": "",
+        "id": "1931984445864898560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124810470356074676",
+        "name": "Abdul Atan",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1931984543197855744/gJhss6kt_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 221,
+          "like_count": 16645,
+          "listed_count": 1,
+          "media_count": 39,
+          "tweet_count": 917
+        },
+        "url": "",
+        "username": "AbdulA13499",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2123744472945328535",
+    "created_at": "2026-11-20T12:10:55.000Z",
+    "display_text_range": [
+      25,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:10:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123750938917879861"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2088873256132751360",
+          "start": 0,
+          "username": "mtfxynmtf"
+        },
+        {
+          "end": 24,
+          "id": "164224930",
+          "start": 11,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123750938917879861",
+    "in_reply_to_user_id": "2088873256132751360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123744472945328535",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mtfxynmtf @MinakoOikawa 我爱你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123744465580118016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkOVuCa0AABNdZ.jpg",
+        "width": 943
+      },
+      {
+        "height": 1393,
+        "media_key": "3_2123744465580154880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkOVuCbYAAcFfm.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1450,
+        "media_key": "3_2123744465563381760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkOVt-bcAAJwR9.jpg",
+        "width": 1320
+      },
+      {
+        "height": 696,
+        "media_key": "3_2123744465542430720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkOVt5bwAAmmMk.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123744472945328535",
+        "created_at": "2026-11-20T12:10:55.000Z",
+        "display_text_range": [
+          25,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:10:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123750938917879861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2088873256132751360",
+              "start": 0,
+              "username": "mtfxynmtf"
+            },
+            {
+              "end": 24,
+              "id": "164224930",
+              "start": 11,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123750938917879861",
+        "in_reply_to_user_id": "2088873256132751360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123744472945328535",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mtfxynmtf @MinakoOikawa 我爱你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123744465580118016",
+            "3_2123744465580154880",
+            "3_2123744465563381760",
+            "3_2123744465542430720"
+          ]
+        },
+        "author_id": "2088873256132751360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123744472945328535",
+        "created_at": "2026-11-20T11:45:14.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:45:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123744472945328535"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 97,
+              "id": "164224930",
+              "start": 84,
+              "username": "MinakoOikawa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gajiU3SFlF",
+              "end": 121,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2123744472945328535/photo/1",
+              "media_key": "3_2123744465580118016",
+              "start": 98,
+              "url": "https://t.co/gajiU3SFlF"
+            },
+            {
+              "display_url": "pic.x.com/gajiU3SFlF",
+              "end": 121,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2123744472945328535/photo/2",
+              "media_key": "3_2123744465580154880",
+              "start": 98,
+              "url": "https://t.co/gajiU3SFlF"
+            },
+            {
+              "display_url": "pic.x.com/gajiU3SFlF",
+              "end": 121,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2123744472945328535/photo/3",
+              "media_key": "3_2123744465563381760",
+              "start": 98,
+              "url": "https://t.co/gajiU3SFlF"
+            },
+            {
+              "display_url": "pic.x.com/gajiU3SFlF",
+              "end": 121,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2123744472945328535/photo/4",
+              "media_key": "3_2123744465542430720",
+              "start": 98,
+              "url": "https://t.co/gajiU3SFlF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123744472945328535",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123744465580118016"
+          },
+          {
+            "media_key": "3_2123744465580154880"
+          },
+          {
+            "media_key": "3_2123744465563381760"
+          },
+          {
+            "media_key": "3_2123744465542430720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1678,
+          "like_count": 8,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我决定爱这个世界一次\n我被偶像关注了，真的好开心好开心好开心\n你不知道一个缺爱却关注的孩子被这样关注一下会有多开心！\n我不会去徐师傅那儿曝光药商了\n芜湖，今天好开心！\n@MinakoOikawa https://t.co/gajiU3SFlF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2123750938917879861",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 984,
+          "following_count": 582,
+          "like_count": 4090,
+          "listed_count": 2,
+          "media_count": 175,
+          "tweet_count": 2989
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T06:21:25.000Z",
+        "description": "MtF 🏳️‍⚧️| 无证 🍥:2025/6/30|ENTP| 174厘米 | 62公斤| LGBT 🏳️‍🌈 | 不自残 | 不抽烟 | 不喝酒 |",
+        "id": "2088873256132751360",
+        "is_identity_verified": false,
+        "location": "抱着你！",
+        "most_recent_tweet_id": "2123747182524391756",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2120471817085395304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088873256132751360/1786861540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117361010772484096/uXRSw2VX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 895,
+          "following_count": 24,
+          "like_count": 17,
+          "listed_count": 2,
+          "media_count": 39,
+          "tweet_count": 506
+        },
+        "url": "",
+        "username": "mtfxynmtf",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2123750942927687745",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25036,
+          "following_count": 6308,
+          "like_count": 100424,
+          "listed_count": 155,
+          "media_count": 2860,
+          "tweet_count": 70528
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

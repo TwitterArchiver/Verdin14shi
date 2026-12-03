@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124140303439577273",
+    "created_at": "2026-11-22T02:51:51.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:51:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124335019996885097"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119089411485048833",
+          "start": 0,
+          "username": "LynnYvonne_233"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124335019996885097",
+    "in_reply_to_user_id": "2119089411485048833",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124140303439577273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LynnYvonne_233 看得难受"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124140291620016128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp2V08bEAAfP-t.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124140291628408832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp2V0-bIAAoax1.jpg",
+        "width": 1537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124140303439577273",
+        "created_at": "2026-11-22T02:51:51.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124335019996885097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119089411485048833",
+              "start": 0,
+              "username": "LynnYvonne_233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124335019996885097",
+        "in_reply_to_user_id": "2119089411485048833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124140303439577273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LynnYvonne_233 看得难受"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124140291620016128",
+            "3_2124140291628408832"
+          ]
+        },
+        "author_id": "2119089411485048833",
+        "conversation_id": "2124140303439577273",
+        "created_at": "2026-11-21T13:58:07.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:58:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124140303439577273"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3d7SlCLbka",
+              "end": 166,
+              "expanded_url": "https://x.com/LynnYvonne_233/status/2124140303439577273/photo/1",
+              "media_key": "3_2124140291620016128",
+              "start": 143,
+              "url": "https://t.co/3d7SlCLbka"
+            },
+            {
+              "display_url": "pic.x.com/3d7SlCLbka",
+              "end": 166,
+              "expanded_url": "https://x.com/LynnYvonne_233/status/2124140303439577273/photo/2",
+              "media_key": "3_2124140291628408832",
+              "start": 143,
+              "url": "https://t.co/3d7SlCLbka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124140303439577273",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124140291620016128"
+          },
+          {
+            "media_key": "3_2124140291628408832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 11621,
+          "like_count": 70,
+          "quote_count": 3,
+          "reply_count": 13,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "这是整件事情发生的经过，基本属实\n只有一处，是咱们社团的四个人一起约定、拉人的，但是咱为了不让他们卷入这件事，选择了隐瞒\n但没想到现在事情这么大，咱似乎有点承担不起了呢…不知道会开除/停学/留校观察\n对不起杨崇志，连累你了…对不起…\n咱知道自己错了，也不想再为自己辩解，不要连累任何人 https://t.co/3d7SlCLbka"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124335019996885097",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1006,
+          "following_count": 596,
+          "like_count": 4221,
+          "listed_count": 2,
+          "media_count": 177,
+          "tweet_count": 3035
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T15:29:49.000Z",
+        "description": "你好呀",
+        "id": "2119089411485048833",
+        "is_identity_verified": false,
+        "location": "(つ´ω`)つ",
+        "most_recent_tweet_id": "2124228432867602906",
+        "name": "万令仪🍥",
+        "pinned_tweet_id": "2122321816605880802",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119089411485048833/1794128009",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123454058837295108/xfIRwdxT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 542,
+          "following_count": 381,
+          "like_count": 106,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 161
+        },
+        "url": "",
+        "username": "LynnYvonne_233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

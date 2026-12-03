@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124810831418282112",
+    "created_at": "2026-11-23T10:22:33.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:22:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124810831418282112"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1931984445864898560",
+          "start": 3,
+          "username": "AbdulA13499"
+        },
+        {
+          "end": 29,
+          "id": "2040516492479823872",
+          "start": 17,
+          "username": "Verdin14shi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124810831418282112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124809237369160073",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AbdulA13499: @Verdin14shi 一方面跨当中有很多家伙在搞自我预言的自我实现；另一方面跨这个帽子太大了，里面的串子、潮酷小鬼、分不清好坏和老中社会运行的蠢货（这些有相当一部分也是潮酷小鬼）太多，给真正需要帮助的人招黑引战\n反跨也是一样的，一堆人看着“…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124810831418282112",
+        "created_at": "2026-11-23T10:22:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:22:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124810831418282112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1931984445864898560",
+              "start": 3,
+              "username": "AbdulA13499"
+            },
+            {
+              "end": 29,
+              "id": "2040516492479823872",
+              "start": 17,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124810831418282112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124809237369160073",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AbdulA13499: @Verdin14shi 一方面跨当中有很多家伙在搞自我预言的自我实现；另一方面跨这个帽子太大了，里面的串子、潮酷小鬼、分不清好坏和老中社会运行的蠢货（这些有相当一部分也是潮酷小鬼）太多，给真正需要帮助的人招黑引战\n反跨也是一样的，一堆人看着“…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1931984445864898560",
+        "conversation_id": "2124459600850338071",
+        "created_at": "2026-11-23T10:16:13.000Z",
+        "display_text_range": [
+          13,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:16:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124809237369160073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124809237369160073",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124459600850338071",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 一方面跨当中有很多家伙在搞自我预言的自我实现；另一方面跨这个帽子太大了，里面的串子、潮酷小鬼、分不清好坏和老中社会运行的蠢货（这些有相当一部分也是潮酷小鬼）太多，给真正需要帮助的人招黑引战\n反跨也是一样的，一堆人看着“跨”这个名字就好像自己有什么光荣使命，完成自我动员，本质废青一个"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124810831418282112",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1034,
+          "following_count": 605,
+          "like_count": 4411,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3147
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-09T07:59:43.000Z",
+        "description": "",
+        "id": "1931984445864898560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124810470356074676",
+        "name": "Abdul Atan",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1931984543197855744/gJhss6kt_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 221,
+          "like_count": 16645,
+          "listed_count": 1,
+          "media_count": 39,
+          "tweet_count": 917
+        },
+        "url": "",
+        "username": "AbdulA13499",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

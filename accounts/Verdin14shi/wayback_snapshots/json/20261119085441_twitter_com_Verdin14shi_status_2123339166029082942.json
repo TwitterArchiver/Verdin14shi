@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2123006453418250604",
+    "created_at": "2026-11-19T08:54:41.000Z",
+    "display_text_range": [
+      7,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T09:54:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123339166029082942"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1912156414111342592",
+          "start": 0,
+          "username": "JXqnq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123339166029082942",
+    "in_reply_to_user_id": "1912156414111342592",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123006453418250604",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JXqnq ？？？？？？？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123006444945694720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZvHQ7aYAAQRBa.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123006444962508801",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZvHQ_a8AELBg7.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123006453418250604",
+        "created_at": "2026-11-19T08:54:41.000Z",
+        "display_text_range": [
+          7,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:54:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123339166029082942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1912156414111342592",
+              "start": 0,
+              "username": "JXqnq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123339166029082942",
+        "in_reply_to_user_id": "1912156414111342592",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123006453418250604",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JXqnq ？？？？？？？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123006444945694720",
+            "3_2123006444962508801"
+          ]
+        },
+        "author_id": "1912156414111342592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2123006453418250604",
+        "created_at": "2026-11-18T10:52:36.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123006453418250604"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/52pOjnriuo",
+              "end": 47,
+              "expanded_url": "https://x.com/JXqnq/status/2123006453418250604/photo/1",
+              "media_key": "3_2123006444945694720",
+              "start": 24,
+              "url": "https://t.co/52pOjnriuo"
+            },
+            {
+              "display_url": "pic.x.com/52pOjnriuo",
+              "end": 47,
+              "expanded_url": "https://x.com/JXqnq/status/2123006453418250604/photo/2",
+              "media_key": "3_2123006444962508801",
+              "start": 24,
+              "url": "https://t.co/52pOjnriuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123006453418250604",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123006444945694720"
+          },
+          {
+            "media_key": "3_2123006444962508801"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 46390,
+          "like_count": 400,
+          "quote_count": 2,
+          "reply_count": 23,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "这店雌二醇居然啥都不要\n\n直接就卖了¥28.5 https://t.co/52pOjnriuo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2123339166029082942",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 961,
+          "following_count": 561,
+          "like_count": 4031,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 2956
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-15T14:50:17.000Z",
+        "description": "同类互fo喵🍥\n好哥哥：@tongzi90003 \n匿名提问：https://t.co/clOpxF0Jdr\n一只戒当杯子的木桶饭，有证含🍬😋，小o💊，全部炸柜，hrt：26.5.1，半个家长党，中度🧠有问题，🔥0 🤭，170，🐖56kg\n好想找人聊天💬呜，喵喵喵～🐱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "tongzi90003"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/jxqnq",
+                "end": 54,
+                "expanded_url": "https://ngl.link/jxqnq",
+                "start": 31,
+                "url": "https://t.co/clOpxF0Jdr"
+              }
+            ]
+          }
+        },
+        "id": "1912156414111342592",
+        "is_identity_verified": false,
+        "location": "距你721m",
+        "most_recent_tweet_id": "2123332665982202045",
+        "name": "江寻喵🍥",
+        "pinned_tweet_id": "2118538143398015363",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912156414111342592/1777643724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050209151322935296/RoMWjZ67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1487,
+          "following_count": 345,
+          "like_count": 83,
+          "listed_count": 3,
+          "media_count": 59,
+          "tweet_count": 437
+        },
+        "url": "",
+        "username": "JXqnq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

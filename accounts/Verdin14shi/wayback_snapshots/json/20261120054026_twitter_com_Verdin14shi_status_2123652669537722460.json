@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2123286244050289013",
+    "created_at": "2026-11-20T05:40:26.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T06:40:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123652669537722460"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2063704348195278848",
+          "start": 0,
+          "username": "Rabbit52666625"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123652669537722460",
+    "in_reply_to_user_id": "2063704348195278848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123652345540296883",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rabbit52666625 还真是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123286244050289013",
+        "created_at": "2026-11-20T05:40:26.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:40:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123652669537722460"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2063704348195278848",
+              "start": 0,
+              "username": "Rabbit52666625"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123652669537722460",
+        "in_reply_to_user_id": "2063704348195278848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123652345540296883",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rabbit52666625 还真是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063704348195278848",
+        "conversation_id": "2123286244050289013",
+        "created_at": "2026-11-20T05:39:09.000Z",
+        "display_text_range": [
+          13,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:39:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123652345540296883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123652345540296883",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123286244050289013",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 思想比爸媽好 所以說老一輩的思想傳統是錯誤的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2123652669537722460",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 980,
+          "following_count": 573,
+          "like_count": 4075,
+          "listed_count": 1,
+          "media_count": 175,
+          "tweet_count": 2983
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T19:29:40.000Z",
+        "description": "台湾mtf🏳️‍⚧️\\HRT3年💊\\喜爱兔子❤️\\有两宝贝女儿💞\\喜欢亲亲抱抱💓\\容易发情❤️‍🔥\\体力非常虚❤️‍🩹\\非常霸气❣️\\喜欢被拍屁屁✋\\喜欢与大陆交流✌️\\別惹我💥\\海鮮愛好者🐟\n👑現於擔任天兔風國領主者👑\n🎀 @jiutao1034 🎀我的妹妹",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 124,
+                "start": 113,
+                "username": "jiutao1034"
+              }
+            ]
+          }
+        },
+        "id": "2063704348195278848",
+        "is_identity_verified": false,
+        "location": "天兔風國（國家）甜蜜物語（省市）",
+        "most_recent_tweet_id": "2123652345540296883",
+        "name": "🍬兔糖不是兔米唐🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2101992362017014048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063704348195278848/1780861388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096529743973920768/i4SUKD3m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 7,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 180
+        },
+        "url": "",
+        "username": "Rabbit52666625",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

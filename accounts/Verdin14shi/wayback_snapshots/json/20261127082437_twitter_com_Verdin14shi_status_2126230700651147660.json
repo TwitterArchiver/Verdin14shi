@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126173271326687645",
+    "created_at": "2026-11-27T08:24:37.000Z",
+    "display_text_range": [
+      12,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:24:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126230700651147660"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1943276379451330563",
+          "start": 0,
+          "username": "MingQiSJDY"
+        },
+        {
+          "end": 25,
+          "id": "164224930",
+          "start": 12,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126230700651147660",
+    "in_reply_to_user_id": "1943276379451330563",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126173271326687645",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MingQiSJDY @MinakoOikawa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2126173257883914240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGvUCcbEAAntql.jpg",
+        "width": 1017
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126173271326687645",
+        "created_at": "2026-11-27T08:24:37.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:24:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126230700651147660"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1943276379451330563",
+              "start": 0,
+              "username": "MingQiSJDY"
+            },
+            {
+              "end": 25,
+              "id": "164224930",
+              "start": 12,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126230700651147660",
+        "in_reply_to_user_id": "1943276379451330563",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126173271326687645",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MingQiSJDY @MinakoOikawa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126173257883914240"
+          ]
+        },
+        "author_id": "1943276379451330563",
+        "conversation_id": "2126173271326687645",
+        "created_at": "2026-11-27T04:36:24.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:36:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126173271326687645"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SIVjJPmUYD",
+              "end": 38,
+              "expanded_url": "https://x.com/MingQiSJDY/status/2126173271326687645/photo/1",
+              "media_key": "3_2126173257883914240",
+              "start": 15,
+              "url": "https://t.co/SIVjJPmUYD"
+            },
+            {
+              "display_url": "x.com/MingQiSJDY/sta…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/MingQiSJDY/status/2126172364576784814",
+              "start": 39,
+              "url": "https://t.co/dtgM3TWQNz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126173271326687645",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126173257883914240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 3589,
+          "like_count": 80,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126172364576784814",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "岛娘名下企业拖欠工资详见这里 https://t.co/SIVjJPmUYD https://t.co/dtgM3TWQNz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126230700651147660",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1100,
+          "following_count": 589,
+          "like_count": 4590,
+          "listed_count": 2,
+          "media_count": 185,
+          "tweet_count": 3221
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T11:49:48.000Z",
+        "description": "无证断续含糖🍥｜hrt.2k26/2/11 已炸柜\nINFP 社恐 孤僻 自卑 自闭 休学 重度躁狂转双相\n神秘的地雷系恶俗人妖...\n阴暗至极的网斗喷蛆恶俗狗\n被骂了会哭，所以很礼貌\n小号@LgbtEsuERC\n爱师@Lonestar6072\n妹妹@xiaosuda567",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 95,
+                "username": "LgbtEsuERC"
+              },
+              {
+                "end": 122,
+                "start": 109,
+                "username": "Lonestar6072"
+              },
+              {
+                "end": 137,
+                "start": 125,
+                "username": "xiaosuda567"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ERCesu2th",
+                "end": 23,
+                "expanded_url": "http://t.me/ERCesu2th",
+                "start": 0,
+                "url": "https://t.co/NDLFAoTqUu"
+              }
+            ]
+          }
+        },
+        "id": "1943276379451330563",
+        "is_identity_verified": false,
+        "location": "第十八层地狱",
+        "most_recent_tweet_id": "2126223873897336906",
+        "name": "Mizuki.启明星璇🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2106649851622731877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943276379451330563/1795743532",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126128588345036800/sb_bxs49_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 692,
+          "following_count": 540,
+          "like_count": 487,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 285
+        },
+        "url": "https://t.co/NDLFAoTqUu",
+        "username": "MingQiSJDY",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2126230196298891646",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32164,
+          "following_count": 6515,
+          "like_count": 101203,
+          "listed_count": 158,
+          "media_count": 2905,
+          "tweet_count": 71113
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

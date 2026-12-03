@@ -1,0 +1,595 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "",
+          "id": "38",
+          "name": "Political Race"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1455305940291375106",
+          "name": "Brazil politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1488973753274929152",
+          "name": "Political events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518940800985427968",
+          "name": "Brazil political events"
+        }
+      }
+    ],
+    "conversation_id": "2114495480449360229",
+    "created_at": "2026-10-25T23:13:02.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T00:13:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114495480449360229"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1827925644983894016",
+          "start": 3,
+          "username": "Zack_lope"
+        }
+      ],
+      "urls": [
+        {
+          "description": "A apuração do 2º turno abre aqui no domingo, 25 de outubro.",
+          "display_url": "Seuimposto.com",
+          "end": 125,
+          "expanded_url": "https://Seuimposto.com",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2111974230372032512/rcQ4geS3?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2111974230372032512/rcQ4geS3?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 102,
+          "status": 200,
+          "title": "Apuração 2026 · 2º turno",
+          "unwound_url": "https://Seuimposto.com",
+          "url": "https://t.co/Aaf0VS9sTE"
+        },
+        {
+          "display_url": "t.co",
+          "end": 139,
+          "start": 126,
+          "url": "https://t.co/"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114495480449360229",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 149
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114376841771221011",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Zack_lope: Já está no ar o melhor site para você acompanhar a apuração do segundo turno.\n\nAcesse: https://t.co/Aaf0VS9sTE https://t.co/…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1004,
+        "media_key": "3_2114376836830343168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfGh9iWMAAFwEM.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1455305940291375106",
+              "name": "Brazil politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940800985427968",
+              "name": "Brazil political events"
+            }
+          }
+        ],
+        "conversation_id": "2114495480449360229",
+        "created_at": "2026-10-25T23:13:02.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T00:13:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114495480449360229"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1827925644983894016",
+              "start": 3,
+              "username": "Zack_lope"
+            }
+          ],
+          "urls": [
+            {
+              "description": "A apuração do 2º turno abre aqui no domingo, 25 de outubro.",
+              "display_url": "Seuimposto.com",
+              "end": 125,
+              "expanded_url": "https://Seuimposto.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2111974230372032512/rcQ4geS3?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111974230372032512/rcQ4geS3?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 102,
+              "status": 200,
+              "title": "Apuração 2026 · 2º turno",
+              "unwound_url": "https://Seuimposto.com",
+              "url": "https://t.co/Aaf0VS9sTE"
+            },
+            {
+              "display_url": "t.co",
+              "end": 139,
+              "start": 126,
+              "url": "https://t.co/"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114495480449360229",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 149
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114376841771221011",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Zack_lope: Já está no ar o melhor site para você acompanhar a apuração do segundo turno.\n\nAcesse: https://t.co/Aaf0VS9sTE https://t.co/…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114376836830343168"
+          ]
+        },
+        "author_id": "1827925644983894016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1455305940291375106",
+              "name": "Brazil politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940800985427968",
+              "name": "Brazil political events"
+            }
+          }
+        ],
+        "conversation_id": "2114376841771221011",
+        "created_at": "2026-10-25T15:21:36.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:21:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114376841771221011"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "A apuração do 2º turno abre aqui no domingo, 25 de outubro.",
+              "display_url": "Seuimposto.com",
+              "end": 110,
+              "expanded_url": "https://Seuimposto.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2111974230372032512/rcQ4geS3?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111974230372032512/rcQ4geS3?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 87,
+              "status": 200,
+              "title": "Apuração 2026 · 2º turno",
+              "unwound_url": "https://Seuimposto.com",
+              "url": "https://t.co/Aaf0VS9sTE"
+            },
+            {
+              "display_url": "pic.x.com/cjqVCHhFC1",
+              "end": 134,
+              "expanded_url": "https://x.com/Zack_lope/status/2114376841771221011/photo/1",
+              "media_key": "3_2114376836830343168",
+              "start": 111,
+              "url": "https://t.co/cjqVCHhFC1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114376841771221011",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2114376836830343168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 771,
+          "impression_count": 257275,
+          "like_count": 1097,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 149
+        },
+        "reply_settings": "everyone",
+        "text": "Já está no ar o melhor site para você acompanhar a apuração do segundo turno.\n\nAcesse: https://t.co/Aaf0VS9sTE https://t.co/cjqVCHhFC1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2114495480449360229",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 776,
+          "following_count": 709,
+          "like_count": 3047,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2369
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T04:27:00.000Z",
+        "description": "Analista Político • Notícias • Atualidades • 🇧🇷🇮🇹\n👉 Entre no meu Substack: https://t.co/bF7fvn3toG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "substack.com/@zacklopez1",
+                "end": 98,
+                "expanded_url": "http://substack.com/@zacklopez1",
+                "start": 75,
+                "url": "https://t.co/bF7fvn3toG"
+              }
+            ]
+          }
+        },
+        "id": "1827925644983894016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114493738810585560",
+        "name": "Lopez",
+        "pinned_tweet_id": "2098441804760727747",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827925644983894016/1748570507",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070549888031457280/HuAQ31m0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33686,
+          "following_count": 3441,
+          "like_count": 8739,
+          "listed_count": 49,
+          "media_count": 2908,
+          "tweet_count": 9831
+        },
+        "url": "",
+        "username": "Zack_lope",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

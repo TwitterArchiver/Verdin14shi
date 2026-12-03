@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117136436344615209",
+    "created_at": "2026-11-02T10:09:36.000Z",
+    "display_text_range": [
+      25,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T11:09:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117197424477209026"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2086703565448564736",
+          "start": 0,
+          "username": "You_Takashi"
+        },
+        {
+          "end": 24,
+          "id": "2087513857942257664",
+          "start": 13,
+          "username": "GalaxyHKx9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117197424477209026",
+    "in_reply_to_user_id": "2086703565448564736",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117136436344615209",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@You_Takashi @GalaxyHKx9 多大？？？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117136436344615209",
+        "created_at": "2026-11-02T10:09:36.000Z",
+        "display_text_range": [
+          25,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T11:09:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117197424477209026"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086703565448564736",
+              "start": 0,
+              "username": "You_Takashi"
+            },
+            {
+              "end": 24,
+              "id": "2087513857942257664",
+              "start": 13,
+              "username": "GalaxyHKx9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117197424477209026",
+        "in_reply_to_user_id": "2086703565448564736",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117136436344615209",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@You_Takashi @GalaxyHKx9 多大？？？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086703565448564736",
+        "conversation_id": "2117136436344615209",
+        "created_at": "2026-11-02T06:07:15.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:07:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117136436344615209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 43,
+              "id": "2087513857942257664",
+              "start": 32,
+              "username": "GalaxyHKx9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117136436344615209",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 43,
+                "id": "2087513857942257664",
+                "start": 32,
+                "username": "GalaxyHKx9"
+              }
+            ]
+          },
+          "text": "我是非常支持未成年去做SRS的\n\n最近认识了一个11岁的跨女姐妹@GalaxyHKx9 ，一方面是发自内心的羡慕，另一方面是就她是否应该SRS和其他人发生了意见冲突。\n我的意见非常明确，应该想办法趁早SRS改证。\n为什么？原因有二：\n1.更改身份证件性别对学习生活极其重要，如果在初中入学前成功手术改证，初中所有同学老师都把你当顺女。相反，如果入学后身份证件性别仍为男，学籍系统里仍按男处理，那传阅填写各种信息表时不可避免的会暴露跨性别身份，若遇到有偏见的同学老师会影响学习生活，更糟糕的是，遇到体育中考这种完全根据学籍系统中性别来判断你的考核难度的考试，你都不知道按哪种标准来，跟男的跑1000m也不是跟女的跑800m也不是，一根筋两头堵。\n这时候就有人说了，杨崇志你完全不考虑手术对人的影响吗？11岁就让人去做这么大的不可逆手术你还是不是人？\n如果说中国大陆允许免术换证，上面的问题都能迎刃而解，但很可惜不能，为了解决这些问题，你只能选择手术这条路，况且手术早其实对后续恢复来说是有利的，这就是我下面要提的第二点。\n2.针对DSD、假两性畸形的儿童，医院都会为其开展类似SRS的手术，虽然手术名字可能不一样，但术式本质上都差不多，我了解到有5岁的儿童就在中国的医院进行了相关手术。可见，中国医院开展低龄儿童相关手术的经验并不缺乏，而且对于DSD、假两性畸形都是采取早发现早治疗的策略，越早做手术反而对后续的恢复、社会身份的建立有着极大的帮助，这个时候也没有人说什么建议这些儿童18岁再去做手术，等到18岁都木已成舟了不知道受了多少折磨再做就晚了。\n既然对DSD、假两性畸形是这个态度，为何对易性症不能是同样的态度？我认识14岁就在国内手术改证的跨女，人家到现在从来没有后悔过自己的决定，相反，以为未成年跨性别好的名义阻止他们手术，才是真正的害人。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1439,
+          "like_count": 31,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "我是非常支持未成年去做SRS的\n\n最近认识了一个11岁的跨女姐妹@GalaxyHKx9 ，一方面是发自内心的羡慕，另一方面是就她是否应该SRS和其他人发生了意见冲突。\n我的意见非常明确，应该想办法趁早SRS改证。\n为什么？原因有二："
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2117197424477209026",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 806,
+          "following_count": 720,
+          "like_count": 3270,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 2536
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜二次HRT 26.10.13｜小证6张大证1张｜被晶4次｜双相已上报｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117168989160026465",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111833511862939705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2846,
+          "following_count": 43,
+          "like_count": 1697,
+          "listed_count": 3,
+          "media_count": 107,
+          "tweet_count": 1151
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T12:21:56.000Z",
+        "description": "MtF | INFP | 半夏之始2014.11.20 | 年龄党/家长党/天赋党(?) | 无证含糖 | GnRH进行时 | 泰补&国色 since 2026.7.9 | 家长公证同意并在411预约SRS(GAS) | 146cm/42kg 小萝莉w | 最喜欢的姐姐:@coder_wanfeng",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 150,
+                "start": 136,
+                "username": "coder_wanfeng"
+              }
+            ]
+          }
+        },
+        "id": "2087513857942257664",
+        "is_identity_verified": false,
+        "location": "北京市 海淀区 复兴路乙4号院",
+        "most_recent_tweet_id": "2117186528762024033",
+        "name": "半夏 🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087513857942257664/1793191654",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115425237374525440/whZnryG__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 222,
+          "like_count": 127,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 72
+        },
+        "url": "",
+        "username": "GalaxyHKx9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

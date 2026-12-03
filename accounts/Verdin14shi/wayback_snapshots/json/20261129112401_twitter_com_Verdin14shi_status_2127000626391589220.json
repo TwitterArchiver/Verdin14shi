@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127000508758204416"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126387580581077092",
+    "created_at": "2026-11-29T11:24:01.000Z",
+    "display_text_range": [
+      7,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T12:24:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127000626391589220"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2101318474404683777",
+          "start": 0,
+          "username": "pteqwb"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5E7vCcuOof",
+          "end": 31,
+          "expanded_url": "https://x.com/Verdin14shi/status/2127000626391589220/photo/1",
+          "media_key": "3_2127000508758204416",
+          "start": 8,
+          "url": "https://t.co/5E7vCcuOof"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127000626391589220",
+    "in_reply_to_user_id": "2101318474404683777",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2127000508758204416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126387580581077092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pteqwb https://t.co/5E7vCcuOof"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1460,
+        "media_key": "3_2127000508758204416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSfsYGboAAoA1v.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127000508758204416"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126387580581077092",
+        "created_at": "2026-11-29T11:24:01.000Z",
+        "display_text_range": [
+          7,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T12:24:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127000626391589220"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2101318474404683777",
+              "start": 0,
+              "username": "pteqwb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5E7vCcuOof",
+              "end": 31,
+              "expanded_url": "https://x.com/Verdin14shi/status/2127000626391589220/photo/1",
+              "media_key": "3_2127000508758204416",
+              "start": 8,
+              "url": "https://t.co/5E7vCcuOof"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127000626391589220",
+        "in_reply_to_user_id": "2101318474404683777",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2127000508758204416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126387580581077092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pteqwb https://t.co/5E7vCcuOof"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101318474404683777",
+        "conversation_id": "2126387580581077092",
+        "created_at": "2026-11-27T18:48:00.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:48:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126387580581077092"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126387580581077092",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 138037,
+          "like_count": 4186,
+          "quote_count": 15,
+          "reply_count": 174,
+          "retweet_count": 72
+        },
+        "reply_settings": "everyone",
+        "text": "一想到我们交的税\n\n说不定会被拿去支持塔利班政权\n\n我就想吐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2127000626391589220",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1140,
+          "following_count": 593,
+          "like_count": 4703,
+          "listed_count": 2,
+          "media_count": 190,
+          "tweet_count": 3264
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-19T14:34:46.000Z",
+        "description": "社会观察｜现实吐槽｜风是自由的\n不讨好任何人，也不求任何人理解",
+        "id": "2101318474404683777",
+        "is_identity_verified": false,
+        "location": "0.01km",
+        "most_recent_tweet_id": "2126994418905559064",
+        "name": "风间澈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101318474404683777/1795226322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101319188069650432/xs4kQGo9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8477,
+          "following_count": 7609,
+          "like_count": 1493,
+          "listed_count": 1,
+          "media_count": 559,
+          "tweet_count": 3850
+        },
+        "url": "",
+        "username": "pteqwb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

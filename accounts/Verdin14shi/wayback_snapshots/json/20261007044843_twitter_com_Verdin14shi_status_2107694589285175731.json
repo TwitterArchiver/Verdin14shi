@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2107355159978496381",
+    "created_at": "2026-10-07T04:48:43.000Z",
+    "display_text_range": [
+      14,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T05:48:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107694589285175731"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1535520161674850305",
+          "start": 0,
+          "username": "PopeKhalifa6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107694589285175731",
+    "in_reply_to_user_id": "1535520161674850305",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107692965238051309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PopeKhalifa6 我国跨性别做完手术后，学信网上是完全不同的两个人，而且不能用自己以前的身份找工作\n比如说大学保研，就会直接作废\n而且很搞笑的是，男证与女证是可以进行预约登记结婚的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2107355159978496381",
+        "created_at": "2026-10-07T04:48:43.000Z",
+        "display_text_range": [
+          14,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T05:48:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107694589285175731"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1535520161674850305",
+              "start": 0,
+              "username": "PopeKhalifa6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107694589285175731",
+        "in_reply_to_user_id": "1535520161674850305",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107692965238051309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PopeKhalifa6 我国跨性别做完手术后，学信网上是完全不同的两个人，而且不能用自己以前的身份找工作\n比如说大学保研，就会直接作废\n而且很搞笑的是，男证与女证是可以进行预约登记结婚的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1535520161674850305",
+        "conversation_id": "2107355159978496381",
+        "created_at": "2026-10-07T04:42:16.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T05:42:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107692965238051309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107692965238051309",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107355159978496381",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 学历归零是什么意思？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2107694589285175731",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 767,
+          "following_count": 706,
+          "like_count": 2910,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 2276
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-11T07:14:08.000Z",
+        "description": "",
+        "id": "1535520161674850305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107692965238051309",
+        "name": "Pope Khalifa",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1535520742099472384/KZNTP6g1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 45,
+          "like_count": 25291,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 81
+        },
+        "url": "",
+        "username": "PopeKhalifa6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

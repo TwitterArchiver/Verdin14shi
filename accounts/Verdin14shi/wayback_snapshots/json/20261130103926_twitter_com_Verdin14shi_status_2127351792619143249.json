@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126558863310938245",
+    "created_at": "2026-11-30T10:39:26.000Z",
+    "display_text_range": [
+      25,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T11:39:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127351792619143249"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2088873256132751360",
+          "start": 0,
+          "username": "mtfxynmtf"
+        },
+        {
+          "end": 24,
+          "id": "2013777336802656256",
+          "start": 11,
+          "username": "motozuke2007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127351792619143249",
+    "in_reply_to_user_id": "2088873256132751360",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126593877561749849",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mtfxynmtf @motozuke2007 跨畜你妈死了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 569,
+        "media_key": "3_2126593870280392704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMt25uWAAA1xgr.jpg",
+        "width": 610
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126558863310938245",
+        "created_at": "2026-11-30T10:39:26.000Z",
+        "display_text_range": [
+          25,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:39:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127351792619143249"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2088873256132751360",
+              "start": 0,
+              "username": "mtfxynmtf"
+            },
+            {
+              "end": 24,
+              "id": "2013777336802656256",
+              "start": 11,
+              "username": "motozuke2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127351792619143249",
+        "in_reply_to_user_id": "2088873256132751360",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126593877561749849",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mtfxynmtf @motozuke2007 跨畜你妈死了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126593870280392704"
+          ]
+        },
+        "author_id": "2088873256132751360",
+        "conversation_id": "2126558863310938245",
+        "created_at": "2026-11-28T08:27:45.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:27:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126593877561749849"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2013777336802656256",
+              "start": 0,
+              "username": "motozuke2007"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RHwg85GmEb",
+              "end": 41,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2126593877561749849/photo/1",
+              "media_key": "3_2126593870280392704",
+              "start": 18,
+              "url": "https://t.co/RHwg85GmEb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126593877561749849",
+        "in_reply_to_user_id": "2013777336802656256",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126593870280392704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4184,
+          "like_count": 25,
+          "quote_count": 3,
+          "reply_count": 20,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126558863310938245",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@motozuke2007 嘿煞！ https://t.co/RHwg85GmEb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2127351792619143249",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 596,
+          "like_count": 4727,
+          "listed_count": 2,
+          "media_count": 190,
+          "tweet_count": 3284
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T06:21:25.000Z",
+        "description": "MtF 🏳️‍⚧️| 无证 🍥:2025/6/30|ENTP| 174厘米 | 62公斤| LGBT 🏳️‍🌈 | 不自残 | 不抽烟 | 不喝酒 | 大老婆@shaoxiancao1314 ｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 79,
+                "username": "shaoxiancao1314"
+              }
+            ]
+          }
+        },
+        "id": "2088873256132751360",
+        "is_identity_verified": false,
+        "location": "抱着你！",
+        "most_recent_tweet_id": "2127350709716930851",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2126918311141142718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088873256132751360/1786861540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117361010772484096/uXRSw2VX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1375,
+          "following_count": 32,
+          "like_count": 26,
+          "listed_count": 3,
+          "media_count": 67,
+          "tweet_count": 745
+        },
+        "url": "",
+        "username": "mtfxynmtf",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T00:55:15.000Z",
+        "description": "栗芙的小糖铺🍬开张啦！！！\n雌：韩补，德贴，5倍自制凝胶，庚酸雌二醇\n抗雄：100色\ntg 号https://t.co/xpHkeZMnB4\n微信：motozuke2007\nqq：2538657742\n老婆@Patrick_Cream\n姐姐@g1_stay",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 103,
+                "username": "Patrick_Cream"
+              },
+              {
+                "end": 128,
+                "start": 120,
+                "username": "g1_stay"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/motozuke2007",
+                "end": 70,
+                "expanded_url": "https://t.me/motozuke2007",
+                "start": 47,
+                "url": "https://t.co/xpHkeZMnB4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/motozuke2007",
+                "end": 23,
+                "expanded_url": "https://t.me/motozuke2007",
+                "start": 0,
+                "url": "https://t.co/xpHkeZMnB4"
+              }
+            ]
+          }
+        },
+        "id": "2013777336802656256",
+        "is_identity_verified": false,
+        "location": "山西运城",
+        "most_recent_tweet_id": "2127317951887949845",
+        "name": "栗芙🍥｜糖商🍬",
+        "pinned_tweet_id": "2126524048360497520",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013777336802656256/1794938619",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1536,
+          "following_count": 1252,
+          "like_count": 1022,
+          "listed_count": 1,
+          "media_count": 135,
+          "tweet_count": 877
+        },
+        "url": "https://t.co/xpHkeZMnB4",
+        "username": "motozuke2007",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111135444960174080",
+        "3_2111135582432690176"
+      ],
+      "media_source_tweet_id": [
+        "2111135600707334390",
+        "2111135600707334390"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2111362024471175368",
+    "created_at": "2026-10-17T07:41:48.000Z",
+    "display_text_range": [
+      0,
+      117
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T08:41:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111362024471175368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1338186398600482816",
+          "start": 3,
+          "username": "bosunatiklama"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AxOe4KZAV3",
+          "end": 117,
+          "expanded_url": "https://x.com/bosunatiklama/status/2111135600707334390/photo/1",
+          "media_key": "3_2111135444960174080",
+          "start": 94,
+          "url": "https://t.co/AxOe4KZAV3"
+        },
+        {
+          "display_url": "pic.x.com/AxOe4KZAV3",
+          "end": 117,
+          "expanded_url": "https://x.com/bosunatiklama/status/2111135600707334390/photo/1",
+          "media_key": "3_2111135582432690176",
+          "start": 94,
+          "url": "https://t.co/AxOe4KZAV3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111362024471175368",
+    "lang": "tr",
+    "media_metadata": [
+      {
+        "media_key": "3_2111135444960174080"
+      },
+      {
+        "media_key": "3_2111135582432690176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111135600707334390",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bosunatiklama: Çin'de bir düğünde 12 bin dolarlık ekran kartı hediye edilen damat ağladı. https://t.co/AxOe4KZAV3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 687,
+        "media_key": "3_2111135444960174080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxCgH2WYAAbcP6.jpg",
+        "width": 687
+      },
+      {
+        "height": 687,
+        "media_key": "3_2111135582432690176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxCoH-WgAAyfI3.jpg",
+        "width": 687
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111135444960174080",
+            "3_2111135582432690176"
+          ],
+          "media_source_tweet_id": [
+            "2111135600707334390",
+            "2111135600707334390"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2111362024471175368",
+        "created_at": "2026-10-17T07:41:48.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:41:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111362024471175368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1338186398600482816",
+              "start": 3,
+              "username": "bosunatiklama"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AxOe4KZAV3",
+              "end": 117,
+              "expanded_url": "https://x.com/bosunatiklama/status/2111135600707334390/photo/1",
+              "media_key": "3_2111135444960174080",
+              "start": 94,
+              "url": "https://t.co/AxOe4KZAV3"
+            },
+            {
+              "display_url": "pic.x.com/AxOe4KZAV3",
+              "end": 117,
+              "expanded_url": "https://x.com/bosunatiklama/status/2111135600707334390/photo/1",
+              "media_key": "3_2111135582432690176",
+              "start": 94,
+              "url": "https://t.co/AxOe4KZAV3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111362024471175368",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2111135444960174080"
+          },
+          {
+            "media_key": "3_2111135582432690176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111135600707334390",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bosunatiklama: Çin'de bir düğünde 12 bin dolarlık ekran kartı hediye edilen damat ağladı. https://t.co/AxOe4KZAV3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111135444960174080",
+            "3_2111135582432690176"
+          ]
+        },
+        "author_id": "1338186398600482816",
+        "conversation_id": "2111135600707334390",
+        "created_at": "2026-10-16T16:42:04.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:42:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111135600707334390"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AxOe4KZAV3",
+              "end": 98,
+              "expanded_url": "https://x.com/bosunatiklama/status/2111135600707334390/photo/1",
+              "media_key": "3_2111135444960174080",
+              "start": 75,
+              "url": "https://t.co/AxOe4KZAV3"
+            },
+            {
+              "display_url": "pic.x.com/AxOe4KZAV3",
+              "end": 98,
+              "expanded_url": "https://x.com/bosunatiklama/status/2111135600707334390/photo/1",
+              "media_key": "3_2111135582432690176",
+              "start": 75,
+              "url": "https://t.co/AxOe4KZAV3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111135600707334390",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2111135444960174080"
+          },
+          {
+            "media_key": "3_2111135582432690176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 360,
+          "impression_count": 580397,
+          "like_count": 7556,
+          "quote_count": 76,
+          "reply_count": 78,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "Çin'de bir düğünde 12 bin dolarlık ekran kartı hediye edilen damat ağladı. https://t.co/AxOe4KZAV3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2111362024471175368",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 707,
+          "like_count": 3002,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 2325
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-13T18:18:02.000Z",
+        "description": "Dijital Medya ve Haber | Gündemi bir tıkla takip etmek için bildirimleri açın. info@bosunatiklama.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bosunatiklama.com",
+                "end": 23,
+                "expanded_url": "http://bosunatiklama.com",
+                "start": 0,
+                "url": "https://t.co/u7mfQMMMmk"
+              }
+            ]
+          }
+        },
+        "id": "1338186398600482816",
+        "is_identity_verified": false,
+        "location": "Türkiye",
+        "most_recent_tweet_id": "2111361424307954095",
+        "name": "Boşuna Tıklama",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1338186398600482816/1703179193",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1882143207280029696/vEb6yfNF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1377798,
+          "following_count": 53,
+          "like_count": 22474,
+          "listed_count": 1448,
+          "media_count": 81910,
+          "tweet_count": 97276
+        },
+        "url": "https://t.co/u7mfQMMMmk",
+        "username": "bosunatiklama",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

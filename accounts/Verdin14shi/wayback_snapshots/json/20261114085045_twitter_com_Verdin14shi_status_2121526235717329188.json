@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121526235717329188",
+    "created_at": "2026-11-14T08:50:45.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:50:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121526235717329188"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/TheRealPkz/sta…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/TheRealPkz/status/2121219114177802269",
+          "start": 14,
+          "url": "https://t.co/9BNzGSNKc4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121526235717329188",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121219114177802269",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不认为方济各会这样说…… https://t.co/9BNzGSNKc4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30371,
+        "height": 718,
+        "media_key": "13_2121219046418907136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121219046418907136/img/No63LYnRXiQrVlpd.jpg",
+        "public_metrics": {
+          "view_count": 286665
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121219046418907136/vid/avc1/478x270/cIYuafxdhjhxqAu6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121219046418907136/vid/avc1/638x360/xVjv9U4crXbxNrDP.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121219046418907136/vid/avc1/1276x718/TjIAfpU0-DLkBi_K.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121219046418907136/pl/I1-S-XR5Nhm64442.m3u8?v=cfc"
+          }
+        ],
+        "width": 1276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121526235717329188",
+        "created_at": "2026-11-14T08:50:45.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:50:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121526235717329188"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TheRealPkz/sta…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/TheRealPkz/status/2121219114177802269",
+              "start": 14,
+              "url": "https://t.co/9BNzGSNKc4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121526235717329188",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121219114177802269",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不认为方济各会这样说…… https://t.co/9BNzGSNKc4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121219046418907136"
+          ]
+        },
+        "author_id": "1562134272072359940",
+        "conversation_id": "2121219114177802269",
+        "created_at": "2026-11-13T12:30:21.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:30:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121219114177802269"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uxxaqfuG9x",
+              "end": 84,
+              "expanded_url": "https://x.com/TheRealPkz/status/2121219114177802269/video/1",
+              "media_key": "13_2121219046418907136",
+              "start": 61,
+              "url": "https://t.co/uxxaqfuG9x"
+            },
+            {
+              "display_url": "x.com/ThayzzySmith/s…",
+              "end": 108,
+              "expanded_url": "https://twitter.com/ThayzzySmith/status/2121049027458273292",
+              "start": 85,
+              "url": "https://t.co/JBY53Okgrx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121219114177802269",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2121219046418907136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2083,
+          "impression_count": 696501,
+          "like_count": 39952,
+          "quote_count": 37,
+          "reply_count": 113,
+          "retweet_count": 3322
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121049027458273292",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "O Papa Leão XIV: \"Só existe o homem e a mulher. O resto não\" https://t.co/uxxaqfuG9x https://t.co/JBY53Okgrx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121526235717329188",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 938,
+          "following_count": 775,
+          "like_count": 3751,
+          "listed_count": 1,
+          "media_count": 158,
+          "tweet_count": 2787
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-23T17:47:24.000Z",
+        "description": "Luto por Cristo, apenas por Cristo.",
+        "id": "1562134272072359940",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121303760026894745",
+        "name": "🇻🇦 Pkz ♱",
+        "pinned_tweet_id": "1722570706574020871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1562134272072359940/1792584875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112880217551216640/n9kcC-1U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6806,
+          "following_count": 202,
+          "like_count": 71394,
+          "listed_count": 14,
+          "media_count": 4063,
+          "tweet_count": 20628
+        },
+        "url": "",
+        "username": "TheRealPkz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

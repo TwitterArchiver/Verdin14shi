@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2115402006533972100",
+    "created_at": "2026-10-28T14:30:19.000Z",
+    "display_text_range": [
+      23,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T15:30:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115451096097526231"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1676920797502541825",
+          "start": 0,
+          "username": "wanmengran"
+        },
+        {
+          "end": 22,
+          "id": "2056547558462480384",
+          "start": 12,
+          "username": "Aliestria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115451096097526231",
+    "in_reply_to_user_id": "1676920797502541825",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115424245245432135",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wanmengran @Aliestria 看完文章了？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2115402006533972100",
+        "created_at": "2026-10-28T14:30:19.000Z",
+        "display_text_range": [
+          23,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:30:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115451096097526231"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1676920797502541825",
+              "start": 0,
+              "username": "wanmengran"
+            },
+            {
+              "end": 22,
+              "id": "2056547558462480384",
+              "start": 12,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115451096097526231",
+        "in_reply_to_user_id": "1676920797502541825",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115424245245432135",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wanmengran @Aliestria 看完文章了？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676920797502541825",
+        "conversation_id": "2115402006533972100",
+        "created_at": "2026-10-28T12:43:37.000Z",
+        "display_text_range": [
+          11,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:43:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115424245245432135"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2056547558462480384",
+              "start": 0,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115424245245432135",
+        "in_reply_to_user_id": "2056547558462480384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115402006533972100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aliestria 你们女权的想建立的生态里男的有尊严吗？你们所谓女性尊严只不过是想把男的踩在脚下而己。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115451096097526231",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 784,
+          "following_count": 711,
+          "like_count": 3100,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2420
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-06T11:47:50.000Z",
+        "description": "",
+        "id": "1676920797502541825",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115449015890493867",
+        "name": "子皿夕",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1676922997628899328/LPQFyq4y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 5,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 192
+        },
+        "url": "",
+        "username": "wanmengran",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-19T01:28:57.000Z",
+        "description": "利兹小姐｜没落贵族｜INFJ｜无性恋｜素食者🌱\n​践行新教伦理✝️与资本主义精神的理性利己主义者\n古典右翼｜秩序保守派｜☭⃠｜女性本位♀｜精英主义\n法兰西金百合正统派⚜️，笃信基因优选与自然等级秩序\nIn form of lies, bearing the soul of truth./分身: @Aliesmaria",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 148,
+                "username": "Aliesmaria"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Aliestria",
+                "end": 23,
+                "expanded_url": "http://t.me/Aliestria",
+                "start": 0,
+                "url": "https://t.co/UTWrj83veE"
+              }
+            ]
+          }
+        },
+        "id": "2056547558462480384",
+        "is_identity_verified": true,
+        "location": "炼狱山",
+        "most_recent_tweet_id": "2115442314223256025",
+        "name": "𝓐𝓵𝓲𝓮𝓼",
+        "pinned_tweet_id": "2114772609233793039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056547558462480384/1790674271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102785411970199552/j6gsdx_u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1428,
+          "following_count": 1238,
+          "like_count": 1366,
+          "listed_count": 2,
+          "media_count": 69,
+          "tweet_count": 1022
+        },
+        "url": "https://t.co/UTWrj83veE",
+        "username": "Aliestria",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

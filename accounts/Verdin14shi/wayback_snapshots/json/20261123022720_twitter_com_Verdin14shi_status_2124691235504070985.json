@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124691235504070985",
+    "created_at": "2026-11-23T02:27:20.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T03:27:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124691235504070985"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2093907886007111680",
+          "start": 3,
+          "username": "LHXsak"
+        },
+        {
+          "end": 22,
+          "id": "2113727561205469185",
+          "start": 12,
+          "username": "Ladytewb1"
+        },
+        {
+          "end": 32,
+          "id": "1955666389785866240",
+          "start": 23,
+          "username": "L3L34614"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124691235504070985",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124576556156899737",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LHXsak: @Ladytewb1 @L3L34614 对异性恋家暴、虐童：选择性无视\n对同性恋家暴、虐童：你看吧同性恋就这样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124691235504070985",
+        "created_at": "2026-11-23T02:27:20.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T03:27:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124691235504070985"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2093907886007111680",
+              "start": 3,
+              "username": "LHXsak"
+            },
+            {
+              "end": 22,
+              "id": "2113727561205469185",
+              "start": 12,
+              "username": "Ladytewb1"
+            },
+            {
+              "end": 32,
+              "id": "1955666389785866240",
+              "start": 23,
+              "username": "L3L34614"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124691235504070985",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124576556156899737",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LHXsak: @Ladytewb1 @L3L34614 对异性恋家暴、虐童：选择性无视\n对同性恋家暴、虐童：你看吧同性恋就这样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093907886007111680",
+        "conversation_id": "2124483704772817141",
+        "created_at": "2026-11-22T18:51:38.000Z",
+        "display_text_range": [
+          21,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:51:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124576556156899737"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2113727561205469185",
+              "start": 0,
+              "username": "Ladytewb1"
+            },
+            {
+              "end": 20,
+              "id": "1955666389785866240",
+              "start": 11,
+              "username": "L3L34614"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124576556156899737",
+        "in_reply_to_user_id": "2113727561205469185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 802,
+          "like_count": 97,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124483704772817141",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ladytewb1 @L3L34614 对异性恋家暴、虐童：选择性无视\n对同性恋家暴、虐童：你看吧同性恋就这样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124691235504070985",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1028,
+          "following_count": 601,
+          "like_count": 4348,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3123
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-30T03:46:21.000Z",
+        "description": "🏳️‍🌈代词：ta/他/她/they/she（禁用男也/祂/牠/它/he/it）\n英区留子，AuDHD，双性浪漫半性恋，性别流动FTX，酷儿女权，只和同时支持女权和LGBTQ+权益的人互关。TERF不是女权，因为女权应该反对男权的性别本质主义和二元性别论且包容性少数群体。\n🈲男权｜劳保顺直｜TERF｜纯血同",
+        "id": "2093907886007111680",
+        "is_identity_verified": false,
+        "location": "England, United Kingdom",
+        "most_recent_tweet_id": "2124690801062002895",
+        "name": "LHX",
+        "pinned_tweet_id": "2124166057846083791",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093907886007111680/1794289390",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120030653949300737/KezIZs1r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 62,
+          "like_count": 4919,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 314
+        },
+        "url": "",
+        "username": "LHXsak",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T20:22:39.000Z",
+        "description": "",
+        "id": "2113727561205469185",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124626007093346568",
+        "name": "Lady",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113728127751110656/xZPOY-nx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 16,
+          "like_count": 1066,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 280
+        },
+        "url": "",
+        "username": "Ladytewb1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-13T16:23:36.000Z",
+        "description": "",
+        "id": "1955666389785866240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124682189883441160",
+        "name": "L3WIS",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955666735874629633/Z7oOHq47_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 373,
+          "like_count": 55335,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 6133
+        },
+        "url": "",
+        "username": "L3L34614",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

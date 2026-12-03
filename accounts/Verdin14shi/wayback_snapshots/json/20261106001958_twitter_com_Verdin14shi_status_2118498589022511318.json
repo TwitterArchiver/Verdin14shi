@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2118497050019123681",
+    "created_at": "2026-11-06T00:19:58.000Z",
+    "display_text_range": [
+      9,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T01:19:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118498589022511318"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2111966916965486592",
+          "start": 0,
+          "username": "Box_ji2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118498589022511318",
+    "in_reply_to_user_id": "2111966916965486592",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118497050019123681",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Box_ji2 😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2118497050019123681",
+        "created_at": "2026-11-06T00:19:58.000Z",
+        "display_text_range": [
+          9,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T01:19:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118498589022511318"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2111966916965486592",
+              "start": 0,
+              "username": "Box_ji2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118498589022511318",
+        "in_reply_to_user_id": "2111966916965486592",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118497050019123681",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Box_ji2 😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111966916965486592",
+        "conversation_id": "2118497050019123681",
+        "created_at": "2026-11-06T00:13:51.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T01:13:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118497050019123681"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118497050019123681",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "如果你正在售卖亚硝酸钠，请联系我:P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118498589022511318",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 874,
+          "following_count": 738,
+          "like_count": 3370,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2625
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-18T23:46:57.000Z",
+        "description": "🩵泥豪_❛˓◞˂̵✧🩷社恐致歉🤍无证含糖🍥🩷双相🩵\n🩵生产日期2012.4.6🩷无政府主义者🤍OD🩷自残🩵\n本账号为二代目，msk你还我流量😭",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/box3_ji/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/box3_ji/bit",
+                "start": 0,
+                "url": "https://t.co/e6ZgtMQi9Q"
+              }
+            ]
+          }
+        },
+        "id": "2111966916965486592",
+        "is_identity_verified": false,
+        "location": "粉丝的心里🤍🩷🩵",
+        "most_recent_tweet_id": "2118497153282974205",
+        "name": "Box🍥🏳️‍⚧️(二代目)",
+        "pinned_tweet_id": "2113429261931753941",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111966916965486592/1792466837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111967565551661056/HcQ2bwUo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 364,
+          "following_count": 77,
+          "like_count": 22,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 99
+        },
+        "url": "https://t.co/e6ZgtMQi9Q",
+        "username": "Box_ji2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2112177109926019156",
+    "created_at": "2026-10-19T13:40:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:40:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112177109926019156"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1047053292587638786",
+          "start": 3,
+          "username": "ChinaTruth"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112177109926019156",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 144
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111532396541804974",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ChinaTruth: 最新消息：伊斯兰政权已确认，对18岁少女梅丽卡·阿齐兹（Melika Azizi）的死刑判决已于今日执行。\n\n梅丽卡于2026年1月在全国性抗议活动中被捕，并被指控犯有“moharebeh”（对上帝开战）罪，罪名是涉嫌焚烧伊斯兰政权象征物。… h…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 680,
+        "media_key": "3_2111532391403868160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2rhclb0AAD9zR.jpg",
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2112177109926019156",
+        "created_at": "2026-10-19T13:40:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:40:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112177109926019156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1047053292587638786",
+              "start": 3,
+              "username": "ChinaTruth"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112177109926019156",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 144
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111532396541804974",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ChinaTruth: 最新消息：伊斯兰政权已确认，对18岁少女梅丽卡·阿齐兹（Melika Azizi）的死刑判决已于今日执行。\n\n梅丽卡于2026年1月在全国性抗议活动中被捕，并被指控犯有“moharebeh”（对上帝开战）罪，罪名是涉嫌焚烧伊斯兰政权象征物。… h…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111532391403868160"
+          ]
+        },
+        "author_id": "1047053292587638786",
+        "conversation_id": "2111532396541804974",
+        "created_at": "2026-10-17T18:58:48.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:58:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111532396541804974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pwwz1tWloR",
+              "end": 144,
+              "expanded_url": "https://x.com/ChinaTruth/status/2111532396541804974/photo/1",
+              "media_key": "3_2111532391403868160",
+              "start": 121,
+              "url": "https://t.co/pwwz1tWloR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111532396541804974",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111532391403868160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "最新消息：伊斯兰政权已确认，对18岁少女梅丽卡·阿齐兹（Melika Azizi）的死刑判决已于今日执行。\n\n梅丽卡于2026年1月在全国性抗议活动中被捕，并被指控犯有“moharebeh”（对上帝开战）罪，罪名是涉嫌焚烧伊斯兰政权象征物。\n在法庭上，梅丽卡对法官说：“他们让那么多年轻人流血而亡。我怎么能保持沉默？我不在乎；直接杀了我吧”。\n\n她是一个勇敢的年轻女孩！\n\n来源：网络"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 27688,
+          "like_count": 710,
+          "quote_count": 6,
+          "reply_count": 33,
+          "retweet_count": 144
+        },
+        "reply_settings": "everyone",
+        "text": "最新消息：伊斯兰政权已确认，对18岁少女梅丽卡·阿齐兹（Melika Azizi）的死刑判决已于今日执行。\n\n梅丽卡于2026年1月在全国性抗议活动中被捕，并被指控犯有“moharebeh”（对上帝开战）罪，罪名是涉嫌焚烧伊斯兰政权象征物。 https://t.co/pwwz1tWloR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2112177109926019156",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 774,
+          "following_count": 706,
+          "like_count": 3011,
+          "listed_count": 0,
+          "media_count": 114,
+          "tweet_count": 2330
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-02T09:18:53.000Z",
+        "description": "自由民主法治中國｜悉尼日常｜传播真相｜推薦：X最大中文群《海外華人交流群》👇👇👇👇👇👇",
+        "id": "1047053292587638786",
+        "is_identity_verified": true,
+        "location": "Australia",
+        "most_recent_tweet_id": "2112146962095181944",
+        "name": "悉尼閑人",
+        "pinned_tweet_id": "2111740178725585286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1047053292587638786/1769337270",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1421761336371924993/ilIAdLkI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 144332,
+          "following_count": 3477,
+          "like_count": 158775,
+          "listed_count": 538,
+          "media_count": 26300,
+          "tweet_count": 85901
+        },
+        "url": "",
+        "username": "ChinaTruth",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

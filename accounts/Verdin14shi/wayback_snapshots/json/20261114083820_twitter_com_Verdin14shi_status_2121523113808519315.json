@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121187440971133016",
+    "created_at": "2026-11-14T08:38:20.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:38:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121523113808519315"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1795412683086606336",
+          "start": 0,
+          "username": "NoahNeku"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121523113808519315",
+    "in_reply_to_user_id": "1795412683086606336",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121187440971133016",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NoahNeku 英雄"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_2121187338923700226",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_4pW6acAIa_S9.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121187440971133016",
+        "created_at": "2026-11-14T08:38:20.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:38:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121523113808519315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1795412683086606336",
+              "start": 0,
+              "username": "NoahNeku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121523113808519315",
+        "in_reply_to_user_id": "1795412683086606336",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121187440971133016",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NoahNeku 英雄"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121187338923700226"
+          ]
+        },
+        "author_id": "1795412683086606336",
+        "conversation_id": "2121187440971133016",
+        "created_at": "2026-11-13T10:24:30.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:24:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121187440971133016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Mk1SjVzMLA",
+              "end": 96,
+              "expanded_url": "https://x.com/NoahNeku/status/2121187440971133016/photo/1",
+              "media_key": "3_2121187338923700226",
+              "start": 73,
+              "url": "https://t.co/Mk1SjVzMLA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121187440971133016",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121187338923700226"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 158805,
+          "like_count": 99,
+          "quote_count": 34,
+          "reply_count": 38,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "UK mom killed hubby with boiling water after he sexually abused her kids https://t.co/Mk1SjVzMLA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121523113808519315",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 938,
+          "following_count": 775,
+          "like_count": 3751,
+          "listed_count": 1,
+          "media_count": 158,
+          "tweet_count": 2785
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-28T11:12:20.000Z",
+        "description": "Powered by @rainbetcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 11,
+                "username": "rainbetcom"
+              }
+            ]
+          }
+        },
+        "id": "1795412683086606336",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2121303638744482203",
+        "name": "Noah",
+        "pinned_tweet_id": "2121303638744482203",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1795412683086606336/1744282109",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1910275580987154432/pznq3a3e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12317,
+          "following_count": 292,
+          "like_count": 8597,
+          "listed_count": 47,
+          "media_count": 332,
+          "tweet_count": 921
+        },
+        "url": "",
+        "username": "NoahNeku",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

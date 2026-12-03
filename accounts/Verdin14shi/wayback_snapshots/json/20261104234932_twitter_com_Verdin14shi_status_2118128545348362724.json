@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2118012046587597146",
+    "created_at": "2026-11-04T23:49:32.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:49:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118128545348362724"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2076283935051722753",
+          "start": 0,
+          "username": "Verlintas"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118128545348362724",
+    "in_reply_to_user_id": "2076283935051722753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118012046587597146",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Verlintas 乌鲁鲁"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2118012046587597146",
+        "created_at": "2026-11-04T23:49:32.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:49:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118128545348362724"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2076283935051722753",
+              "start": 0,
+              "username": "Verlintas"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118128545348362724",
+        "in_reply_to_user_id": "2076283935051722753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118012046587597146",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verlintas 乌鲁鲁"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076283935051722753",
+        "conversation_id": "2118012046587597146",
+        "created_at": "2026-11-04T16:06:37.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:06:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118012046587597146"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118012046587597146",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 440,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我下次出国有可能去澳洲🤔\n澳大利亚出了唐毓文以外有什么特色吗？🤔🤔🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118128545348362724",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "pinned_tweet_id": "2117963631925289255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 736,
+          "like_count": 3340,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2608
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-12T12:34:38.000Z",
+        "description": "Verlintas🏳️‍⚧️\n2010年崭新出厂│🏳️‍🌈 🏳️‍⚧️ Bi│INTP-T│183cm 62kg│来人就互fo│MtF│🍥null│上学中…Github@verlintas\n匿名提问箱https://t.co/GTpRH3gBjc\n小号 @LasFish777 │技术小白（？）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 138,
+                "start": 127,
+                "username": "LasFish777"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/verlintas/pub",
+                "end": 123,
+                "expanded_url": "https://ngl.link/verlintas/pub",
+                "start": 100,
+                "url": "https://t.co/GTpRH3gBjc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "verlintas.dev",
+                "end": 23,
+                "expanded_url": "http://verlintas.dev",
+                "start": 0,
+                "url": "https://t.co/VI0XXjbKsY"
+              }
+            ]
+          }
+        },
+        "id": "2076283935051722753",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2118019052883136955",
+        "name": "白雨禾",
+        "pinned_tweet_id": "2094099961227227417",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076283935051722753/1789492998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076284387554136064/7VlRz1UI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2386,
+          "following_count": 3388,
+          "like_count": 3673,
+          "listed_count": 2,
+          "media_count": 127,
+          "tweet_count": 598
+        },
+        "url": "https://t.co/VI0XXjbKsY",
+        "username": "Verlintas",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

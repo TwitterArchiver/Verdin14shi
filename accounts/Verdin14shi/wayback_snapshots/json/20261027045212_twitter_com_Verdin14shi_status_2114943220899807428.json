@@ -1,0 +1,447 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114739906085814272",
+        "3_2114739906056429568",
+        "3_2114739906031263744",
+        "3_2114739906048053248"
+      ],
+      "media_source_tweet_id": [
+        "2114740015888478247",
+        "2114740015888478247",
+        "2114740015888478247",
+        "2114740015888478247"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2114943220899807428",
+    "created_at": "2026-10-27T04:52:12.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T05:52:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114943220899807428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2037909112055300096",
+          "start": 3,
+          "username": "QueerLawWatchCN"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/z267OUu1NG",
+          "end": 89,
+          "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+          "media_key": "3_2114739906085814272",
+          "start": 66,
+          "url": "https://t.co/z267OUu1NG"
+        },
+        {
+          "display_url": "pic.x.com/z267OUu1NG",
+          "end": 89,
+          "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+          "media_key": "3_2114739906056429568",
+          "start": 66,
+          "url": "https://t.co/z267OUu1NG"
+        },
+        {
+          "display_url": "pic.x.com/z267OUu1NG",
+          "end": 89,
+          "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+          "media_key": "3_2114739906031263744",
+          "start": 66,
+          "url": "https://t.co/z267OUu1NG"
+        },
+        {
+          "display_url": "pic.x.com/z267OUu1NG",
+          "end": 89,
+          "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+          "media_key": "3_2114739906048053248",
+          "start": 66,
+          "url": "https://t.co/z267OUu1NG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114943220899807428",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114739906085814272"
+      },
+      {
+        "media_key": "3_2114739906056429568"
+      },
+      {
+        "media_key": "3_2114739906031263744"
+      },
+      {
+        "media_key": "3_2114739906048053248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 40
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114740015888478247",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @QueerLawWatchCN: 联合国儿童权利委员会对华审议：LGBT儿童、同性伴侣的子女首次进入问题清单🇨🇳🏳️‍🌈… https://t.co/z267OUu1NG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2114739906085814272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkQvX6WgAAM1xi.png",
+        "width": 1600
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2114739906056429568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkQvXzWIAAhU54.png",
+        "width": 1600
+      },
+      {
+        "height": 1000,
+        "media_key": "3_2114739906031263744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkQvXtWIAARcsk.png",
+        "width": 1600
+      },
+      {
+        "height": 1000,
+        "media_key": "3_2114739906048053248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkQvXxWUAAtTfB.png",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114739906085814272",
+            "3_2114739906056429568",
+            "3_2114739906031263744",
+            "3_2114739906048053248"
+          ],
+          "media_source_tweet_id": [
+            "2114740015888478247",
+            "2114740015888478247",
+            "2114740015888478247",
+            "2114740015888478247"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2114943220899807428",
+        "created_at": "2026-10-27T04:52:12.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:52:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114943220899807428"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2037909112055300096",
+              "start": 3,
+              "username": "QueerLawWatchCN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 89,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906085814272",
+              "start": 66,
+              "url": "https://t.co/z267OUu1NG"
+            },
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 89,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906056429568",
+              "start": 66,
+              "url": "https://t.co/z267OUu1NG"
+            },
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 89,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906031263744",
+              "start": 66,
+              "url": "https://t.co/z267OUu1NG"
+            },
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 89,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906048053248",
+              "start": 66,
+              "url": "https://t.co/z267OUu1NG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114943220899807428",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114739906085814272"
+          },
+          {
+            "media_key": "3_2114739906056429568"
+          },
+          {
+            "media_key": "3_2114739906031263744"
+          },
+          {
+            "media_key": "3_2114739906048053248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114740015888478247",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @QueerLawWatchCN: 联合国儿童权利委员会对华审议：LGBT儿童、同性伴侣的子女首次进入问题清单🇨🇳🏳️‍🌈… https://t.co/z267OUu1NG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114739906085814272",
+            "3_2114739906056429568",
+            "3_2114739906031263744",
+            "3_2114739906048053248"
+          ]
+        },
+        "author_id": "2037909112055300096",
+        "conversation_id": "2114740015888478247",
+        "created_at": "2026-10-26T15:24:44.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:24:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114740015888478247"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 67,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906085814272",
+              "start": 44,
+              "url": "https://t.co/z267OUu1NG"
+            },
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 67,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906056429568",
+              "start": 44,
+              "url": "https://t.co/z267OUu1NG"
+            },
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 67,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906031263744",
+              "start": 44,
+              "url": "https://t.co/z267OUu1NG"
+            },
+            {
+              "display_url": "pic.x.com/z267OUu1NG",
+              "end": 67,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2114740015888478247/photo/1",
+              "media_key": "3_2114739906048053248",
+              "start": 44,
+              "url": "https://t.co/z267OUu1NG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114740015888478247",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114739906085814272"
+          },
+          {
+            "media_key": "3_2114739906056429568"
+          },
+          {
+            "media_key": "3_2114739906031263744"
+          },
+          {
+            "media_key": "3_2114739906048053248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "tbinternet.ohchr.org/_layouts/15/tr…",
+                "end": 775,
+                "expanded_url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CRC%2FC%2FCHN%2FQ%2F5-6&Lang=en",
+                "start": 752,
+                "url": "https://t.co/fZCogMI0Ag"
+              },
+              {
+                "display_url": "tbinternet.ohchr.org/_layouts/15/Tr…",
+                "end": 819,
+                "expanded_url": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Countries.aspx?CountryCode=CHN&Lang=EN",
+                "start": 796,
+                "url": "https://t.co/D5Vwh9bYKJ"
+              }
+            ]
+          },
+          "text": "联合国儿童权利委员会对华审议：LGBT儿童、同性伴侣的子女首次进入问题清单🇨🇳🏳️‍🌈\n\n联合国儿童权利委员会（CRC）正在审议中国履行《儿童权利公约》的情况，这是2013年以来的第一次。2026年10月2日，委员会会前工作组通过了对华问题清单，LGBT儿童、同性伴侣的子女和“扭转治疗”第一次出现在委员会对中国的提问中。\n\n清单要求中国说明：\n\n1. 如何应对使LGBT儿童和同性父母所生子女受到污名化和歧视的法律、政策和做法；\n\n2. 同性伴侣的子女在出生登记和领取出生证上还面临哪些障碍；\n\n3. 预防校园暴力和欺凌时如何关注LGBT儿童；\n\n4. 以及如何处理旨在改变儿童和青少年性取向和性别认同的“扭转治疗”。委员会还要求中国让《中国精神障碍分类与诊断标准》与世界卫生组织的《国际疾病分类》接轨，删除“性别多样性障碍”这一诊断。\n\n这一轮审议从中国2023年提交的第五和第六次合并定期报告开始，香港和澳门特区政府各自撰写了其中的相应部分，报告于2026年1月在联合国条约机构数据库公布。问题清单是委员会在正式审议前向政府提出的书面追问，中国须在2027年2月15日前提交书面答复。\n\n接下来可以关注三个节点。\n\n第一是中国的书面答复，提交后会作为联合国正式文件在条约机构数据库公开。\n\n第二是委员会在日内瓦与中国代表团的建设性对话，会议公开举行，并在联合国网络电视（UN Web TV）直播；具体会期尚未公布，目前不在2027年1月的会期之内。\n\n第三是对话结束后委员会通过的结论性意见，其中会列出关切和建议。结论性意见只反映对话中讨论过的问题，现场问了什么，直接关系到最后的建议。\n\n书面答复提交后、对话举行前，民间社会还可以向委员会提交补充材料，回应问题清单和政府的答复。\n\n问题清单原文🔗https://t.co/fZCogMI0Ag\n审议文件汇总（书面答复公布后也在这里）🔗https://t.co/D5Vwh9bYKJ"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 87,
+          "impression_count": 15824,
+          "like_count": 443,
+          "quote_count": 5,
+          "reply_count": 11,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "联合国儿童权利委员会对华审议：LGBT儿童、同性伴侣的子女首次进入问题清单🇨🇳🏳️‍🌈 https://t.co/z267OUu1NG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2114943220899807428",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 775,
+          "following_count": 708,
+          "like_count": 3065,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2384
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:08:39.000Z",
+        "description": "这里是阿冬。\n联系/投稿请私信或邮箱📮queerlawwatchcn@gmail.com\n关注全球LGBTQ运动经验和法律实践🏳️‍🌈🏳️‍⚧️，为关注中国的LGBTQ行动者提供他山之石。\ntracking queer law & policy globally | personal",
+        "id": "2037909112055300096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114801708064727270",
+        "name": "阿冬的酷儿法律观察",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037909112055300096/1774712007",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047360437906182144/TuWas3GX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2877,
+          "following_count": 1450,
+          "like_count": 1747,
+          "listed_count": 7,
+          "media_count": 55,
+          "tweet_count": 508
+        },
+        "url": "",
+        "username": "QueerLawWatchCN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

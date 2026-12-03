@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121463291490738247",
+    "created_at": "2026-11-14T04:40:38.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:40:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121463291490738247"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/amber_medusozoa/status/2121317659027365930",
+          "start": 13,
+          "url": "https://t.co/c9RM7eiGbi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121463291490738247",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121317659027365930",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "666😅😅😅，这太四凤了 https://t.co/c9RM7eiGbi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121317655642603520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBvKyhXgAAW4-v.jpg",
+        "width": 814
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121463291490738247",
+        "created_at": "2026-11-14T04:40:38.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:40:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121463291490738247"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2121317659027365930",
+              "start": 13,
+              "url": "https://t.co/c9RM7eiGbi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121463291490738247",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121317659027365930",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "666😅😅😅，这太四凤了 https://t.co/c9RM7eiGbi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121317655642603520"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "conversation_id": "2121317659027365930",
+        "created_at": "2026-11-13T19:01:56.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T20:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121317659027365930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1459206178529890307",
+              "start": 3,
+              "username": "DuchessCoconut_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dnt10MS1H4",
+              "end": 77,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2121317659027365930/photo/1",
+              "media_key": "3_2121317655642603520",
+              "start": 54,
+              "url": "https://t.co/Dnt10MS1H4"
+            },
+            {
+              "display_url": "x.com/sheilabank7509…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/sheilabank7509/status/2119828352550969579",
+              "start": 78,
+              "url": "https://t.co/NaP74TW8VW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121317659027365930",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121317655642603520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6017,
+          "like_count": 67,
+          "quote_count": 6,
+          "reply_count": 7,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119828352550969579",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "根据 @DuchessCoconut_ 查证，本图转载自小红书，目前基本可以断定原帖自诩被拘留为炒作信息。 https://t.co/Dnt10MS1H4 https://t.co/NaP74TW8VW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121463291490738247",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 936,
+          "following_count": 775,
+          "like_count": 3737,
+          "listed_count": 1,
+          "media_count": 156,
+          "tweet_count": 2776
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2121456360340504673",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2104794242367500772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13079,
+          "following_count": 1553,
+          "like_count": 15226,
+          "listed_count": 28,
+          "media_count": 598,
+          "tweet_count": 8904
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

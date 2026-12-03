@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121590954968723964",
+    "created_at": "2026-11-14T13:07:55.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T14:07:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121590954968723964"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kaxifa1110/sta…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/kaxifa1110/status/2121471987919040601",
+          "start": 11,
+          "url": "https://t.co/EtRHTR9xTu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121590954968723964",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121471987919040601",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Blc的清算，我很怕 https://t.co/EtRHTR9xTu"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121590954968723964",
+        "created_at": "2026-11-14T13:07:55.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T14:07:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121590954968723964"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kaxifa1110/sta…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/kaxifa1110/status/2121471987919040601",
+              "start": 11,
+              "url": "https://t.co/EtRHTR9xTu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121590954968723964",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121471987919040601",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Blc的清算，我很怕 https://t.co/EtRHTR9xTu"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105323803375267840",
+        "conversation_id": "2121444437624795587",
+        "created_at": "2026-11-14T05:15:11.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T06:15:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121471987919040601"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1675081139684294656",
+              "start": 0,
+              "username": "phil0v0_bot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121471987919040601",
+        "in_reply_to_user_id": "1675081139684294656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 225,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121444437624795587",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@phil0v0_bot 史上最大的清算要来了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121590954968723964",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 778,
+          "like_count": 3769,
+          "listed_count": 1,
+          "media_count": 158,
+          "tweet_count": 2798
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T15:50:12.000Z",
+        "description": "胭脂泪，相留醉",
+        "id": "2105323803375267840",
+        "is_identity_verified": false,
+        "location": "长沙",
+        "most_recent_tweet_id": "2121560485610860776",
+        "name": "卡西法",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105324563391516672/vjeiH1Aq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 19,
+          "like_count": 147,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 159
+        },
+        "url": "",
+        "username": "kaxifa1110",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-01T09:57:36.000Z",
+        "description": "私たちの約束(˚ ˃̣̣̥᷄⌓˂̣̣̥᷅ )",
+        "id": "1675081139684294656",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2121588594838274529",
+        "name": "時雨.",
+        "pinned_tweet_id": "2104602534207979586",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1675081139684294656/1762109178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056967484407001088/Mr7xYhEy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 441,
+          "like_count": 4590,
+          "listed_count": 1,
+          "media_count": 106,
+          "tweet_count": 1985
+        },
+        "url": "",
+        "username": "phil0v0_bot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

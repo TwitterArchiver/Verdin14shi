@@ -1,0 +1,170 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107237924463161344"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2107237940179124526",
+    "created_at": "2026-10-05T22:34:10.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T23:34:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107237940179124526"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/go5rJvjhYR",
+          "end": 52,
+          "expanded_url": "https://x.com/Verdin14shi/status/2107237940179124526/photo/1",
+          "media_key": "3_2107237924463161344",
+          "start": 29,
+          "url": "https://t.co/go5rJvjhYR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107237940179124526",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107237924463161344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "太神秘了，插件区up主\n只有你想不到的音源没有他做不到的 https://t.co/go5rJvjhYR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2107237924463161344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT5pukjbsAAcRf_.jpg",
+        "width": 381
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107237924463161344"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2107237940179124526",
+        "created_at": "2026-10-05T22:34:10.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T23:34:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107237940179124526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/go5rJvjhYR",
+              "end": 52,
+              "expanded_url": "https://x.com/Verdin14shi/status/2107237940179124526/photo/1",
+              "media_key": "3_2107237924463161344",
+              "start": 29,
+              "url": "https://t.co/go5rJvjhYR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107237940179124526",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107237924463161344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "太神秘了，插件区up主\n只有你想不到的音源没有他做不到的 https://t.co/go5rJvjhYR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2107237940179124526",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 746,
+          "following_count": 695,
+          "like_count": 2779,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 2239
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

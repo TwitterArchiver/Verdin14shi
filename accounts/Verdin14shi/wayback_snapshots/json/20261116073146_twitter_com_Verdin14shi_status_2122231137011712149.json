@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2122119754135515430",
+    "created_at": "2026-11-16T07:31:46.000Z",
+    "display_text_range": [
+      42,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:31:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122231137011712149"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2111845356137054208",
+          "start": 0,
+          "username": "Jie_fifth"
+        },
+        {
+          "end": 24,
+          "id": "995740018156163072",
+          "start": 11,
+          "username": "Levin0945656"
+        },
+        {
+          "end": 41,
+          "id": "2035882965671215104",
+          "start": 25,
+          "username": "amber_medusozoa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122231137011712149",
+    "in_reply_to_user_id": "2111845356137054208",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122227770910744997",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jie_fifth @Levin0945656 @amber_medusozoa 你说的唐律明显写着女打夫比夫打女更重一等，你是眼瞎吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2122119754135515430",
+        "created_at": "2026-11-16T07:31:46.000Z",
+        "display_text_range": [
+          42,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:31:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122231137011712149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2111845356137054208",
+              "start": 0,
+              "username": "Jie_fifth"
+            },
+            {
+              "end": 24,
+              "id": "995740018156163072",
+              "start": 11,
+              "username": "Levin0945656"
+            },
+            {
+              "end": 41,
+              "id": "2035882965671215104",
+              "start": 25,
+              "username": "amber_medusozoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122231137011712149",
+        "in_reply_to_user_id": "2111845356137054208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122227770910744997",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jie_fifth @Levin0945656 @amber_medusozoa 你说的唐律明显写着女打夫比夫打女更重一等，你是眼瞎吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111845356137054208",
+        "conversation_id": "2122119754135515430",
+        "created_at": "2026-11-16T07:18:24.000Z",
+        "display_text_range": [
+          44,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:18:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122227770910744997"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "995740018156163072",
+              "start": 0,
+              "username": "Levin0945656"
+            },
+            {
+              "end": 26,
+              "id": "2040516492479823872",
+              "start": 14,
+              "username": "Verdin14shi"
+            },
+            {
+              "end": 43,
+              "id": "2035882965671215104",
+              "start": 27,
+              "username": "amber_medusozoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122227770910744997",
+        "in_reply_to_user_id": "995740018156163072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122217185364025545",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Levin0945656 @Verdin14shi @amber_medusozoa 我觉得他非常可笑，恩格斯说的封建法律和他说的罗马法律还有中国法律简直不沾边"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122231137011712149",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 949,
+          "following_count": 781,
+          "like_count": 3834,
+          "listed_count": 1,
+          "media_count": 161,
+          "tweet_count": 2844
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-18T15:45:25.000Z",
+        "description": "以恐惧对抗恐惧，以痛苦对抗痛苦",
+        "id": "2111845356137054208",
+        "is_identity_verified": false,
+        "location": "乌萨斯切尔诺伯格",
+        "most_recent_tweet_id": "2122228199996436719",
+        "name": "不死的黑蛇",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111845356137054208/1792460783",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122036058435235841/dF_THEVC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 27,
+          "like_count": 776,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "Jie_fifth",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-13T18:58:15.000Z",
+        "description": "",
+        "id": "995740018156163072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122223930832196045",
+        "name": ".",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1969864629019914241/vr8ticmZ_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 122,
+          "following_count": 3030,
+          "like_count": 8368,
+          "listed_count": 2,
+          "media_count": 243,
+          "tweet_count": 11844
+        },
+        "url": "",
+        "username": "Levin0945656",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪¥240",
+        "most_recent_tweet_id": "2122180787776770466",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2104794242367500772",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13195,
+          "following_count": 1559,
+          "like_count": 15450,
+          "listed_count": 30,
+          "media_count": 608,
+          "tweet_count": 9010
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

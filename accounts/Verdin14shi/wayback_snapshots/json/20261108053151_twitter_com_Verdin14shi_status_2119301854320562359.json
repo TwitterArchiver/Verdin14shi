@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2119111844346703961",
+    "created_at": "2026-11-08T05:31:51.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T06:31:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119301854320562359"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2018756101576286209",
+          "start": 0,
+          "username": "LanhuaKisin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119301854320562359",
+    "in_reply_to_user_id": "2018756101576286209",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119111844346703961",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LanhuaKisin +%111"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2119111844346703961",
+        "created_at": "2026-11-08T05:31:51.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T06:31:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119301854320562359"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2018756101576286209",
+              "start": 0,
+              "username": "LanhuaKisin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119301854320562359",
+        "in_reply_to_user_id": "2018756101576286209",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119111844346703961",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LanhuaKisin +%111"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018756101576286209",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2119111844346703961",
+        "created_at": "2026-11-07T16:56:49.000Z",
+        "display_text_range": [
+          0,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T17:56:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119111844346703961"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lanhuakisin/st…",
+              "end": 186,
+              "expanded_url": "https://twitter.com/lanhuakisin/status/2119107009333322140",
+              "start": 163,
+              "url": "https://t.co/saqh9BhFG9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119111844346703961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "开一个抽奖吧ww\n\n一等奖：请你吃疯狂星期四(*≧ω≦)～52rmb红包*1\n二等奖：请你喝奶茶（＾＿＾）☆～13.14rmb红包*2\n三等奖：请你吃烤肠^ ^～5.2rmb红包*5\n截止到下周四23:59（UTC+8）\n另外中奖的宝宝也会收到我的小礼物，立牌吧唧什么的但现在还没定（）\n参与条件：关注我并评论或转发这条推文\n\n另外从现在开始抄id（）截止到下周四23:59前关注我的都会有"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 379,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119107009333322140",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "开一个抽奖吧ww\n\n一等奖：请你吃疯狂星期四(*≧ω≦)～52rmb红包*1\n二等奖：请你喝奶茶（＾＿＾）☆～13.14rmb红包*2\n三等奖：请你吃烤肠^ ^～5.2rmb红包*5\n截止到下周四23:59（UTC+8）\n另外中奖的宝宝也会收到我的小礼物，立牌吧唧什么的但现在还没定（）\n参与条件：关注我并评论或转发这条推文 https://t.co/saqh9BhFG9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2119301854320562359",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 903,
+          "following_count": 759,
+          "like_count": 3520,
+          "listed_count": 0,
+          "media_count": 148,
+          "tweet_count": 2679
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-03T18:39:11.000Z",
+        "description": "蓝色的花 ｜ {x | x=x} ｜ 理想/真实猫猫｜高三逃学中～\n数学&TCS｜Linux｜东方｜音游｜ACG｜Mochi🐈｜日常\n幻想｜交錯｜觀測｜證明｜廻り｜眩む",
+        "id": "2018756101576286209",
+        "is_identity_verified": false,
+        "location": "赏月地",
+        "most_recent_tweet_id": "2119295335076089960",
+        "name": "蓝花～𝕭𝖔𝖗𝖉𝖊𝖗 𝖔𝖋 𝖑𝖎𝖋𝖊",
+        "pinned_tweet_id": "2119107009333322140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018756101576286209/1782066431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108620755252686848/rXD2zJKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 141,
+          "like_count": 1255,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 626
+        },
+        "url": "",
+        "username": "LanhuaKisin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

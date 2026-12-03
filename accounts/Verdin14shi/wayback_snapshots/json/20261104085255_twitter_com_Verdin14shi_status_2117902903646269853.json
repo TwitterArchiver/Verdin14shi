@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117902891776393216"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117902903646269853",
+    "created_at": "2026-11-04T08:52:55.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T09:52:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117902903646269853"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/L6rTBLXreC",
+          "end": 31,
+          "expanded_url": "https://x.com/Verdin14shi/status/2117902903646269853/photo/1",
+          "media_key": "3_2117902891776393216",
+          "start": 8,
+          "url": "https://t.co/L6rTBLXreC"
+        },
+        {
+          "display_url": "x.com/Yzmtsky6666/st…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/Yzmtsky6666/status/2117896964524171532",
+          "start": 32,
+          "url": "https://t.co/iXUJTHEZAl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117902903646269853",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117902891776393216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117896964524171532",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "两个强人的联合 https://t.co/L6rTBLXreC https://t.co/iXUJTHEZAl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2117902891776393216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWRNdX0awAA5N0W.jpg",
+        "width": 2200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117902891776393216"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117902903646269853",
+        "created_at": "2026-11-04T08:52:55.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:52:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117902903646269853"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/L6rTBLXreC",
+              "end": 31,
+              "expanded_url": "https://x.com/Verdin14shi/status/2117902903646269853/photo/1",
+              "media_key": "3_2117902891776393216",
+              "start": 8,
+              "url": "https://t.co/L6rTBLXreC"
+            },
+            {
+              "display_url": "x.com/Yzmtsky6666/st…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/Yzmtsky6666/status/2117896964524171532",
+              "start": 32,
+              "url": "https://t.co/iXUJTHEZAl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117902903646269853",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117902891776393216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117896964524171532",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "两个强人的联合 https://t.co/L6rTBLXreC https://t.co/iXUJTHEZAl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2007024792172699649",
+        "conversation_id": "2117896964524171532",
+        "created_at": "2026-11-04T08:29:19.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:29:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117896964524171532"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/You_Takashi/st…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/You_Takashi/status/2117570058734240044",
+              "start": 16,
+              "url": "https://t.co/vbIqOPF2jY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117896964524171532",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 82,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117570058734240044",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "寒假找我，你云南离我这里挺近的 https://t.co/vbIqOPF2jY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2117902903646269853",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 732,
+          "like_count": 3323,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 2579
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-02T09:43:04.000Z",
+        "description": "tg群邀请链:https://t.co/TFLondy2En\nhttps://t.co/asUqL9odwU\nmtx？🏳️‍⚧️|在极致的理性与感性间反复横跳|进步主义者|高敏型|生物爱好者|不od，远离成瘾物|无性别刻板，性取向立场|相信自由意志与个体的主观能动性|相信人造子宫是让全人类通向平等的希望。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/yzmtsky6666",
+                "end": 30,
+                "expanded_url": "https://t.me/yzmtsky6666",
+                "start": 7,
+                "url": "https://t.co/TFLondy2En"
+              },
+              {
+                "display_url": "ngl.link/yzmtsky6666",
+                "end": 54,
+                "expanded_url": "https://ngl.link/yzmtsky6666",
+                "start": 31,
+                "url": "https://t.co/asUqL9odwU"
+              }
+            ]
+          }
+        },
+        "id": "2007024792172699649",
+        "is_identity_verified": false,
+        "location": "世界的尽头",
+        "most_recent_tweet_id": "2117897791695417668",
+        "name": "Yzmt🏳️‍⚧️",
+        "pinned_tweet_id": "2112488857140892092",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007024792172699649/1790069776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110374050510086144/rrYoTLdp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2856,
+          "following_count": 520,
+          "like_count": 5508,
+          "listed_count": 1,
+          "media_count": 99,
+          "tweet_count": 2262
+        },
+        "url": "",
+        "username": "Yzmtsky6666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

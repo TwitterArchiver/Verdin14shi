@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106683228409225216"
+      ],
+      "media_source_tweet_id": [
+        "2106683236223160610"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106911680278188353",
+    "created_at": "2026-10-05T00:57:43.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T01:57:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106911680278188353"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2097464710199377920",
+          "start": 3,
+          "username": "dx0zo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qzpb8n82Q9",
+          "end": 51,
+          "expanded_url": "https://x.com/dx0zo/status/2106683236223160610/photo/1",
+          "media_key": "3_2106683228409225216",
+          "start": 28,
+          "url": "https://t.co/qzpb8n82Q9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106911680278188353",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106683228409225216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106683236223160610",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dx0zo: 你以为的低精力VS实际上的低精力 https://t.co/qzpb8n82Q9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2106683228409225216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxxPAua4AAGts2.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106683228409225216"
+          ],
+          "media_source_tweet_id": [
+            "2106683236223160610"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106911680278188353",
+        "created_at": "2026-10-05T00:57:43.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T01:57:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106911680278188353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2097464710199377920",
+              "start": 3,
+              "username": "dx0zo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qzpb8n82Q9",
+              "end": 51,
+              "expanded_url": "https://x.com/dx0zo/status/2106683236223160610/photo/1",
+              "media_key": "3_2106683228409225216",
+              "start": 28,
+              "url": "https://t.co/qzpb8n82Q9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106911680278188353",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106683228409225216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106683236223160610",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dx0zo: 你以为的低精力VS实际上的低精力 https://t.co/qzpb8n82Q9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106683228409225216"
+          ]
+        },
+        "author_id": "2097464710199377920",
+        "conversation_id": "2106683236223160610",
+        "created_at": "2026-10-04T09:49:58.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:49:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106683236223160610"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qzpb8n82Q9",
+              "end": 40,
+              "expanded_url": "https://x.com/dx0zo/status/2106683236223160610/photo/1",
+              "media_key": "3_2106683228409225216",
+              "start": 17,
+              "url": "https://t.co/qzpb8n82Q9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106683236223160610",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106683228409225216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 7649,
+          "like_count": 419,
+          "quote_count": 12,
+          "reply_count": 20,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "你以为的低精力VS实际上的低精力 https://t.co/qzpb8n82Q9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106911680278188353",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 736,
+          "following_count": 691,
+          "like_count": 2715,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2205
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-08T23:20:28.000Z",
+        "description": "|01年|9年中度抑郁焦虑|辞职躺平中|懒狗INFP|",
+        "id": "2097464710199377920",
+        "is_identity_verified": false,
+        "location": "家里蹲有限公司",
+        "most_recent_tweet_id": "2106872416437940608",
+        "name": "西酞普兰",
+        "pinned_tweet_id": "2105522504685220041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097464710199377920/1789561313",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103009666305548288/YRVjmW6I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1278,
+          "following_count": 1277,
+          "like_count": 1177,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 2315
+        },
+        "url": "",
+        "username": "dx0zo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2127225308239806883",
+    "created_at": "2026-11-30T11:17:09.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T12:17:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127361285759414595"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "985062118817804288",
+          "start": 0,
+          "username": "Salzy_VRC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127361285759414595",
+    "in_reply_to_user_id": "985062118817804288",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127225308239806883",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Salzy_VRC 恭喜"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2127223810273521664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVqyPEbMAAXEgJ.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2127225308239806883",
+        "created_at": "2026-11-30T11:17:09.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:17:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127361285759414595"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "985062118817804288",
+              "start": 0,
+              "username": "Salzy_VRC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127361285759414595",
+        "in_reply_to_user_id": "985062118817804288",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127225308239806883",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Salzy_VRC 恭喜"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127223810273521664"
+          ]
+        },
+        "author_id": "985062118817804288",
+        "conversation_id": "2127225308239806883",
+        "created_at": "2026-11-30T02:16:50.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T03:16:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127225308239806883"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rwFXva3WKu",
+              "end": 84,
+              "expanded_url": "https://x.com/Salzy_VRC/status/2127225308239806883/photo/1",
+              "media_key": "3_2127223810273521664",
+              "start": 61,
+              "url": "https://t.co/rwFXva3WKu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127225308239806883",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127223810273521664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 346,
+          "impression_count": 84191,
+          "like_count": 9942,
+          "quote_count": 10,
+          "reply_count": 326,
+          "retweet_count": 415
+        },
+        "reply_settings": "everyone",
+        "text": "After a long battle\nToday, I have officially beaten cancer 💙 https://t.co/rwFXva3WKu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义，@amber_medusozoa孝女\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "amber_medusozoa"
+              },
+              {
+                "end": 126,
+                "start": 114,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2127361285759414595",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 596,
+          "like_count": 4732,
+          "listed_count": 2,
+          "media_count": 190,
+          "tweet_count": 3286
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-14T07:48:05.000Z",
+        "description": "27 • Explorer 📍•  Living for high speed runs, good food, and cozy vibes. 🍳✨• Worlds to see, roads to drive, and plenty of headpats along the way. 🐾 • single",
+        "id": "985062118817804288",
+        "is_identity_verified": false,
+        "location": "Indonesia",
+        "most_recent_tweet_id": "2127225308239806883",
+        "name": "Salzy-chan🦋",
+        "pinned_tweet_id": "2009528706075971679",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/985062118817804288/1778511758",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036329555158507520/NTyg-54H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 480,
+          "following_count": 1831,
+          "like_count": 46686,
+          "listed_count": 3,
+          "media_count": 3419,
+          "tweet_count": 5476
+        },
+        "url": "",
+        "username": "Salzy_VRC",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

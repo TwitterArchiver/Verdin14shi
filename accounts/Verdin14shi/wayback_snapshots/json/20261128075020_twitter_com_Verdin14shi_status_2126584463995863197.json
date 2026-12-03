@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126580932039569520",
+    "created_at": "2026-11-28T07:50:20.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:50:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126584463995863197"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2063274200081760256",
+          "start": 0,
+          "username": "hyewwe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126584463995863197",
+    "in_reply_to_user_id": "2063274200081760256",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126583045012754711",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hyewwe 我站寒涟漪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126580932039569520",
+        "created_at": "2026-11-28T07:50:20.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:50:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126584463995863197"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2063274200081760256",
+              "start": 0,
+              "username": "hyewwe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126584463995863197",
+        "in_reply_to_user_id": "2063274200081760256",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126583045012754711",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hyewwe 我站寒涟漪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063274200081760256",
+        "conversation_id": "2126580932039569520",
+        "created_at": "2026-11-28T07:44:42.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:44:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126583045012754711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126583045012754711",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126580932039569520",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 这下真有说法了，你站队吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126584463995863197",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1127,
+          "following_count": 589,
+          "like_count": 4624,
+          "listed_count": 2,
+          "media_count": 187,
+          "tweet_count": 3240
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-06T15:03:25.000Z",
+        "description": "出廠2009.04.08｜泛浪漫半浪漫無性戀｜MTX，TF｜INTP｜HRT2026.3.21｜喜歡讀書，宗教，天文學，心理學，語言｜ODD，重度抑鬱，重度焦慮｜166cm  45kg｜\n最可愛的妹妹 @Atatataqwq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 101,
+                "username": "Atatataqwq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hyewwe1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hyewwe1",
+                "start": 0,
+                "url": "https://t.co/zeRVskQtWu"
+              }
+            ]
+          }
+        },
+        "id": "2063274200081760256",
+        "is_identity_verified": false,
+        "location": "Kasugai-shi, Aichi",
+        "most_recent_tweet_id": "2126583045012754711",
+        "name": "美孚片藥🍥",
+        "pinned_tweet_id": "2123204367041864179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063274200081760256/1795685439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125839202906439680/ZOfkFYGR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 500,
+          "following_count": 848,
+          "like_count": 15511,
+          "listed_count": 1,
+          "media_count": 29,
+          "tweet_count": 1216
+        },
+        "url": "https://t.co/zeRVskQtWu",
+        "username": "hyewwe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

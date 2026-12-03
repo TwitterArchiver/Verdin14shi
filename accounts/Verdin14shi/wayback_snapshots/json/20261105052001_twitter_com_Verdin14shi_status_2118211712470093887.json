@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2118211712470093887",
+    "created_at": "2026-11-05T05:20:01.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T06:20:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118211712470093887"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1809472959163297792",
+          "start": 3,
+          "username": "ACPMain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118211712470093887",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 167
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118143068646023363",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ACPMain: Republicans and Democrats don’t belong in power.\n\nThey belong in jail."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2118211712470093887",
+        "created_at": "2026-11-05T05:20:01.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:20:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118211712470093887"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1809472959163297792",
+              "start": 3,
+              "username": "ACPMain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118211712470093887",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 167
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118143068646023363",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ACPMain: Republicans and Democrats don’t belong in power.\n\nThey belong in jail."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1809472959163297792",
+        "conversation_id": "2118143068646023363",
+        "created_at": "2026-11-05T00:47:15.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T01:47:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118143068646023363"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118143068646023363",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 78355,
+          "like_count": 848,
+          "quote_count": 16,
+          "reply_count": 48,
+          "retweet_count": 167
+        },
+        "reply_settings": "everyone",
+        "text": "Republicans and Democrats don’t belong in power.\n\nThey belong in jail."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118211712470093887",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "pinned_tweet_id": "2117963631925289255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 859,
+          "following_count": 737,
+          "like_count": 3353,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2612
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-06T06:22:30.000Z",
+        "description": "The future belongs to the working class.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "acp.us",
+                "end": 23,
+                "expanded_url": "https://acp.us/",
+                "start": 0,
+                "url": "https://t.co/mEdAwcGfr2"
+              }
+            ]
+          }
+        },
+        "id": "1809472959163297792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118143068646023363",
+        "name": "American Communist Party",
+        "pinned_tweet_id": "1815163785134436404",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1809472959163297792/1721599787",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815147515890552832/jziiLNMX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102168,
+          "following_count": 36,
+          "like_count": 625,
+          "listed_count": 506,
+          "media_count": 297,
+          "tweet_count": 968
+        },
+        "url": "https://t.co/mEdAwcGfr2",
+        "username": "ACPMain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117276134614368446",
+    "created_at": "2026-11-03T05:28:16.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T06:28:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117489013233992152"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2092667492531605504",
+          "start": 0,
+          "username": "aginlab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117489013233992152",
+    "in_reply_to_user_id": "2092667492531605504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117276134614368446",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aginlab 龟完了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117276134614368446",
+        "created_at": "2026-11-03T05:28:16.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:28:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117489013233992152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2092667492531605504",
+              "start": 0,
+              "username": "aginlab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117489013233992152",
+        "in_reply_to_user_id": "2092667492531605504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117276134614368446",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aginlab 龟完了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092667492531605504",
+        "conversation_id": "2117276134614368446",
+        "created_at": "2026-11-02T15:22:22.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:22:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117276134614368446"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aginlab/status…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/aginlab/status/2116969723007205447",
+              "start": 27,
+              "url": "https://t.co/DHoUAEJ6mR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117276134614368446",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 945,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116969723007205447",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "可不可以考虑再众筹一次试试能不能用钱让对方谅解。。。 https://t.co/DHoUAEJ6mR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2117489013233992152",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 813,
+          "following_count": 725,
+          "like_count": 3283,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 2552
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T17:37:45.000Z",
+        "description": "May we meet again in the sunlight\n🎀当朋友圈发🩵🩷🤍🩷🩵INFP\nMtX/F•non-binary🍥｜LGBTQ➕｜民国99年组装出厂｜she/her｜天残也不年龄党｜涛蛤腊包小矮人\n｜hrt：26.6.16｜互fo\n民社｜有可能辱腊致歉｜顺直右逼劳保粉蛆terf死全家",
+        "id": "2092667492531605504",
+        "is_identity_verified": false,
+        "location": "康米天国",
+        "most_recent_tweet_id": "2117403120510947552",
+        "name": "兰维妮娅🏳️‍⚧️☭🏳️‍🌈",
+        "pinned_tweet_id": "2106861676662493388",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092667492531605504/1793355253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111365457693552640/gUmIOrxC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1497,
+          "following_count": 1431,
+          "like_count": 26034,
+          "listed_count": 7,
+          "media_count": 36,
+          "tweet_count": 3530
+        },
+        "url": "",
+        "username": "aginlab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115089837132795904"
+      ],
+      "media_source_tweet_id": [
+        "2115089929898242436"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Brazilian 35th president.",
+          "id": "862070591737675776",
+          "name": "Luiz Inácio \"Lula\" da Silva"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Brazilian 35th president.",
+          "id": "862070591737675776",
+          "name": "Luiz Inácio \"Lula\" da Silva"
+        }
+      },
+      {
+        "domain": {
+          "description": "",
+          "id": "38",
+          "name": "Political Race"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Brazilian 35th president.",
+          "id": "862070591737675776",
+          "name": "Luiz Inácio \"Lula\" da Silva"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1455305940291375106",
+          "name": "Brazil politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1488973753274929152",
+          "name": "Political events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518653237720625152",
+          "name": "Brazil political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518940800985427968",
+          "name": "Brazil political events"
+        }
+      }
+    ],
+    "conversation_id": "2115309379193057313",
+    "created_at": "2026-10-28T05:07:11.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T06:07:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115309379193057313"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "371482016",
+          "start": 3,
+          "username": "SantosOpressivo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HmOLhnzLjQ",
+          "end": 133,
+          "expanded_url": "https://x.com/SantosOpressivo/status/2115089929898242436/video/1",
+          "media_key": "13_2115089837132795904",
+          "start": 110,
+          "url": "https://t.co/HmOLhnzLjQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115309379193057313",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2115089837132795904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21512
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115089929898242436",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SantosOpressivo: Enquanto uns fogem, esse foi o discurso do Lula no dia que ficou sabendo que seria preso https://t.co/HmOLhnzLjQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 154000,
+        "height": 576,
+        "media_key": "13_2115089837132795904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115089837132795904/img/Vhje6DDmQpaugnjW.jpg",
+        "public_metrics": {
+          "view_count": 1875118
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115089837132795904/vid/avc1/480x270/qOaWBbMKqd_fmqLS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115089837132795904/vid/avc1/640x360/L_rQubij2JRfis-m.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115089837132795904/vid/avc1/1024x576/llNSjARzICd3QpOI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115089837132795904/pl/ayW2QeSOdVRVbsGx.m3u8?v=abc"
+          }
+        ],
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115089837132795904"
+          ],
+          "media_source_tweet_id": [
+            "2115089929898242436"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1455305940291375106",
+              "name": "Brazil politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518653237720625152",
+              "name": "Brazil political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940800985427968",
+              "name": "Brazil political events"
+            }
+          }
+        ],
+        "conversation_id": "2115309379193057313",
+        "created_at": "2026-10-28T05:07:11.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T06:07:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115309379193057313"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "371482016",
+              "start": 3,
+              "username": "SantosOpressivo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HmOLhnzLjQ",
+              "end": 133,
+              "expanded_url": "https://x.com/SantosOpressivo/status/2115089929898242436/video/1",
+              "media_key": "13_2115089837132795904",
+              "start": 110,
+              "url": "https://t.co/HmOLhnzLjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115309379193057313",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2115089837132795904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21512
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115089929898242436",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SantosOpressivo: Enquanto uns fogem, esse foi o discurso do Lula no dia que ficou sabendo que seria preso https://t.co/HmOLhnzLjQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115089837132795904"
+          ]
+        },
+        "author_id": "371482016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazilian 35th president.",
+              "id": "862070591737675776",
+              "name": "Luiz Inácio \"Lula\" da Silva"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1455305940291375106",
+              "name": "Brazil politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518653237720625152",
+              "name": "Brazil political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940800985427968",
+              "name": "Brazil political events"
+            }
+          }
+        ],
+        "conversation_id": "2115089929898242436",
+        "created_at": "2026-10-27T14:35:10.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:35:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115089929898242436"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HmOLhnzLjQ",
+              "end": 112,
+              "expanded_url": "https://x.com/SantosOpressivo/status/2115089929898242436/video/1",
+              "media_key": "13_2115089837132795904",
+              "start": 89,
+              "url": "https://t.co/HmOLhnzLjQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115089929898242436",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2115089837132795904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12889,
+          "impression_count": 3060251,
+          "like_count": 118163,
+          "quote_count": 1781,
+          "reply_count": 588,
+          "retweet_count": 21512
+        },
+        "reply_settings": "everyone",
+        "text": "Enquanto uns fogem, esse foi o discurso do Lula no dia que ficou sabendo que seria preso https://t.co/HmOLhnzLjQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115309379193057313",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 711,
+          "like_count": 3091,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2409
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-09-10T23:15:09.000Z",
+        "description": "Conta paródia. Falo de futebol e diversos assuntos. Apenas um torcedor comum com opinião própria.",
+        "id": "371482016",
+        "is_identity_verified": false,
+        "location": "São paulo - SP",
+        "most_recent_tweet_id": "2115257371140223285",
+        "name": "Santos da Opressão",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/371482016/1738026500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062362540084973568/tJp41n4e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153868,
+          "following_count": 43954,
+          "like_count": 130256,
+          "listed_count": 79,
+          "media_count": 7324,
+          "tweet_count": 49671
+        },
+        "url": "",
+        "username": "SantosOpressivo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

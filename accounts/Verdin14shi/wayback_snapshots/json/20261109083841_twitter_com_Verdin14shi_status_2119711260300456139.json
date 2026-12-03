@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2119711260300456139",
+    "created_at": "2026-11-09T08:38:41.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T09:38:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119711260300456139"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jileshiyanshi/…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/jileshiyanshi/status/2119699349768929286",
+          "start": 14,
+          "url": "https://t.co/7gXaiZ5Uys"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119711260300456139",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119699349768929286",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我第一次看到这样的事，神了 https://t.co/7gXaiZ5Uys"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2119699215656112128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqvNLvbUAA5nyt.jpg",
+        "width": 960
+      },
+      {
+        "duration_ms": 12566,
+        "height": 1280,
+        "media_key": "13_2119699225969823744",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119699225969823744/img/KdzUwhnJjPDriKCe.jpg",
+        "public_metrics": {
+          "view_count": 965
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119699225969823744/vid/avc1/320x568/h2R9dFoUTewqGXLT.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119699225969823744/vid/avc1/480x852/2W7Ad2b38nJOBvxb.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119699225969823744/vid/avc1/720x1280/UwgKh9Eed2hCZ53g.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119699225969823744/pl/q4klw1zwsEt3Zne6.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2119711260300456139",
+        "created_at": "2026-11-09T08:38:41.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:38:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119711260300456139"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jileshiyanshi/…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/jileshiyanshi/status/2119699349768929286",
+              "start": 14,
+              "url": "https://t.co/7gXaiZ5Uys"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119711260300456139",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119699349768929286",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我第一次看到这样的事，神了 https://t.co/7gXaiZ5Uys"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119699215656112128",
+            "13_2119699225969823744"
+          ]
+        },
+        "author_id": "2031216746502533120",
+        "conversation_id": "2119699349768929286",
+        "created_at": "2026-11-09T07:51:21.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T08:51:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119699349768929286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/a4G9muco1A",
+              "end": 135,
+              "expanded_url": "https://x.com/jileshiyanshi/status/2119699349768929286/video/1",
+              "media_key": "3_2119699215656112128",
+              "start": 112,
+              "url": "https://t.co/a4G9muco1A"
+            },
+            {
+              "display_url": "pic.x.com/a4G9muco1A",
+              "end": 135,
+              "expanded_url": "https://x.com/jileshiyanshi/status/2119699349768929286/video/1",
+              "media_key": "13_2119699225969823744",
+              "start": 112,
+              "url": "https://t.co/a4G9muco1A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119699349768929286",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119699215656112128"
+          },
+          {
+            "media_key": "13_2119699225969823744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1876,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "沐雨这次是真飞升了，公子也回不来了，我已经把他交给警察换钱了，一代准律师就此陨落，此时此刻，你们的准律师公子正在看守所享受被光头大哥干p眼待遇，又要和之前一样了，法律存在的意义就是为了公平公正，今天你闹得欢，小心今后拉清单 https://t.co/a4G9muco1A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2119711260300456139",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 922,
+          "following_count": 766,
+          "like_count": 3587,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 2713
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "本X账号不一定什么时候就没，请添加下方网址的telegram以及Discord以获得持续更新。以禁毒、法律教育及损害减少（harmreduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/7ZLN8vxqmC"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119706112807366798",
+        "name": "极乐实验室🍀",
+        "pinned_tweet_id": "2116003547997446334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1794111752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118965480308527104/mD2oCjib_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1846,
+          "following_count": 2887,
+          "like_count": 561,
+          "listed_count": 1,
+          "media_count": 35,
+          "tweet_count": 567
+        },
+        "url": "https://t.co/7ZLN8vxqmC",
+        "username": "jileshiyanshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112195570249175041"
+      ],
+      "media_source_tweet_id": [
+        "2112195581095682048"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2114554178769227862",
+    "created_at": "2026-10-26T03:06:17.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T04:06:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114554178769227862"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2086283864079806464",
+          "start": 3,
+          "username": "LeLeluax"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cFhtCs1Yql",
+          "end": 58,
+          "expanded_url": "https://x.com/LeLeluax/status/2112195581095682048/photo/1",
+          "media_key": "3_2112195570249175041",
+          "start": 35,
+          "url": "https://t.co/cFhtCs1Yql"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114554178769227862",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112195570249175041"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8567
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112195581095682048",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LeLeluax: 据说土耳其的国旗是这么设计的，真的吗？🧐 https://t.co/cFhtCs1Yql"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 952,
+        "media_key": "3_2112195570249175041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAGriTbEAEGwMQ.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112195570249175041"
+          ],
+          "media_source_tweet_id": [
+            "2112195581095682048"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2114554178769227862",
+        "created_at": "2026-10-26T03:06:17.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:06:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114554178769227862"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086283864079806464",
+              "start": 3,
+              "username": "LeLeluax"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cFhtCs1Yql",
+              "end": 58,
+              "expanded_url": "https://x.com/LeLeluax/status/2112195581095682048/photo/1",
+              "media_key": "3_2112195570249175041",
+              "start": 35,
+              "url": "https://t.co/cFhtCs1Yql"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114554178769227862",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112195570249175041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8567
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112195581095682048",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LeLeluax: 据说土耳其的国旗是这么设计的，真的吗？🧐 https://t.co/cFhtCs1Yql"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112195570249175041"
+          ]
+        },
+        "author_id": "2086283864079806464",
+        "conversation_id": "2112195581095682048",
+        "created_at": "2026-10-19T14:54:03.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:54:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112195581095682048"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cFhtCs1Yql",
+              "end": 44,
+              "expanded_url": "https://x.com/LeLeluax/status/2112195581095682048/photo/1",
+              "media_key": "3_2112195570249175041",
+              "start": 21,
+              "url": "https://t.co/cFhtCs1Yql"
+            },
+            {
+              "display_url": "x.com/BarkinResmii/s…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/BarkinResmii/status/2112139332068786465",
+              "start": 45,
+              "url": "https://t.co/OscOGhRtUK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112195581095682048",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112195570249175041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15442,
+          "impression_count": 16725922,
+          "like_count": 168538,
+          "quote_count": 3210,
+          "reply_count": 4003,
+          "retweet_count": 8567
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112139332068786465",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "据说土耳其的国旗是这么设计的，真的吗？🧐 https://t.co/cFhtCs1Yql https://t.co/OscOGhRtUK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2114554178769227862",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 776,
+          "following_count": 709,
+          "like_count": 3048,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2372
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T02:52:19.000Z",
+        "description": "HELLOヾ(๑╹ヮ╹๑)ﾉ”\n我的帖子仅仅针对土耳其泛突厥主义与土耳其极右翼，普通土耳其人民请自行回避\n坚持中国共产党领导，拥护中国特色社会主义",
+        "id": "2086283864079806464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114416779279880679",
+        "name": "LeLe",
+        "pinned_tweet_id": "2112195581095682048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086283864079806464/1792382052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112030688690188288/czApUm23_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5180,
+          "following_count": 34,
+          "like_count": 389,
+          "listed_count": 10,
+          "media_count": 62,
+          "tweet_count": 346
+        },
+        "url": "",
+        "username": "LeLeluax",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

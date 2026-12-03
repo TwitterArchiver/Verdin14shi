@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117828370394407380",
+    "created_at": "2026-11-21T11:54:56.000Z",
+    "display_text_range": [
+      24,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:54:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124109303661592868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1993746165607866368",
+          "start": 0,
+          "username": "mnib113875"
+        },
+        {
+          "end": 23,
+          "id": "1558098506505539589",
+          "start": 12,
+          "username": "Frostwu260"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124109303661592868",
+    "in_reply_to_user_id": "1993746165607866368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124102618641256666",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mnib113875 @Frostwu260 蒋介石是对的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117828370394407380",
+        "created_at": "2026-11-21T11:54:56.000Z",
+        "display_text_range": [
+          24,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:54:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124109303661592868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1993746165607866368",
+              "start": 0,
+              "username": "mnib113875"
+            },
+            {
+              "end": 23,
+              "id": "1558098506505539589",
+              "start": 12,
+              "username": "Frostwu260"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124109303661592868",
+        "in_reply_to_user_id": "1993746165607866368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124102618641256666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mnib113875 @Frostwu260 蒋介石是对的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1993746165607866368",
+        "conversation_id": "2117828370394407380",
+        "created_at": "2026-11-21T11:28:22.000Z",
+        "display_text_range": [
+          25,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:28:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124102618641256666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1558098506505539589",
+              "start": 0,
+              "username": "Frostwu260"
+            },
+            {
+              "end": 24,
+              "id": "2040516492479823872",
+              "start": 12,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124102618641256666",
+        "in_reply_to_user_id": "1558098506505539589",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117896261135110293",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Frostwu260 @Verdin14shi 你先别进了，我问你个事啊，有点底线行不行？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124109303661592868",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1005,
+          "following_count": 596,
+          "like_count": 4185,
+          "listed_count": 2,
+          "media_count": 176,
+          "tweet_count": 3024
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-26T18:18:49.000Z",
+        "description": "娘西皮的，骂的就是你们这帮狗娘养的支黑。当汉奸的我直接给你扔黄河里洗澡",
+        "id": "1993746165607866368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124105673801642006",
+        "name": "蒋介石🇹🇼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1993746165607866368/1793483528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116649446695972864/vVCpQ83H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 72,
+          "like_count": 1106,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 307
+        },
+        "url": "",
+        "username": "mnib113875",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-12T14:30:20.000Z",
+        "description": "伪人😇/探索世界中|厌男|厌女|厌蠢|厌人类|\n精神病|抽象|疯癫|毒舌|中立邪恶👿|乐子人👻|\n我挺想在这写点不为人知的日记的 可惜一直没搞定账号认证",
+        "id": "1558098506505539589",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2123302601764544707",
+        "name": "半死梧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1558098506505539589/1788038912",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093813073287041024/RSDBNvqJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 44,
+          "like_count": 4205,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 794
+        },
+        "url": "",
+        "username": "Frostwu260",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

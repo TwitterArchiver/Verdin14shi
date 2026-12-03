@@ -1,0 +1,650 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121527346637275601",
+    "created_at": "2026-11-14T08:55:10.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:55:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121527346637275601"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/WhiteHouse/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/WhiteHouse/status/2121320723163574645",
+          "start": 7,
+          "url": "https://t.co/ORwJgBWBxk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121527346637275601",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121320723163574645",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "美国总是首赢 https://t.co/ORwJgBWBxk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2121320482838401025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxvWpX0AEhj1a.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320490308382720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxvyeWsAA3nHu.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320499456221184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxwUjXoAA4z8S.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320508134129664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxw04WAAA3sVA.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320519005859840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxxdYXcAAWfTx.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320529554546688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxyErXoAAnZYc.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320539792814080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxyq0XMAAe3ud.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320548537966593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxzLZXoAE5cOB.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320559250137088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBxzzTWYAAglEm.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320566820937728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx0PgXoAAbLgx.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320576451063808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx0zYXsAAs2sg.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320584294342656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx1QmWoAAnAp1.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320593723105280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx1zuWIAACU1I.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320603210690560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx2XEXMAAMiGe.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320613151219712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx28GXoAA62uA.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320622781247488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx3f-WMAAV4ma.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320633405411328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx4HjWEAAYXm0.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320664770490368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx58ZXMAA_TGE.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320678364168192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx6vCWQAApbzO.jpg",
+        "width": 150
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2121320689177083904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBx7XUWQAA8821.jpg",
+        "width": 150
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121527346637275601",
+        "created_at": "2026-11-14T08:55:10.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121527346637275601"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/WhiteHouse/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/WhiteHouse/status/2121320723163574645",
+              "start": 7,
+              "url": "https://t.co/ORwJgBWBxk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121527346637275601",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121320723163574645",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "美国总是首赢 https://t.co/ORwJgBWBxk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121320482838401025",
+            "3_2121320490308382720",
+            "3_2121320499456221184",
+            "3_2121320508134129664",
+            "3_2121320519005859840",
+            "3_2121320529554546688",
+            "3_2121320539792814080",
+            "3_2121320548537966593",
+            "3_2121320559250137088",
+            "3_2121320566820937728",
+            "3_2121320576451063808",
+            "3_2121320584294342656",
+            "3_2121320593723105280",
+            "3_2121320603210690560",
+            "3_2121320613151219712",
+            "3_2121320622781247488",
+            "3_2121320633405411328",
+            "3_2121320664770490368",
+            "3_2121320678364168192",
+            "3_2121320689177083904"
+          ]
+        },
+        "author_id": "1879644163769335808",
+        "conversation_id": "2121320723163574645",
+        "created_at": "2026-11-13T19:14:07.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T20:14:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121320723163574645"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/1",
+              "media_key": "3_2121320482838401025",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/2",
+              "media_key": "3_2121320490308382720",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/3",
+              "media_key": "3_2121320499456221184",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/4",
+              "media_key": "3_2121320508134129664",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/5",
+              "media_key": "3_2121320519005859840",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/6",
+              "media_key": "3_2121320529554546688",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/7",
+              "media_key": "3_2121320539792814080",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/8",
+              "media_key": "3_2121320548537966593",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/9",
+              "media_key": "3_2121320559250137088",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/10",
+              "media_key": "3_2121320566820937728",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/11",
+              "media_key": "3_2121320576451063808",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/12",
+              "media_key": "3_2121320584294342656",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/13",
+              "media_key": "3_2121320593723105280",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/14",
+              "media_key": "3_2121320603210690560",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/15",
+              "media_key": "3_2121320613151219712",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/16",
+              "media_key": "3_2121320622781247488",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/17",
+              "media_key": "3_2121320633405411328",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/18",
+              "media_key": "3_2121320664770490368",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/19",
+              "media_key": "3_2121320678364168192",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            },
+            {
+              "display_url": "pic.x.com/Y6skwopNAn",
+              "end": 23,
+              "expanded_url": "https://x.com/WhiteHouse/status/2121320723163574645/photo/20",
+              "media_key": "3_2121320689177083904",
+              "start": 0,
+              "url": "https://t.co/Y6skwopNAn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121320723163574645",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2121320482838401025"
+          },
+          {
+            "media_key": "3_2121320490308382720"
+          },
+          {
+            "media_key": "3_2121320499456221184"
+          },
+          {
+            "media_key": "3_2121320508134129664"
+          },
+          {
+            "media_key": "3_2121320519005859840"
+          },
+          {
+            "media_key": "3_2121320529554546688"
+          },
+          {
+            "media_key": "3_2121320539792814080"
+          },
+          {
+            "media_key": "3_2121320548537966593"
+          },
+          {
+            "media_key": "3_2121320559250137088"
+          },
+          {
+            "media_key": "3_2121320566820937728"
+          },
+          {
+            "media_key": "3_2121320576451063808"
+          },
+          {
+            "media_key": "3_2121320584294342656"
+          },
+          {
+            "media_key": "3_2121320593723105280"
+          },
+          {
+            "media_key": "3_2121320603210690560"
+          },
+          {
+            "media_key": "3_2121320613151219712"
+          },
+          {
+            "media_key": "3_2121320622781247488"
+          },
+          {
+            "media_key": "3_2121320633405411328"
+          },
+          {
+            "media_key": "3_2121320664770490368"
+          },
+          {
+            "media_key": "3_2121320678364168192"
+          },
+          {
+            "media_key": "3_2121320689177083904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 825,
+          "impression_count": 1432010,
+          "like_count": 15456,
+          "quote_count": 384,
+          "reply_count": 1034,
+          "retweet_count": 2432
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/Y6skwopNAn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121527346637275601",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 938,
+          "following_count": 775,
+          "like_count": 3753,
+          "listed_count": 1,
+          "media_count": 158,
+          "tweet_count": 2788
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-15T21:37:54.000Z",
+        "description": "Welcome to The Golden Age of America. \n📱 Text USA to 45470 to receive alerts.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wh.gov",
+                "end": 23,
+                "expanded_url": "http://wh.gov",
+                "start": 0,
+                "url": "https://t.co/0BqS4u2dGX"
+              }
+            ]
+          }
+        },
+        "id": "1879644163769335808",
+        "is_identity_verified": false,
+        "location": "Washington, DC",
+        "most_recent_tweet_id": "2121429441632973132",
+        "name": "The White House",
+        "pinned_tweet_id": "2070270274872738258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879644163769335808/1769111449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062605835256127489/atNMwHxg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5356636,
+          "following_count": 5,
+          "like_count": 273,
+          "listed_count": 9508,
+          "media_count": 7432,
+          "tweet_count": 20558
+        },
+        "url": "https://t.co/0BqS4u2dGX",
+        "username": "WhiteHouse",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

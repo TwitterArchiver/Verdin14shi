@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2109210570360778877",
+    "created_at": "2026-10-11T09:12:41.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T10:12:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109210570360778877"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Jueshengshenla…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/Jueshengshenlan/status/2108520802048246050",
+          "start": 40,
+          "url": "https://t.co/237Dgt2Sfm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109210570360778877",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108520802048246050",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "作为一个马克思主义者逻辑不通关是很坏的\n这个人本意肯定是好的，只是不会看待问题 https://t.co/237Dgt2Sfm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2109210570360778877",
+        "created_at": "2026-10-11T09:12:41.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T10:12:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109210570360778877"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Jueshengshenla…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/Jueshengshenlan/status/2108520802048246050",
+              "start": 40,
+              "url": "https://t.co/237Dgt2Sfm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109210570360778877",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108520802048246050",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "作为一个马克思主义者逻辑不通关是很坏的\n这个人本意肯定是好的，只是不会看待问题 https://t.co/237Dgt2Sfm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1840055966525726720",
+        "conversation_id": "2108467529559445527",
+        "created_at": "2026-10-09T11:31:48.000Z",
+        "display_text_range": [
+          13,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T12:31:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108520802048246050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1226634569346097152",
+              "start": 0,
+              "username": "peonyjiejie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108520802048246050",
+        "in_reply_to_user_id": "1226634569346097152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 9156,
+          "like_count": 124,
+          "quote_count": 3,
+          "reply_count": 17,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108492519902421207",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@peonyjiejie 我们没有压迫他们，也没有不尊重，我们是不鼓励。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2109210570360778877",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 710,
+          "like_count": 2975,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 2310
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-28T15:48:30.000Z",
+        "description": "红色的旗帜，一定会在全球飘扬！",
+        "id": "1840055966525726720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109209742186803572",
+        "name": "链条",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1840055966525726720/1774234573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035913469111975936/xKiAiVSP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25394,
+          "following_count": 7305,
+          "like_count": 218741,
+          "listed_count": 140,
+          "media_count": 1821,
+          "tweet_count": 32316
+        },
+        "url": "",
+        "username": "Jueshengshenlan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-09T22:30:59.000Z",
+        "description": "(ela/dela) multifandom • danmei • MXTX hell • wangxian • bjyxszd 💛\nNSFW 🔞",
+        "id": "1226634569346097152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109113046979195098",
+        "name": "Nanath 娜娜缇",
+        "pinned_tweet_id": "1302275340186906625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1226634569346097152/1772800513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091898800566595584/VO-_e72f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 342,
+          "following_count": 280,
+          "like_count": 52147,
+          "listed_count": 3,
+          "media_count": 479,
+          "tweet_count": 14901
+        },
+        "url": "",
+        "username": "peonyjiejie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

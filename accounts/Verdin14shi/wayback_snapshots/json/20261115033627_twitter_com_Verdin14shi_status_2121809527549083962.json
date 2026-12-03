@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121590936463458304"
+      ],
+      "media_source_tweet_id": [
+        "2121590946647433574"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121809527549083962",
+    "created_at": "2026-11-15T03:36:27.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T04:36:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121809527549083962"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2011718067030802437",
+          "start": 3,
+          "username": "enletritas"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JrktcsQN6b",
+          "end": 125,
+          "expanded_url": "https://x.com/enletritas/status/2121590946647433574/video/1",
+          "media_key": "13_2121590936463458304",
+          "start": 102,
+          "url": "https://t.co/JrktcsQN6b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121809527549083962",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2121590936463458304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25380
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121590946647433574",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @enletritas: cuando alguien empieza a llorar delante de mí pero no sé cómo consolar a las personas https://t.co/JrktcsQN6b"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9636,
+        "height": 368,
+        "media_key": "13_2121590936463458304",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121590936463458304/img/wRIN6EDJ52qz4y4P.jpg",
+        "public_metrics": {
+          "view_count": 876676
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121590936463458304/vid/avc1/368x368/sVyuSxsnnUwMeLZO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121590936463458304/pl/zhKH46cG4GTnpgfu.m3u8"
+          }
+        ],
+        "width": 368
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121590936463458304"
+          ],
+          "media_source_tweet_id": [
+            "2121590946647433574"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121809527549083962",
+        "created_at": "2026-11-15T03:36:27.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T04:36:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121809527549083962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2011718067030802437",
+              "start": 3,
+              "username": "enletritas"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JrktcsQN6b",
+              "end": 125,
+              "expanded_url": "https://x.com/enletritas/status/2121590946647433574/video/1",
+              "media_key": "13_2121590936463458304",
+              "start": 102,
+              "url": "https://t.co/JrktcsQN6b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121809527549083962",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2121590936463458304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25380
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121590946647433574",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @enletritas: cuando alguien empieza a llorar delante de mí pero no sé cómo consolar a las personas https://t.co/JrktcsQN6b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121590936463458304"
+          ]
+        },
+        "author_id": "2011718067030802437",
+        "conversation_id": "2121590946647433574",
+        "created_at": "2026-11-14T13:07:53.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T14:07:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121590946647433574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JrktcsQN6b",
+              "end": 109,
+              "expanded_url": "https://x.com/enletritas/status/2121590946647433574/video/1",
+              "media_key": "13_2121590936463458304",
+              "start": 86,
+              "url": "https://t.co/JrktcsQN6b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121590946647433574",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2121590936463458304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11389,
+          "impression_count": 2312583,
+          "like_count": 186094,
+          "quote_count": 663,
+          "reply_count": 372,
+          "retweet_count": 25380
+        },
+        "reply_settings": "everyone",
+        "text": "cuando alguien empieza a llorar delante de mí pero no sé cómo consolar a las personas https://t.co/JrktcsQN6b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121809527549083962",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 779,
+          "like_count": 3770,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 2806
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-15T08:32:29.000Z",
+        "description": "sígueme para más contenido | meta 4K 📝",
+        "id": "2011718067030802437",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121805527415955725",
+        "name": "‏ًً",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011718067030802437/1790693456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104946948570501120/unZzPpzL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3651,
+          "following_count": 0,
+          "like_count": 14184,
+          "listed_count": 3,
+          "media_count": 280,
+          "tweet_count": 339
+        },
+        "url": "",
+        "username": "enletritas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114899163515437056"
+      ],
+      "media_source_tweet_id": [
+        "2114899174479290553"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2114943182731665547",
+    "created_at": "2026-10-27T04:52:03.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T05:52:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114943182731665547"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1649365408779214848",
+          "start": 3,
+          "username": "bolckAshley"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Hxhmu4YSC0",
+          "end": 58,
+          "expanded_url": "https://x.com/bolckAshley/status/2114899174479290553/photo/1",
+          "media_key": "3_2114899163515437056",
+          "start": 35,
+          "url": "https://t.co/Hxhmu4YSC0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114943182731665547",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114899163515437056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114899174479290553",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bolckAshley: 我天天躺在床上幻想跟對象貼貼就這樣 https://t.co/Hxhmu4YSC0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1168,
+        "media_key": "3_2114899163515437056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVmhlYEbwAAgMH5.jpg",
+        "width": 954
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114899163515437056"
+          ],
+          "media_source_tweet_id": [
+            "2114899174479290553"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2114943182731665547",
+        "created_at": "2026-10-27T04:52:03.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:52:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114943182731665547"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1649365408779214848",
+              "start": 3,
+              "username": "bolckAshley"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hxhmu4YSC0",
+              "end": 58,
+              "expanded_url": "https://x.com/bolckAshley/status/2114899174479290553/photo/1",
+              "media_key": "3_2114899163515437056",
+              "start": 35,
+              "url": "https://t.co/Hxhmu4YSC0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114943182731665547",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114899163515437056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114899174479290553",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bolckAshley: 我天天躺在床上幻想跟對象貼貼就這樣 https://t.co/Hxhmu4YSC0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114899163515437056"
+          ]
+        },
+        "author_id": "1649365408779214848",
+        "conversation_id": "2114899174479290553",
+        "created_at": "2026-10-27T01:57:10.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T02:57:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114899174479290553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hxhmu4YSC0",
+              "end": 41,
+              "expanded_url": "https://x.com/bolckAshley/status/2114899174479290553/photo/1",
+              "media_key": "3_2114899163515437056",
+              "start": 18,
+              "url": "https://t.co/Hxhmu4YSC0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114899174479290553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114899163515437056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 1581,
+          "like_count": 130,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我天天躺在床上幻想跟對象貼貼就這樣 https://t.co/Hxhmu4YSC0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2114943182731665547",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 775,
+          "following_count": 708,
+          "like_count": 3064,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2383
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n親友ちゃん：@yuki40582 @misumikaede3 @LastExeX01 @Fellow_Ashley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 80,
+                "username": "yuki40582"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "misumikaede3"
+              },
+              {
+                "end": 116,
+                "start": 105,
+                "username": "LastExeX01"
+              },
+              {
+                "end": 131,
+                "start": 117,
+                "username": "Fellow_Ashley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2114909836056138171",
+        "name": "アシェー",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791893828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981734825803776/5GCIFJWJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4888,
+          "following_count": 2298,
+          "like_count": 45515,
+          "listed_count": 35,
+          "media_count": 2317,
+          "tweet_count": 26005
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

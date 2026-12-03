@@ -1,0 +1,539 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123360300548431872"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "45th US President, Donald Trump",
+          "id": "799022225751871488",
+          "name": "Donald Trump"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "45th US President, Donald Trump",
+          "id": "799022225751871488",
+          "name": "Donald Trump"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "45th US President, Donald Trump",
+          "id": "799022225751871488",
+          "name": "Donald Trump"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "Brought to you by @Polymarket. Get live, unbiased 2024 election forecasts: https://polymarket.com/elections\n",
+          "id": "1836137739353292800",
+          "name": "2024 US Election"
+        }
+      }
+    ],
+    "conversation_id": "2123360313500455074",
+    "created_at": "2026-11-19T10:18:43.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T11:18:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123360313500455074"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cbZc3aBzji",
+          "end": 88,
+          "expanded_url": "https://x.com/Verdin14shi/status/2123360313500455074/photo/1",
+          "media_key": "3_2123360300548431872",
+          "start": 65,
+          "url": "https://t.co/cbZc3aBzji"
+        },
+        {
+          "display_url": "x.com/xrZqN7HxOr9458…",
+          "end": 112,
+          "expanded_url": "https://twitter.com/xrZqN7HxOr94581/status/2122236147669811544",
+          "start": 89,
+          "url": "https://t.co/JzojPVK1z4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123360313500455074",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123360300548431872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122236147669811544",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我可以恨海恨天恨地，唯独不能恨你\n------Trump\n为了你我甘愿抛弃整个美国，抛弃总统与中期选举\n-------Trump https://t.co/cbZc3aBzji https://t.co/JzojPVK1z4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1312,
+        "media_key": "3_2123360300548431872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXew8XxbIAAu11S.jpg",
+        "width": 1199
+      },
+      {
+        "duration_ms": 23458,
+        "height": 768,
+        "media_key": "13_2122236093685022720",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122236093685022720/img/qil5hLyDK7p4_ELZ.jpg",
+        "public_metrics": {
+          "view_count": 1167810
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/vid/avc1/320x340/yO95uAYB6l7kgnUi.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/vid/avc1/480x512/nzMxxFhDSaZD9CuT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/vid/avc1/720x768/nkUxwP5viYL-Dm-r.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122236093685022720/pl/DFQO8tkawR9fHL-Y.m3u8?v=745"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123360300548431872"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "45th US President, Donald Trump",
+              "id": "799022225751871488",
+              "name": "Donald Trump"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "45th US President, Donald Trump",
+              "id": "799022225751871488",
+              "name": "Donald Trump"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "45th US President, Donald Trump",
+              "id": "799022225751871488",
+              "name": "Donald Trump"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brought to you by @Polymarket. Get live, unbiased 2024 election forecasts: https://polymarket.com/elections\n",
+              "id": "1836137739353292800",
+              "name": "2024 US Election"
+            }
+          }
+        ],
+        "conversation_id": "2123360313500455074",
+        "created_at": "2026-11-19T10:18:43.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:18:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123360313500455074"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cbZc3aBzji",
+              "end": 88,
+              "expanded_url": "https://x.com/Verdin14shi/status/2123360313500455074/photo/1",
+              "media_key": "3_2123360300548431872",
+              "start": 65,
+              "url": "https://t.co/cbZc3aBzji"
+            },
+            {
+              "display_url": "x.com/xrZqN7HxOr9458…",
+              "end": 112,
+              "expanded_url": "https://twitter.com/xrZqN7HxOr94581/status/2122236147669811544",
+              "start": 89,
+              "url": "https://t.co/JzojPVK1z4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123360313500455074",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123360300548431872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122236147669811544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我可以恨海恨天恨地，唯独不能恨你\n------Trump\n为了你我甘愿抛弃整个美国，抛弃总统与中期选举\n-------Trump https://t.co/cbZc3aBzji https://t.co/JzojPVK1z4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122236093685022720"
+          ]
+        },
+        "author_id": "1888850319406419969",
+        "conversation_id": "2122236147669811544",
+        "created_at": "2026-11-16T07:51:41.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:51:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122236147669811544"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ENbCgP9ON9",
+              "end": 48,
+              "expanded_url": "https://x.com/xrZqN7HxOr94581/status/2122236147669811544/video/1",
+              "media_key": "13_2122236093685022720",
+              "start": 25,
+              "url": "https://t.co/ENbCgP9ON9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122236147669811544",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122236093685022720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3967,
+          "impression_count": 3127326,
+          "like_count": 6426,
+          "quote_count": 2007,
+          "reply_count": 2967,
+          "retweet_count": 879
+        },
+        "reply_settings": "everyone",
+        "text": "本可以做一个坏男人 可我老实害羞 单纯专一害了我 https://t.co/ENbCgP9ON9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2123360313500455074",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 566,
+          "like_count": 4042,
+          "listed_count": 2,
+          "media_count": 173,
+          "tweet_count": 2963
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-10T07:19:56.000Z",
+        "description": "细水长流",
+        "id": "1888850319406419969",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122555413065589203",
+        "name": "5th",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888850319406419969/1773547464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103204769422823424/atb1Rubg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 444,
+          "following_count": 161,
+          "like_count": 29,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 228
+        },
+        "url": "",
+        "username": "xrZqN7HxOr94581",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

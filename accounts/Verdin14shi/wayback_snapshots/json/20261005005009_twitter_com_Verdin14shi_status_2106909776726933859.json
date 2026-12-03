@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106898056218288428",
+    "created_at": "2026-10-05T00:50:09.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T01:50:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106909776726933859"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1226463685",
+          "start": 0,
+          "username": "highland_sh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106909776726933859",
+    "in_reply_to_user_id": "1226463685",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106898056218288428",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@highland_sh 抱抱你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106898056218288428",
+        "created_at": "2026-10-05T00:50:09.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T01:50:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106909776726933859"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1226463685",
+              "start": 0,
+              "username": "highland_sh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106909776726933859",
+        "in_reply_to_user_id": "1226463685",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106898056218288428",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@highland_sh 抱抱你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1226463685",
+        "conversation_id": "2106898056218288428",
+        "created_at": "2026-10-05T00:03:35.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T01:03:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106898056218288428"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106898056218288428",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 487,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "自殺したい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106909776726933859",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 736,
+          "following_count": 691,
+          "like_count": 2713,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2204
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-28T01:55:38.000Z",
+        "description": "ボカロ・合成音声が好きです。本を作ったり文章や絵を書きます。ブルアカもやります。Async Voice代表。ボカロについて語るDiscord鯖：https://t.co/akqHIl6RDJ Pixiv：https://t.co/spOYRGP0K1 ご依頼はDMまたはリンク先掲載のアドレスまで",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "discord.com/invite/SMezfy7…",
+                "end": 95,
+                "expanded_url": "http://discord.com/invite/SMezfy76Mt",
+                "start": 72,
+                "url": "https://t.co/akqHIl6RDJ"
+              },
+              {
+                "display_url": "pixiv.net/users/6758541",
+                "end": 125,
+                "expanded_url": "http://pixiv.net/users/6758541",
+                "start": 102,
+                "url": "https://t.co/spOYRGP0K1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/highland_sh",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/highland_sh",
+                "start": 0,
+                "url": "https://t.co/8PWfGnVoe9"
+              }
+            ]
+          }
+        },
+        "id": "1226463685",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2106900849054323187",
+        "name": "highland @Async Voice",
+        "pinned_tweet_id": "2106702097718911217",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1226463685/1784079786",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1672647685684477955/cMi9h5MM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12465,
+          "following_count": 8831,
+          "like_count": 257355,
+          "listed_count": 35,
+          "media_count": 7675,
+          "tweet_count": 80503
+        },
+        "url": "https://t.co/8PWfGnVoe9",
+        "username": "highland_sh",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

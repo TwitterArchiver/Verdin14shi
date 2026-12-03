@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106644164037251505",
+    "created_at": "2026-10-04T07:52:57.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T08:52:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106653786840375346"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2054197521690611712",
+          "start": 0,
+          "username": "AnnaYanamimi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106653786840375346",
+    "in_reply_to_user_id": "2054197521690611712",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106644164037251505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AnnaYanamimi 支持"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3131,
+        "media_key": "3_2106644088099319808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxNovtWMAAf3I7.jpg",
+        "width": 1080
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2106644113848246272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxNqPoXoAAfmj5.jpg",
+        "width": 408
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2106644137386622976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxNrnUWwAAKs8X.jpg",
+        "width": 771
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106644164037251505",
+        "created_at": "2026-10-04T07:52:57.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T08:52:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106653786840375346"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2054197521690611712",
+              "start": 0,
+              "username": "AnnaYanamimi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106653786840375346",
+        "in_reply_to_user_id": "2054197521690611712",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106644164037251505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnnaYanamimi 支持"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106644088099319808",
+            "3_2106644113848246272",
+            "3_2106644137386622976"
+          ]
+        },
+        "author_id": "2054197521690611712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106644164037251505",
+        "created_at": "2026-10-04T07:14:42.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T08:14:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106644164037251505"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gMkWz99IBI",
+              "end": 104,
+              "expanded_url": "https://x.com/AnnaYanamimi/status/2106644164037251505/photo/1",
+              "media_key": "3_2106644088099319808",
+              "start": 81,
+              "url": "https://t.co/gMkWz99IBI"
+            },
+            {
+              "display_url": "pic.x.com/gMkWz99IBI",
+              "end": 104,
+              "expanded_url": "https://x.com/AnnaYanamimi/status/2106644164037251505/photo/1",
+              "media_key": "3_2106644113848246272",
+              "start": 81,
+              "url": "https://t.co/gMkWz99IBI"
+            },
+            {
+              "display_url": "pic.x.com/gMkWz99IBI",
+              "end": 104,
+              "expanded_url": "https://x.com/AnnaYanamimi/status/2106644164037251505/photo/1",
+              "media_key": "3_2106644137386622976",
+              "start": 81,
+              "url": "https://t.co/gMkWz99IBI"
+            },
+            {
+              "display_url": "x.com/AnnaYanamimi/s…",
+              "end": 128,
+              "expanded_url": "https://twitter.com/AnnaYanamimi/status/2106642055296344141",
+              "start": 105,
+              "url": "https://t.co/WKk4Hj6ByR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106644164037251505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106644088099319808"
+          },
+          {
+            "media_key": "3_2106644113848246272"
+          },
+          {
+            "media_key": "3_2106644137386622976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 142,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106642055296344141",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国的惊弓之鸟太多了\n\n媒体有没有压过新闻？当然有\n\n中国学生压力大不大？当然大\n\n那QQ纯文字聊条记录以及抖音评论的可信度高不高？\n\n高？高？高？高？高？高？ https://t.co/gMkWz99IBI https://t.co/WKk4Hj6ByR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106653786840375346",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 689,
+          "like_count": 2648,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2184
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-05-12T13:50:57.000Z",
+        "description": "中国几千年来是世界上头一等的强国，我们的文明、进步比各国是领先的。\n当中国顶强盛的时代，正所谓“千邦进贡，万国来朝”。那个时候，中国的文明在世界是第一的，中国是世界上头一等的强国。  —— 孙中山（Sun Yat-sen）《孙中山全集·勉励国民》1924.5.30",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "en.wikipedia.org/wiki/Sino",
+                "end": 23,
+                "expanded_url": "https://en.wikipedia.org/wiki/Sino",
+                "start": 0,
+                "url": "https://t.co/vXSshWlnoh"
+              }
+            ]
+          }
+        },
+        "id": "2054197521690611712",
+        "is_identity_verified": false,
+        "location": "人代會與賽里斯人民(C·P·Q·S)",
+        "most_recent_tweet_id": "2106652875271114911",
+        "name": "八奈见见💜Yanamimi",
+        "pinned_tweet_id": "2100588524994994594",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054197521690611712/1780590750",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103504906602860544/pA9red4f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 702,
+          "following_count": 2819,
+          "like_count": 3474,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 2248
+        },
+        "url": "https://t.co/vXSshWlnoh",
+        "username": "AnnaYanamimi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

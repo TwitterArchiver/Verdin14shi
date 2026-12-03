@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117347858764513280"
+      ],
+      "media_source_tweet_id": [
+        "2117347887273111737"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119407541742686714",
+    "created_at": "2026-11-08T12:31:49.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:31:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119407541742686714"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1683427618656333824",
+          "start": 3,
+          "username": "Luluiluluililui"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ez1QpyfwBo",
+          "end": 128,
+          "expanded_url": "https://x.com/_soulscribe/status/2117347887273111737/video/1",
+          "media_key": "13_2117347858764513280",
+          "start": 105,
+          "url": "https://t.co/ez1QpyfwBo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119407541742686714",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2117347858764513280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5015
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119054784032284977",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Luluiluluililui: Como eu vejo os meninos da minha sala que só sabe fazer piadas sobre sexo ou crimes https://t.co/ez1QpyfwBo"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9542,
+        "height": 554,
+        "media_key": "13_2117347858764513280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117347858764513280/img/ei_sO7W5yEDjRJEk.jpg",
+        "public_metrics": {
+          "view_count": 437598
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117347858764513280/vid/avc1/350x270/Dm4GAurV4znTc4vl.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117347858764513280/vid/avc1/466x360/Zx7qP2CGMw1rPsBb.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117347858764513280/vid/avc1/720x554/LGozkB6u4H8FXmDV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117347858764513280/pl/jz5VScOcnLwQfFhk.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117347858764513280"
+          ],
+          "media_source_tweet_id": [
+            "2117347887273111737"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119407541742686714",
+        "created_at": "2026-11-08T12:31:49.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:31:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119407541742686714"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1683427618656333824",
+              "start": 3,
+              "username": "Luluiluluililui"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ez1QpyfwBo",
+              "end": 128,
+              "expanded_url": "https://x.com/_soulscribe/status/2117347887273111737/video/1",
+              "media_key": "13_2117347858764513280",
+              "start": 105,
+              "url": "https://t.co/ez1QpyfwBo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119407541742686714",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2117347858764513280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5015
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119054784032284977",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Luluiluluililui: Como eu vejo os meninos da minha sala que só sabe fazer piadas sobre sexo ou crimes https://t.co/ez1QpyfwBo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117347858764513280"
+          ],
+          "media_source_tweet_id": [
+            "2117347887273111737"
+          ]
+        },
+        "author_id": "1683427618656333824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119054784032284977",
+        "created_at": "2026-11-07T13:10:05.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:10:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119054784032284977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ez1QpyfwBo",
+              "end": 107,
+              "expanded_url": "https://x.com/_soulscribe/status/2117347887273111737/video/1",
+              "media_key": "13_2117347858764513280",
+              "start": 84,
+              "url": "https://t.co/ez1QpyfwBo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119054784032284977",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2117347858764513280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 445,
+          "impression_count": 83009,
+          "like_count": 19652,
+          "quote_count": 46,
+          "reply_count": 51,
+          "retweet_count": 5015
+        },
+        "reply_settings": "everyone",
+        "text": "Como eu vejo os meninos da minha sala que só sabe fazer piadas sobre sexo ou crimes https://t.co/ez1QpyfwBo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117347858764513280"
+          ]
+        },
+        "author_id": "2105563566577258496",
+        "conversation_id": "2117347887273111737",
+        "created_at": "2026-11-02T20:07:29.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T21:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117347887273111737"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iyl7WbjWu4",
+              "end": 83,
+              "expanded_url": "https://x.com/_soulscribe/status/2117347887273111737/video/1",
+              "media_key": "13_2117347858764513280",
+              "start": 60,
+              "url": "https://t.co/iyl7WbjWu4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117347887273111737",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2117347858764513280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1309,
+          "impression_count": 878112,
+          "like_count": 31773,
+          "quote_count": 135,
+          "reply_count": 190,
+          "retweet_count": 3604
+        },
+        "reply_settings": "everyone",
+        "text": "الأشخاص اللي يشوفون أي تواصل بين الجنسين يعني حب أو علاقة : https://t.co/iyl7WbjWu4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2119407541742686714",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 905,
+          "following_count": 761,
+          "like_count": 3540,
+          "listed_count": 0,
+          "media_count": 148,
+          "tweet_count": 2689
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-24T10:44:04.000Z",
+        "description": "• 🌷・┆✦┆𐙚┆✦┆・🌷\n\nGente! é simples:\nMe segue que eu sigo de volta\ninteraja comigo que eu interajo com você também\n\nTiktok: https://t.co/ga8jbusoQf",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@lulululululul…",
+                "end": 143,
+                "expanded_url": "https://www.tiktok.com/@lulululululului",
+                "start": 120,
+                "url": "https://t.co/ga8jbusoQf"
+              }
+            ]
+          }
+        },
+        "id": "1683427618656333824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119265466375868767",
+        "name": "Luísa com S",
+        "pinned_tweet_id": "2118109431246323918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683427618656333824/1793809460",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118016504553680896/MeR-lPzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59,
+          "following_count": 59,
+          "like_count": 14885,
+          "listed_count": 0,
+          "media_count": 162,
+          "tweet_count": 306
+        },
+        "url": "",
+        "username": "Luluiluluililui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

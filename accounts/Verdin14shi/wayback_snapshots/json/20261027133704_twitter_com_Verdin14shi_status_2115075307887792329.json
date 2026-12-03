@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2115063706526884288",
+    "created_at": "2026-10-27T13:37:04.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T14:37:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115075307887792329"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1323503740842729473",
+          "start": 0,
+          "username": "RainEngine2020"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115075307887792329",
+    "in_reply_to_user_id": "1323503740842729473",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115063706526884288",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RainEngine2020 药男来了你们聊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "3_2115063701007192065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVo3Ot_bUAEdhIL.jpg",
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2115063706526884288",
+        "created_at": "2026-10-27T13:37:04.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:37:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115075307887792329"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1323503740842729473",
+              "start": 0,
+              "username": "RainEngine2020"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115075307887792329",
+        "in_reply_to_user_id": "1323503740842729473",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115063706526884288",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RainEngine2020 药男来了你们聊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115063701007192065"
+          ]
+        },
+        "author_id": "1323503740842729473",
+        "conversation_id": "2115063706526884288",
+        "created_at": "2026-10-27T12:50:58.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:50:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115063706526884288"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BHzMfOdKyG",
+              "end": 58,
+              "expanded_url": "https://x.com/RainEngine2020/status/2115063706526884288/photo/1",
+              "media_key": "3_2115063701007192065",
+              "start": 35,
+              "url": "https://t.co/BHzMfOdKyG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115063706526884288",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115063701007192065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 43,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "你圈这么多跨那么多吃糖的有几个是真正性别焦虑的，一堆人在那里无脑跟风 https://t.co/BHzMfOdKyG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115075307887792329",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 778,
+          "following_count": 711,
+          "like_count": 3080,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 2396
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-03T05:54:25.000Z",
+        "description": "雨擎项目组联合创始人 | Android 开发者 | 资深折腾党 | 正在构建类原生开源系统SimpleOS | 专注 AOSP 深度调优与流畅体验 | 平时偶尔发发生活日常与搞机碎碎念",
+        "id": "1323503740842729473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115063706526884288",
+        "name": "Chiron",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1323503740842729473/1792772393",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113666723417317377/IxhUNaK2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 21,
+          "like_count": 68,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "RainEngine2020",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

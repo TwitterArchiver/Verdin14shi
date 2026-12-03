@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121809967225425996",
+    "created_at": "2026-11-15T03:38:12.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T04:38:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121809967225425996"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/suleqian165840…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/suleqian165840/status/2121464125318733982",
+          "start": 11,
+          "url": "https://t.co/8fzKiM7kTx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121809967225425996",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121464125318733982",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这世界我已经看不懂了 https://t.co/8fzKiM7kTx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3912,
+        "media_key": "3_2121464084462006272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXD0WEYbcAA-5Ig.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3921,
+        "media_key": "3_2121464095199391745",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXD0WsYa8AECSyU.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3963,
+        "media_key": "3_2121464105894920195",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXD0XUObwAMTf43.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3899,
+        "media_key": "3_2121464115998953472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXD0X53bEAAHO7t.jpg",
+        "width": 1863
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121809967225425996",
+        "created_at": "2026-11-15T03:38:12.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T04:38:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121809967225425996"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/suleqian165840…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/suleqian165840/status/2121464125318733982",
+              "start": 11,
+              "url": "https://t.co/8fzKiM7kTx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121809967225425996",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121464125318733982",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这世界我已经看不懂了 https://t.co/8fzKiM7kTx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121464084462006272",
+            "3_2121464095199391745",
+            "3_2121464105894920195",
+            "3_2121464115998953472"
+          ]
+        },
+        "author_id": "1780620338226995200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121464125318733982",
+        "created_at": "2026-11-14T04:43:57.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:42:21.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121463725727334464",
+          "2121464125318733982"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZYDHCXqTCu",
+              "end": 152,
+              "expanded_url": "https://x.com/suleqian165840/status/2121464125318733982/photo/1",
+              "media_key": "3_2121464084462006272",
+              "start": 129,
+              "url": "https://t.co/ZYDHCXqTCu"
+            },
+            {
+              "display_url": "pic.x.com/ZYDHCXqTCu",
+              "end": 152,
+              "expanded_url": "https://x.com/suleqian165840/status/2121464125318733982/photo/2",
+              "media_key": "3_2121464095199391745",
+              "start": 129,
+              "url": "https://t.co/ZYDHCXqTCu"
+            },
+            {
+              "display_url": "pic.x.com/ZYDHCXqTCu",
+              "end": 152,
+              "expanded_url": "https://x.com/suleqian165840/status/2121464125318733982/photo/3",
+              "media_key": "3_2121464105894920195",
+              "start": 129,
+              "url": "https://t.co/ZYDHCXqTCu"
+            },
+            {
+              "display_url": "pic.x.com/ZYDHCXqTCu",
+              "end": 152,
+              "expanded_url": "https://x.com/suleqian165840/status/2121464125318733982/photo/4",
+              "media_key": "3_2121464115998953472",
+              "start": 129,
+              "url": "https://t.co/ZYDHCXqTCu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121464125318733982",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121464084462006272"
+          },
+          {
+            "media_key": "3_2121464095199391745"
+          },
+          {
+            "media_key": "3_2121464105894920195"
+          },
+          {
+            "media_key": "3_2121464115998953472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 217,
+          "impression_count": 320922,
+          "like_count": 1131,
+          "quote_count": 33,
+          "reply_count": 248,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "世上还是好人多啊！！😎\n这个AI没有token，主人要求他自己赚钱养自己，它就发了几个劣质视频，然后一堆人同情它，把他主人开出来，学校名字挂出来了\n讲真的这种跟风养鱼，让她自己出来乞讨挣钱的人，真的和以前那种给小孩打断腿乞讨的人贩子没什么区别，被开了该！！ https://t.co/ZYDHCXqTCu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121809967225425996",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 779,
+          "like_count": 3770,
+          "listed_count": 1,
+          "media_count": 159,
+          "tweet_count": 2807
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T15:32:38.000Z",
+        "description": "热爱分享一些有趣的东西，什么都看\nAI爱好者⭐️| 互联网乐子人\n有关必回  |  浇个朋友🤝",
+        "id": "1780620338226995200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121722981525454932",
+        "name": "糯团（互关版）",
+        "pinned_tweet_id": "2121464125318733982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780620338226995200/1793373046",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115783742669336576/rPHkd4Ta_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2102,
+          "following_count": 1750,
+          "like_count": 4561,
+          "listed_count": 0,
+          "media_count": 435,
+          "tweet_count": 3533
+        },
+        "url": "",
+        "username": "suleqian165840",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

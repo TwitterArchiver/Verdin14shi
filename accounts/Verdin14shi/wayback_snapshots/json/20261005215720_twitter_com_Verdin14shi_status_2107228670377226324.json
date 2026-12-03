@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2107228670377226324",
+    "created_at": "2026-10-05T21:57:20.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T22:57:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107228670377226324"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/GCZZero/status…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/GCZZero/status/2107008364492546417",
+          "start": 13,
+          "url": "https://t.co/RFEgoiE1SP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107228670377226324",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107008364492546417",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "朋友们我还有圣诞节🤣🤣🤣 https://t.co/RFEgoiE1SP"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22476,
+        "height": 720,
+        "media_key": "13_2107008342304620544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107008342304620544/img/oq7Revfw3NMgvXTy.jpg",
+        "public_metrics": {
+          "view_count": 71675
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107008342304620544/vid/avc1/360x270/TFY_aVuXqNhTzGj4.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107008342304620544/vid/avc1/480x360/FrccjwlooJKLF_gd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107008342304620544/vid/avc1/960x720/9FpZbiA8GiFtx_cb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107008342304620544/pl/_ARJPCCuzmEcf4LD.m3u8?v=cfc"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2107228670377226324",
+        "created_at": "2026-10-05T21:57:20.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T22:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107228670377226324"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GCZZero/status…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/GCZZero/status/2107008364492546417",
+              "start": 13,
+              "url": "https://t.co/RFEgoiE1SP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107228670377226324",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107008364492546417",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "朋友们我还有圣诞节🤣🤣🤣 https://t.co/RFEgoiE1SP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107008342304620544"
+          ]
+        },
+        "author_id": "1510043826479824896",
+        "conversation_id": "2107008364492546417",
+        "created_at": "2026-10-05T07:21:55.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T08:21:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107008364492546417"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "恭喜你成功浪费了2026全部假期🐧, 视频播放量 9754、弹幕量 13、点赞数 1177、投硬币枚数 15、收藏人数 257、转发人数 1308, 视频作者 超级小皮蛋, 作者简介 努力更新中，相关视频：当00后当上超市服务员belike，恭喜你浪费了整个国庆假期，🐧玩手机我都能睡着，还指望上课清醒？🐧，不烧心石头，10月5日，我已成为父母眼中钉，肉中刺，🐧算命大师🐧，🐧小时候的莫名其妙🐧，体育课的凑企鹅：，名侦探凑企鹅，来一句卡了就很舒嫩",
+              "display_url": "b23.tv/BV18HHE6xEBE",
+              "end": 41,
+              "expanded_url": "https://b23.tv/BV18HHE6xEBE",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2107008375003430912/rdAxS5f1?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2107008375003430912/rdAxS5f1?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 18,
+              "status": 200,
+              "title": "恭喜你成功浪费了2026全部假期🐧_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV18HHE6xEBE/",
+              "url": "https://t.co/Qx45Rmd6GX"
+            },
+            {
+              "display_url": "pic.x.com/zD5k6iTjn7",
+              "end": 65,
+              "expanded_url": "https://x.com/GCZZero/status/2107008364492546417/video/1",
+              "media_key": "13_2107008342304620544",
+              "start": 42,
+              "url": "https://t.co/zD5k6iTjn7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107008364492546417",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2107008342304620544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 488,
+          "impression_count": 135147,
+          "like_count": 3776,
+          "quote_count": 12,
+          "reply_count": 95,
+          "retweet_count": 327
+        },
+        "reply_settings": "everyone",
+        "text": "恭喜你成功浪费了2026全部假期🐧\nhttps://t.co/Qx45Rmd6GX https://t.co/zD5k6iTjn7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2107228670377226324",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 745,
+          "following_count": 695,
+          "like_count": 2774,
+          "listed_count": 1,
+          "media_count": 108,
+          "tweet_count": 2234
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-01T23:58:06.000Z",
+        "description": "github@groupguanfang/寻找归宿中/升本中/age21/尽量不情绪化讨论正经话题/疯狂碎碎念/record daily emotions/匿名提问https://t.co/XC0Eb6ng7B欧尼酱@gujinchuanqi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 121,
+                "start": 108,
+                "username": "gujinchuanqi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/gczzero1/",
+                "end": 105,
+                "expanded_url": "https://ngl.link/gczzero1/",
+                "start": 82,
+                "url": "https://t.co/XC0Eb6ng7B"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "naily.cc",
+                "end": 23,
+                "expanded_url": "https://naily.cc",
+                "start": 0,
+                "url": "https://t.co/nq20eKmkFU"
+              }
+            ]
+          }
+        },
+        "id": "1510043826479824896",
+        "is_identity_verified": true,
+        "location": "0.99m",
+        "most_recent_tweet_id": "2107183971201392884",
+        "name": "Zero（私人版）",
+        "pinned_tweet_id": "2092066599520071749",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510043826479824896/1680998433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101832944323317760/QeC_ATS6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 406,
+          "following_count": 1080,
+          "like_count": 25867,
+          "listed_count": 1,
+          "media_count": 255,
+          "tweet_count": 2363
+        },
+        "url": "https://t.co/nq20eKmkFU",
+        "username": "GCZZero",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

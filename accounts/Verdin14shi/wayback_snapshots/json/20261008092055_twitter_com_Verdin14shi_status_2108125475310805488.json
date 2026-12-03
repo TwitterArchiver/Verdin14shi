@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2108125475310805488",
+    "created_at": "2026-10-08T09:20:55.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T10:20:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108125475310805488"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/FemboyQueenCat…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/FemboyQueenCat/status/2107862800614019213",
+          "start": 13,
+          "url": "https://t.co/ET6xbVjpyU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108125475310805488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107862800614019213",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "蒋万安为了当总统也是拼了 https://t.co/ET6xbVjpyU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1329,
+        "media_key": "3_2107862792007200768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUCiCpjaMAAIbRi.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2108125475310805488",
+        "created_at": "2026-10-08T09:20:55.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:20:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108125475310805488"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/FemboyQueenCat…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/FemboyQueenCat/status/2107862800614019213",
+              "start": 13,
+              "url": "https://t.co/ET6xbVjpyU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108125475310805488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107862800614019213",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "蒋万安为了当总统也是拼了 https://t.co/ET6xbVjpyU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107862792007200768"
+          ]
+        },
+        "author_id": "1801067258682478592",
+        "conversation_id": "2107862800614019213",
+        "created_at": "2026-10-07T15:57:08.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:57:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107862800614019213"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 97,
+              "start": 92,
+              "tag": "CD事件"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FpF5oZZ3Mi",
+              "end": 121,
+              "expanded_url": "https://x.com/FemboyQueenCat/status/2107862800614019213/photo/1",
+              "media_key": "3_2107862792007200768",
+              "start": 98,
+              "url": "https://t.co/FpF5oZZ3Mi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107862800614019213",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107862792007200768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 24370,
+          "like_count": 740,
+          "quote_count": 5,
+          "reply_count": 24,
+          "retweet_count": 138
+        },
+        "reply_settings": "everyone",
+        "text": "？？？？？？？？？？？？？？？？\n這是人可以講出來的話嗎？\n蛤？？？？？？？？？？\n搞什麼鬼啊🫨🫨🫨🫨🫨\n經過了兩三天左右的憤怒再沉澱 憤怒再沉澱 憤怒再沉澱\n我現在直接大腦當機了 \n#CD事件 https://t.co/FpF5oZZ3Mi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2108125475310805488",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 708,
+          "like_count": 2940,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 2288
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T01:41:22.000Z",
+        "description": "男娘/mtf/🍥/Femboy/sissy/三性\n想認識的都可以聊聊喔~\n（偷偷跟你們講 有按追蹤的私訊比較容易被回🤭🤭\n不定期拍出好看的照片就會發 希望大家捧場囉\n偶爾搞抽象（包含但不限於鍵政 罵人 碎碎唸 圖文不符）\n拜託大家點個關注吧🥺",
+        "id": "1801067258682478592",
+        "is_identity_verified": false,
+        "location": "台灣",
+        "most_recent_tweet_id": "2108125040592240798",
+        "name": "昕瑜xing_yu⭐🐟🏳️‍⚧️",
+        "pinned_tweet_id": "2101989149968617730",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801067258682478592/1785325105",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091117056355958784/XtFqS4gV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1298,
+          "following_count": 152,
+          "like_count": 457,
+          "listed_count": 3,
+          "media_count": 87,
+          "tweet_count": 1166
+        },
+        "url": "",
+        "username": "FemboyQueenCat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

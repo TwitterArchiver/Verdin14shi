@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124691694184771611",
+    "created_at": "2026-11-23T02:29:09.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T03:29:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124691694184771611"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1982476719404851200",
+          "start": 3,
+          "username": "Weeknd615"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124691694184771611",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124451549959307275",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Weeknd615: 远离吃狗肉的地方，远离性别歧视的地方、远离低分录取的地方、远离催婚的地方、远离允许随地吐痰的地方、远离性别比异常的地方，远离宠物被投毒无法维权的地方，远离小孩被教着说“动的是gay的地方”，远离没有双休的地方，远离加班没有加班费的地方，远离虐猫成为…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124691694184771611",
+        "created_at": "2026-11-23T02:29:09.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T03:29:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124691694184771611"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1982476719404851200",
+              "start": 3,
+              "username": "Weeknd615"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124691694184771611",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124451549959307275",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Weeknd615: 远离吃狗肉的地方，远离性别歧视的地方、远离低分录取的地方、远离催婚的地方、远离允许随地吐痰的地方、远离性别比异常的地方，远离宠物被投毒无法维权的地方，远离小孩被教着说“动的是gay的地方”，远离没有双休的地方，远离加班没有加班费的地方，远离虐猫成为…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1982476719404851200",
+        "conversation_id": "2124451549959307275",
+        "created_at": "2026-11-22T10:34:54.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:34:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124451549959307275"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124451549959307275",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 40010,
+          "like_count": 2169,
+          "quote_count": 8,
+          "reply_count": 55,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "远离吃狗肉的地方，远离性别歧视的地方、远离低分录取的地方、远离催婚的地方、远离允许随地吐痰的地方、远离性别比异常的地方，远离宠物被投毒无法维权的地方，远离小孩被教着说“动的是gay的地方”，远离没有双休的地方，远离加班没有加班费的地方，远离虐猫成为时尚的地方"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124691694184771611",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1028,
+          "following_count": 601,
+          "like_count": 4351,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3124
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-26T15:57:55.000Z",
+        "description": "06年在校大学生\n留学，创作者，言论思考者",
+        "id": "1982476719404851200",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124689631321231548",
+        "name": "鸿",
+        "pinned_tweet_id": "2118266356642816266",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1982476719404851200/1776236129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044308561019449348/Shgp6XtO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2264,
+          "following_count": 2125,
+          "like_count": 6773,
+          "listed_count": 0,
+          "media_count": 313,
+          "tweet_count": 7843
+        },
+        "url": "",
+        "username": "Weeknd615",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

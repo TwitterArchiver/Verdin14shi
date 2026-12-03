@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2118900044900524470",
+    "created_at": "2026-11-07T04:08:10.000Z",
+    "display_text_range": [
+      9,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T05:08:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118918405797691426"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2079431751332757504",
+          "start": 0,
+          "username": "ygsmdxh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118918405797691426",
+    "in_reply_to_user_id": "2079431751332757504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118913529881428304",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ygsmdxh 卧槽我说了同性恋就是顺直了吗，你才是最没脑子的那个好吗，你辩论是一直意淫对方论点然后再精神自我胜利吗？？？脑残玩意儿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2118900044900524470",
+        "created_at": "2026-11-07T04:08:10.000Z",
+        "display_text_range": [
+          9,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:08:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118918405797691426"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2079431751332757504",
+              "start": 0,
+              "username": "ygsmdxh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118918405797691426",
+        "in_reply_to_user_id": "2079431751332757504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118913529881428304",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ygsmdxh 卧槽我说了同性恋就是顺直了吗，你才是最没脑子的那个好吗，你辩论是一直意淫对方论点然后再精神自我胜利吗？？？脑残玩意儿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079431751332757504",
+        "conversation_id": "2118900044900524470",
+        "created_at": "2026-11-07T03:48:47.000Z",
+        "display_text_range": [
+          13,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T04:48:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118913529881428304"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118913529881428304",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118900044900524470",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 要不说跨子没脑子呢，毕竟他们永远是二极管思维无法思考哈哈，同性恋被跨子开除LGBT籍了？不友跨就是顺直？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118918405797691426",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 882,
+          "following_count": 742,
+          "like_count": 3440,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 2650
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T05:03:45.000Z",
+        "description": "",
+        "id": "2079431751332757504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118913921809797392",
+        "name": "moon",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079431751332757504/1785086073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081427655094890496/LB2XRtdH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 26,
+          "like_count": 1834,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 773
+        },
+        "url": "",
+        "username": "ygsmdxh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

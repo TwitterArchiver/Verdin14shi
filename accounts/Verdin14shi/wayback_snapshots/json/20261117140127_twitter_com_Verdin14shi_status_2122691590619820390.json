@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2122691590619820390",
+    "created_at": "2026-11-17T14:01:27.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T15:01:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122691590619820390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1813635039101677568",
+          "start": 3,
+          "username": "pai3on"
+        },
+        {
+          "end": 22,
+          "id": "2056547558462480384",
+          "start": 12,
+          "username": "Aliestria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122691590619820390",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122689557389033562",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pai3on: @Aliestria 难道需要长得漂亮，才有资格获得尊重吗？看来跨性别女性和其他女性面临着相似的困境。她们的外貌总是被拿来衡量其价值与尊严。我以为女性主义应该反对这种评价标准。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2122691590619820390",
+        "created_at": "2026-11-17T14:01:27.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:01:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122691590619820390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1813635039101677568",
+              "start": 3,
+              "username": "pai3on"
+            },
+            {
+              "end": 22,
+              "id": "2056547558462480384",
+              "start": 12,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122691590619820390",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122689557389033562",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pai3on: @Aliestria 难道需要长得漂亮，才有资格获得尊重吗？看来跨性别女性和其他女性面临着相似的困境。她们的外貌总是被拿来衡量其价值与尊严。我以为女性主义应该反对这种评价标准。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1813635039101677568",
+        "conversation_id": "2122678029977788501",
+        "created_at": "2026-11-17T13:53:22.000Z",
+        "display_text_range": [
+          11,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T14:53:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122689557389033562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2056547558462480384",
+              "start": 0,
+              "username": "Aliestria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122689557389033562",
+        "in_reply_to_user_id": "2056547558462480384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122678029977788501",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aliestria 难道需要长得漂亮，才有资格获得尊重吗？看来跨性别女性和其他女性面临着相似的困境。她们的外貌总是被拿来衡量其价值与尊严。我以为女性主义应该反对这种评价标准。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122691590619820390",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 956,
+          "following_count": 555,
+          "like_count": 3915,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 2888
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-17T18:01:13.000Z",
+        "description": "游戏开发者，关注Ai，喜欢桌游、健身、独立游戏\\民主社会主义倾向（但不是民社，没有确定意识形态）发言仅代表我的个人特定视角\\不意味着我完全否定或者支持某个标签",
+        "id": "1813635039101677568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122689557389033562",
+        "name": "派蒙",
+        "pinned_tweet_id": "2121603209277976775",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813635039101677568/1792876728",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101008272857948160/ScAhWmLJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 245,
+          "like_count": 2068,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 343
+        },
+        "url": "",
+        "username": "pai3on",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-19T01:28:57.000Z",
+        "description": "利兹小姐｜没落贵族｜INFJ｜钱性恋｜素食者🌱\n​践行新教伦理✝️与资本主义精神的理性利己主义者\n古典右翼｜秩序保守派｜☭⃠｜女性本位♀｜精英主义\n法兰西金百合正统派⚜️，笃信基因优选与自然等级秩序\nIn form of lies, bearing the soul of truth.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Aliestria",
+                "end": 23,
+                "expanded_url": "http://t.me/Aliestria",
+                "start": 0,
+                "url": "https://t.co/UTWrj83veE"
+              }
+            ]
+          }
+        },
+        "id": "2056547558462480384",
+        "is_identity_verified": true,
+        "location": "炼狱山",
+        "most_recent_tweet_id": "2122691593702629832",
+        "name": "𝑨𝒍𝒊𝒆𝒔",
+        "pinned_tweet_id": "2122587864592728278",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056547558462480384/1790674271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116074224750350336/N2t4NV0D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 1215,
+          "like_count": 1665,
+          "listed_count": 2,
+          "media_count": 84,
+          "tweet_count": 1446
+        },
+        "url": "https://t.co/UTWrj83veE",
+        "username": "Aliestria",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

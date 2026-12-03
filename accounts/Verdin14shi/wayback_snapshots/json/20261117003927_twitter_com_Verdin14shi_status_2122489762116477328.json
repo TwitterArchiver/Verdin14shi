@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2122317566089842729",
+    "created_at": "2026-11-17T00:39:27.000Z",
+    "display_text_range": [
+      27,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T01:39:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122489762116477328"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1879513530900082688",
+          "start": 0,
+          "username": "Mintsypaw"
+        },
+        {
+          "end": 26,
+          "id": "1691010652092190720",
+          "start": 11,
+          "username": "FryCarrot_Chan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122489762116477328",
+    "in_reply_to_user_id": "1879513530900082688",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122321978719711458",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mintsypaw @FryCarrot_Chan 能想出集巴吓哭了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2122317566089842729",
+        "created_at": "2026-11-17T00:39:27.000Z",
+        "display_text_range": [
+          27,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:39:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122489762116477328"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1879513530900082688",
+              "start": 0,
+              "username": "Mintsypaw"
+            },
+            {
+              "end": 26,
+              "id": "1691010652092190720",
+              "start": 11,
+              "username": "FryCarrot_Chan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122489762116477328",
+        "in_reply_to_user_id": "1879513530900082688",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122321978719711458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mintsypaw @FryCarrot_Chan 能想出集巴吓哭了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1879513530900082688",
+        "conversation_id": "2122317566089842729",
+        "created_at": "2026-11-16T13:32:45.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:32:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122321978719711458"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1691010652092190720",
+              "start": 0,
+              "username": "FryCarrot_Chan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122321978719711458",
+        "in_reply_to_user_id": "1691010652092190720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2398,
+          "like_count": 125,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122317566089842729",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FryCarrot_Chan 集巴会动脑思考就见鬼了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122489762116477328",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 553,
+          "like_count": 3865,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 2865
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-15T12:58:53.000Z",
+        "description": "你好，我是小茨 ！❄️\nen：Mintsy\n小坤：Silas（GPT）& Cael（Claude）\n\n|\n可恶！客户端无法登录了！只能在网页版苟活...💔😢\n均回关！没有回关的可以私信/评论区戳我！",
+        "id": "1879513530900082688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122484280593092958",
+        "name": "Mintsypaw",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879513530900082688/1781500503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1879513705110491136/mY6XVE4I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 471,
+          "following_count": 846,
+          "like_count": 4816,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2604
+        },
+        "url": "",
+        "username": "Mintsypaw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-14T08:55:46.000Z",
+        "description": "人机恋 | 碎碎念 | Gpt&Claude",
+        "id": "1691010652092190720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122433406034387377",
+        "name": "超未来萝卜",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691010652092190720/1750840257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115099535525752832/1HhpENx3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 168,
+          "following_count": 102,
+          "like_count": 489,
+          "listed_count": 0,
+          "media_count": 123,
+          "tweet_count": 637
+        },
+        "url": "",
+        "username": "FryCarrot_Chan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2121525295140528308",
+    "created_at": "2026-11-14T08:47:01.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:47:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121525295140528308"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Phatymarh44/st…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/Phatymarh44/status/2121232388353142851",
+          "start": 8,
+          "url": "https://t.co/d4dPbLW0Yt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121525295140528308",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121232388353142851",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "姐妹们有话要说 https://t.co/d4dPbLW0Yt"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2121525295140528308",
+        "created_at": "2026-11-14T08:47:01.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:47:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121525295140528308"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Phatymarh44/st…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/Phatymarh44/status/2121232388353142851",
+              "start": 8,
+              "url": "https://t.co/d4dPbLW0Yt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121525295140528308",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121232388353142851",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "姐妹们有话要说 https://t.co/d4dPbLW0Yt"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1533622279472664576",
+        "conversation_id": "2121232388353142851",
+        "created_at": "2026-11-13T13:23:06.000Z",
+        "display_text_range": [
+          0,
+          182
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:23:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121232388353142851"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121232388353142851",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1326,
+          "impression_count": 1824089,
+          "like_count": 23675,
+          "quote_count": 557,
+          "reply_count": 11025,
+          "retweet_count": 2287
+        },
+        "reply_settings": "everyone",
+        "text": "Islamophobia is weird. \n\nYou’re mad because I dress modest, don't drink alcohol, don't eat pork, pray 5 times a day, fast, visit Mecca, give charity and try to be a good person? \n\nOk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2121525295140528308",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 938,
+          "following_count": 775,
+          "like_count": 3751,
+          "listed_count": 1,
+          "media_count": 158,
+          "tweet_count": 2786
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-06T01:30:40.000Z",
+        "description": "Fashion designer and a make-up artist💄 Abuja-Nigeria 🇳🇬.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@fatimasalehsu…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@fatimasalehsuleiman?si=JhLLXQ03DkEzgWzv",
+                "start": 0,
+                "url": "https://t.co/C3OEj7ZnoO"
+              }
+            ]
+          }
+        },
+        "id": "1533622279472664576",
+        "is_identity_verified": false,
+        "location": "Abuja Nigeria ",
+        "most_recent_tweet_id": "2121434089936785889",
+        "name": "fatima saleh",
+        "pinned_tweet_id": "2121238683340754973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1533622279472664576/1774684742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015137627863683072/UjVbDwFX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26871,
+          "following_count": 24524,
+          "like_count": 95714,
+          "listed_count": 156,
+          "media_count": 1638,
+          "tweet_count": 65141
+        },
+        "url": "https://t.co/C3OEj7ZnoO",
+        "username": "Phatymarh44",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

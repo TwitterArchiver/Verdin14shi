@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2118308215217869070",
+    "created_at": "2026-11-05T11:43:29.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:43:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118308215217869070"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/MapleSugar1980…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/MapleSugar1980/status/2118121042459918533",
+          "start": 22,
+          "url": "https://t.co/qZGgRnUjAH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118308215217869070",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118121042459918533",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真的好想哭看到这里……眼泪一下子就出来了 https://t.co/qZGgRnUjAH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2118308215217869070",
+        "created_at": "2026-11-05T11:43:29.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:43:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118308215217869070"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MapleSugar1980…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/MapleSugar1980/status/2118121042459918533",
+              "start": 22,
+              "url": "https://t.co/qZGgRnUjAH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118308215217869070",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118121042459918533",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真的好想哭看到这里……眼泪一下子就出来了 https://t.co/qZGgRnUjAH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113284221477519360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2118121042459918533",
+        "created_at": "2026-11-04T23:19:43.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:19:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118121042459918533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 148,
+              "id": "1883712976567377920",
+              "start": 132,
+              "username": "Songquanqing_rr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118121042459918533",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1267,
+          "like_count": 53,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "今天是你离世的第二天，你过得好吗，咱这边之前一直下雨，而今天是个晴天，真是不可思议，明明天气预报说这些天一直阴雨呐，你在那边成为一个真正的女孩子了吗，你在那边有了新的朋友了吗，你在那边华丽地装扮自己了吗，相信你一定做到了吧，祝你在那边能一直无忧虑且幸福地生活下去吧@Songquanqing_rr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118308215217869070",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "pinned_tweet_id": "2117963631925289255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 737,
+          "like_count": 3360,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2620
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T15:01:03.000Z",
+        "description": "出生:2009.04.16｜HRT:——｜无证含糖(中断)｜Like:音乐 植物 UT&AUs｜od｜闺蜜:@ansiyao520｜姐姐:@KanoYumoe @LingYuqiu0612 @AmiyaArkCat｜妹妹:@cqbr2375 @miam1ku｜QQ:3783134292",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "ansiyao520"
+              },
+              {
+                "end": 79,
+                "start": 69,
+                "username": "KanoYumoe"
+              },
+              {
+                "end": 94,
+                "start": 80,
+                "username": "LingYuqiu0612"
+              },
+              {
+                "end": 107,
+                "start": 95,
+                "username": "AmiyaArkCat"
+              },
+              {
+                "end": 120,
+                "start": 111,
+                "username": "cqbr2375"
+              },
+              {
+                "end": 129,
+                "start": 121,
+                "username": "miam1ku"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Magkyusejinki",
+                "end": 23,
+                "expanded_url": "http://t.me/Magkyusejinki",
+                "start": 0,
+                "url": "https://t.co/JNNro12blJ"
+              }
+            ]
+          }
+        },
+        "id": "2113284221477519360",
+        "is_identity_verified": false,
+        "location": "索科特拉岛",
+        "most_recent_tweet_id": "2118267397136334862",
+        "name": "枫糖MapleSugar🍥🏳️‍⚧️(3.0)",
+        "pinned_tweet_id": "2117680376986710337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113284221477519360/1792681583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118060830491295744/4YkubWPm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 314,
+          "following_count": 354,
+          "like_count": 2679,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 160
+        },
+        "url": "https://t.co/JNNro12blJ",
+        "username": "MapleSugar1980",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

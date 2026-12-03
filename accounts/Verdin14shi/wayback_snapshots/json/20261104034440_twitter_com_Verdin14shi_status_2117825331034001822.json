@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117825312205705216",
+        "3_2117825322003603456"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117825331034001822",
+    "created_at": "2026-11-04T03:44:40.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T04:44:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117825331034001822"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4j7sUdhQcK",
+          "end": 33,
+          "expanded_url": "https://x.com/Verdin14shi/status/2117825331034001822/photo/1",
+          "media_key": "3_2117825312205705216",
+          "start": 10,
+          "url": "https://t.co/4j7sUdhQcK"
+        },
+        {
+          "display_url": "pic.x.com/4j7sUdhQcK",
+          "end": 33,
+          "expanded_url": "https://x.com/Verdin14shi/status/2117825331034001822/photo/1",
+          "media_key": "3_2117825322003603456",
+          "start": 10,
+          "url": "https://t.co/4j7sUdhQcK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117825331034001822",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117825312205705216"
+      },
+      {
+        "media_key": "3_2117825322003603456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "再见了红小弟😂😂😂 https://t.co/4j7sUdhQcK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2117825312205705216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQG5pZaEAA-96C.jpg",
+        "width": 2200
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2117825322003603456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQG6N5aIAAF-DY.jpg",
+        "width": 2200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117825312205705216",
+            "3_2117825322003603456"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117825331034001822",
+        "created_at": "2026-11-04T03:44:40.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117825331034001822"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4j7sUdhQcK",
+              "end": 33,
+              "expanded_url": "https://x.com/Verdin14shi/status/2117825331034001822/photo/1",
+              "media_key": "3_2117825312205705216",
+              "start": 10,
+              "url": "https://t.co/4j7sUdhQcK"
+            },
+            {
+              "display_url": "pic.x.com/4j7sUdhQcK",
+              "end": 33,
+              "expanded_url": "https://x.com/Verdin14shi/status/2117825331034001822/photo/1",
+              "media_key": "3_2117825322003603456",
+              "start": 10,
+              "url": "https://t.co/4j7sUdhQcK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117825331034001822",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117825312205705216"
+          },
+          {
+            "media_key": "3_2117825322003603456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "再见了红小弟😂😂😂 https://t.co/4j7sUdhQcK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2117825331034001822",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 819,
+          "following_count": 730,
+          "like_count": 3314,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 2568
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107059546296561664",
+        "3_2107059559655481344",
+        "3_2107059571349180416",
+        "3_2107059809300430848"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107059821690417353",
+    "created_at": "2026-10-05T10:46:23.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T11:46:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107059821690417353"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/oO6CbfTaqg",
+          "end": 28,
+          "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+          "media_key": "3_2107059546296561664",
+          "start": 5,
+          "url": "https://t.co/oO6CbfTaqg"
+        },
+        {
+          "display_url": "pic.x.com/oO6CbfTaqg",
+          "end": 28,
+          "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+          "media_key": "3_2107059559655481344",
+          "start": 5,
+          "url": "https://t.co/oO6CbfTaqg"
+        },
+        {
+          "display_url": "pic.x.com/oO6CbfTaqg",
+          "end": 28,
+          "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+          "media_key": "3_2107059571349180416",
+          "start": 5,
+          "url": "https://t.co/oO6CbfTaqg"
+        },
+        {
+          "display_url": "pic.x.com/oO6CbfTaqg",
+          "end": 28,
+          "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+          "media_key": "3_2107059809300430848",
+          "start": 5,
+          "url": "https://t.co/oO6CbfTaqg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107059821690417353",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107059546296561664"
+      },
+      {
+        "media_key": "3_2107059559655481344"
+      },
+      {
+        "media_key": "3_2107059571349180416"
+      },
+      {
+        "media_key": "3_2107059809300430848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "在现场咪 https://t.co/oO6CbfTaqg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2448,
+        "media_key": "3_2107059546296561664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3HfmGaMAArR5j.jpg",
+        "width": 3264
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2107059559655481344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3HgX3bIAAUuJw.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2107059571349180416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3HhDba0AA9Xtb.jpg",
+        "width": 1919
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2107059809300430848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3Hu53awAAyTtC.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107059546296561664",
+            "3_2107059559655481344",
+            "3_2107059571349180416",
+            "3_2107059809300430848"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107059821690417353",
+        "created_at": "2026-10-05T10:46:23.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:46:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107059821690417353"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oO6CbfTaqg",
+              "end": 28,
+              "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+              "media_key": "3_2107059546296561664",
+              "start": 5,
+              "url": "https://t.co/oO6CbfTaqg"
+            },
+            {
+              "display_url": "pic.x.com/oO6CbfTaqg",
+              "end": 28,
+              "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+              "media_key": "3_2107059559655481344",
+              "start": 5,
+              "url": "https://t.co/oO6CbfTaqg"
+            },
+            {
+              "display_url": "pic.x.com/oO6CbfTaqg",
+              "end": 28,
+              "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+              "media_key": "3_2107059571349180416",
+              "start": 5,
+              "url": "https://t.co/oO6CbfTaqg"
+            },
+            {
+              "display_url": "pic.x.com/oO6CbfTaqg",
+              "end": 28,
+              "expanded_url": "https://x.com/Verdin14shi/status/2107059821690417353/photo/1",
+              "media_key": "3_2107059809300430848",
+              "start": 5,
+              "url": "https://t.co/oO6CbfTaqg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107059821690417353",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107059546296561664"
+          },
+          {
+            "media_key": "3_2107059559655481344"
+          },
+          {
+            "media_key": "3_2107059571349180416"
+          },
+          {
+            "media_key": "3_2107059809300430848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在现场咪 https://t.co/oO6CbfTaqg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2107059821690417353",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 742,
+          "following_count": 693,
+          "like_count": 2758,
+          "listed_count": 1,
+          "media_count": 107,
+          "tweet_count": 2224
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106729496883974144"
+      ],
+      "media_source_tweet_id": [
+        "2106729501820620807"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106922355759235103",
+    "created_at": "2026-10-05T01:40:08.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T02:40:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106922355759235103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1179088861181296642",
+          "start": 3,
+          "username": "h5E81VAfrAOTIU3"
+        },
+        {
+          "end": 33,
+          "id": "2050966735453564928",
+          "start": 21,
+          "username": "Vindicatorn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mIo9pM1CII",
+          "end": 57,
+          "expanded_url": "https://x.com/h5E81VAfrAOTIU3/status/2106729501820620807/photo/1",
+          "media_key": "3_2106729496883974144",
+          "start": 34,
+          "url": "https://t.co/mIo9pM1CII"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106922355759235103",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2106729496883974144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106729501820620807",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @h5E81VAfrAOTIU3: @Vindicatorn https://t.co/mIo9pM1CII"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 666,
+        "media_key": "3_2106729496883974144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTybUMObUAAQ_fq.jpg",
+        "width": 1188
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106729496883974144"
+          ],
+          "media_source_tweet_id": [
+            "2106729501820620807"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106922355759235103",
+        "created_at": "2026-10-05T01:40:08.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T02:40:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106922355759235103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1179088861181296642",
+              "start": 3,
+              "username": "h5E81VAfrAOTIU3"
+            },
+            {
+              "end": 33,
+              "id": "2050966735453564928",
+              "start": 21,
+              "username": "Vindicatorn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mIo9pM1CII",
+              "end": 57,
+              "expanded_url": "https://x.com/h5E81VAfrAOTIU3/status/2106729501820620807/photo/1",
+              "media_key": "3_2106729496883974144",
+              "start": 34,
+              "url": "https://t.co/mIo9pM1CII"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106922355759235103",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2106729496883974144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106729501820620807",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @h5E81VAfrAOTIU3: @Vindicatorn https://t.co/mIo9pM1CII"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106729496883974144"
+          ]
+        },
+        "author_id": "1179088861181296642",
+        "conversation_id": "2106686497353244761",
+        "created_at": "2026-10-04T12:53:49.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:53:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106729501820620807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2050966735453564928",
+              "start": 0,
+              "username": "Vindicatorn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mIo9pM1CII",
+              "end": 36,
+              "expanded_url": "https://x.com/h5E81VAfrAOTIU3/status/2106729501820620807/photo/1",
+              "media_key": "3_2106729496883974144",
+              "start": 13,
+              "url": "https://t.co/mIo9pM1CII"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106729501820620807",
+        "in_reply_to_user_id": "2050966735453564928",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2106729496883974144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4169,
+          "like_count": 59,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106686497353244761",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Vindicatorn https://t.co/mIo9pM1CII"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106922355759235103",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 738,
+          "following_count": 691,
+          "like_count": 2722,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2206
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-01T17:41:21.000Z",
+        "description": "我想睡覺  頭像https://t.co/rPj5xxocU2\n喜歡各種動物，學習騎馬馬中",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "twitter.com/pathos42212954…",
+                "end": 31,
+                "expanded_url": "https://twitter.com/pathos42212954/status/1644650352975953926?s=46&t=yMl-0RHvVoASoeAzn7hnAw",
+                "start": 8,
+                "url": "https://t.co/rPj5xxocU2"
+              }
+            ]
+          }
+        },
+        "id": "1179088861181296642",
+        "is_identity_verified": false,
+        "location": "彰化市, 台灣",
+        "most_recent_tweet_id": "2106900679566770605",
+        "name": "呆懶貓👹🧧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1179088861181296642/1745088229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1914343410187800576/ib71EdJr_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 350,
+          "like_count": 19030,
+          "listed_count": 0,
+          "media_count": 489,
+          "tweet_count": 3576
+        },
+        "url": "",
+        "username": "h5E81VAfrAOTIU3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-03T15:53:20.000Z",
+        "description": "我跟你好",
+        "id": "2050966735453564928",
+        "is_identity_verified": true,
+        "location": "Macau",
+        "most_recent_tweet_id": "2106920942056378838",
+        "name": "Vindicator",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050966735453564928/1790816751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105497182883483648/gglnBOOL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4529,
+          "following_count": 2947,
+          "like_count": 3086,
+          "listed_count": 3,
+          "media_count": 663,
+          "tweet_count": 744
+        },
+        "url": "",
+        "username": "Vindicatorn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126613529054556160"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126613539183878419",
+    "created_at": "2026-11-28T09:45:52.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T10:45:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126613539183878419"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rVhfhlGj8C",
+          "end": 32,
+          "expanded_url": "https://x.com/Verdin14shi/status/2126613539183878419/photo/1",
+          "media_key": "3_2126613529054556160",
+          "start": 9,
+          "url": "https://t.co/rVhfhlGj8C"
+        },
+        {
+          "display_url": "x.com/MinakoOikawa/s…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/MinakoOikawa/status/1278937311544176640",
+          "start": 33,
+          "url": "https://t.co/qYByFXzZaW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126613539183878419",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126613529054556160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1278937311544176640",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "正在肃清卖淫场所 https://t.co/rVhfhlGj8C https://t.co/qYByFXzZaW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 377,
+        "media_key": "3_2126613529054556160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYM_vMXWMAA_Qp4.jpg",
+        "width": 363
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126613529054556160"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126613539183878419",
+        "created_at": "2026-11-28T09:45:52.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:45:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126613539183878419"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rVhfhlGj8C",
+              "end": 32,
+              "expanded_url": "https://x.com/Verdin14shi/status/2126613539183878419/photo/1",
+              "media_key": "3_2126613529054556160",
+              "start": 9,
+              "url": "https://t.co/rVhfhlGj8C"
+            },
+            {
+              "display_url": "x.com/MinakoOikawa/s…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/MinakoOikawa/status/1278937311544176640",
+              "start": 33,
+              "url": "https://t.co/qYByFXzZaW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126613539183878419",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126613529054556160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1278937311544176640",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "正在肃清卖淫场所 https://t.co/rVhfhlGj8C https://t.co/qYByFXzZaW"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "164224930",
+        "conversation_id": "1278937311544176640",
+        "created_at": "2020-07-03T06:23:11.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2020-07-03T06:53:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1278937311544176640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "matataki.io/token/22",
+              "end": 74,
+              "expanded_url": "https://matataki.io/token/22",
+              "start": 51,
+              "url": "https://t.co/72ZptUrJxr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1278937311544176640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 0,
+          "like_count": 38,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "回国我就去援交，价格 500 个岛岛币，（中出不可 x）欢迎现在预约，也可以走 Crypto 支付。（https://t.co/72ZptUrJxr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126613539183878419",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1128,
+          "following_count": 589,
+          "like_count": 4633,
+          "listed_count": 2,
+          "media_count": 191,
+          "tweet_count": 3247
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 10,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2126610862555476200",
+        "name": "小島みなこ",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32189,
+          "following_count": 6544,
+          "like_count": 101310,
+          "listed_count": 159,
+          "media_count": 2924,
+          "tweet_count": 71247
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

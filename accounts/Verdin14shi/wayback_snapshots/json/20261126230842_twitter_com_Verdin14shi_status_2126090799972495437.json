@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2124686257389437216",
+    "created_at": "2026-11-26T23:08:42.000Z",
+    "display_text_range": [
+      30,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T00:08:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126090799972495437"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1886411146917548032",
+          "start": 0,
+          "username": "cccp1922227107"
+        },
+        {
+          "end": 29,
+          "id": "1813261726391148546",
+          "start": 16,
+          "username": "CuteOmega123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126090799972495437",
+    "in_reply_to_user_id": "1886411146917548032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126089217193529731",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cccp1922227107 @CuteOmega123 而且在单论论点时不能以别人的意识形态为攻击理由，而应该从论点击破别人的观点\n从意识形态直接嘲讽别人的观点是简陋的，不用脑子思考的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2124686257389437216",
+        "created_at": "2026-11-26T23:08:42.000Z",
+        "display_text_range": [
+          30,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T00:08:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126090799972495437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1886411146917548032",
+              "start": 0,
+              "username": "cccp1922227107"
+            },
+            {
+              "end": 29,
+              "id": "1813261726391148546",
+              "start": 16,
+              "username": "CuteOmega123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126090799972495437",
+        "in_reply_to_user_id": "1886411146917548032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126089217193529731",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cccp1922227107 @CuteOmega123 而且在单论论点时不能以别人的意识形态为攻击理由，而应该从论点击破别人的观点\n从意识形态直接嘲讽别人的观点是简陋的，不用脑子思考的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886411146917548032",
+        "conversation_id": "2124686257389437216",
+        "created_at": "2026-11-26T23:02:24.000Z",
+        "display_text_range": [
+          27,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T00:02:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126089217193529731"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1813261726391148546",
+              "start": 0,
+              "username": "CuteOmega123"
+            },
+            {
+              "end": 26,
+              "id": "2040516492479823872",
+              "start": 14,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126089217193529731",
+        "in_reply_to_user_id": "1813261726391148546",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126009738890449153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CuteOmega123 @Verdin14shi 和那群无政府主义者坐一桌去"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126090799972495437",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1088,
+          "following_count": 598,
+          "like_count": 4570,
+          "listed_count": 2,
+          "media_count": 183,
+          "tweet_count": 3197
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-03T13:47:31.000Z",
+        "description": "",
+        "id": "1886411146917548032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126089217193529731",
+        "name": "cccp1922",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1886411268766220288/dnTaRWgX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 256,
+          "like_count": 80,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 1202
+        },
+        "url": "",
+        "username": "cccp1922227107",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-16T17:18:11.000Z",
+        "description": "xyn｜深柜｜985准毕业\n半个程序员 / 非专业运维\n务实的激进自由主义者｜激进的智慧生命形态进化论者\ndev-sidecar 唯一活跃维护者\n维护BFO无审查聊天服务器ing\n药娘云技术支持｜前OIer\n欢迎同类互fo\n164/62｜无证含糖｜HRT:2026.07.03\n自由，独立，进步。",
+        "id": "1813261726391148546",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126027169218310623",
+        "name": "CuteOmega🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069426260850167864",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813261726391148546/1791568991",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083160063359995904/ZLX5KYG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 991,
+          "following_count": 2482,
+          "like_count": 52995,
+          "listed_count": 1,
+          "media_count": 66,
+          "tweet_count": 4482
+        },
+        "url": "",
+        "username": "CuteOmega123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

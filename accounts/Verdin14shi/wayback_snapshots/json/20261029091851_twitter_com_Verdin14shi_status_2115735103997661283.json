@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2115735103997661283",
+    "created_at": "2026-10-29T09:18:51.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T10:18:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115735103997661283"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1575002075854938114",
+          "start": 3,
+          "username": "graceauta101_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115735103997661283",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1231
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115442104491028572",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @graceauta101_: If you’re worried about men pretending to be women in bathrooms, you fear MEN. NOT trans women. Unpack that."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2115735103997661283",
+        "created_at": "2026-10-29T09:18:51.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:18:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115735103997661283"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1575002075854938114",
+              "start": 3,
+              "username": "graceauta101_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115735103997661283",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1231
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115442104491028572",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @graceauta101_: If you’re worried about men pretending to be women in bathrooms, you fear MEN. NOT trans women. Unpack that."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1575002075854938114",
+        "conversation_id": "2115442104491028572",
+        "created_at": "2026-10-28T13:54:35.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:54:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115442104491028572"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115442104491028572",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 194,
+          "impression_count": 152071,
+          "like_count": 9268,
+          "quote_count": 115,
+          "reply_count": 1528,
+          "retweet_count": 1231
+        },
+        "reply_settings": "everyone",
+        "text": "If you’re worried about men pretending to be women in bathrooms, you fear MEN. NOT trans women. Unpack that."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115735103997661283",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 709,
+          "like_count": 3129,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2433
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-28T05:58:58.000Z",
+        "description": "Thoughts, unpopular opinions & things we don't say out loud.",
+        "id": "1575002075854938114",
+        "is_identity_verified": false,
+        "location": "African ",
+        "most_recent_tweet_id": "2115720553705201750",
+        "name": "Grace Auta",
+        "pinned_tweet_id": "2105609862864380403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1575002075854938114/1791048732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087939952285790208/_F1h9vjA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 990,
+          "following_count": 346,
+          "like_count": 2689,
+          "listed_count": 22,
+          "media_count": 61,
+          "tweet_count": 823
+        },
+        "url": "",
+        "username": "graceauta101_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

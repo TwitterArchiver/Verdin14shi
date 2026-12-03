@@ -1,0 +1,394 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2122179197514772863",
+    "created_at": "2026-11-16T04:17:21.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:17:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122182209314652553"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1918274202580467713",
+          "start": 0,
+          "username": "CyberKanjousen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122182209314652553",
+    "in_reply_to_user_id": "1918274202580467713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122179197514772863",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CyberKanjousen 还好"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122179177482764289",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN-t9eXQAE-b5L.jpg",
+        "width": 938
+      },
+      {
+        "height": 1799,
+        "media_key": "3_2122179177470214144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN-t9bXwAAiN7B.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122179177461755904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN-t9ZWsAA35RT.jpg",
+        "width": 936
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122179177474363392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN-t9cXEAArrXF.jpg",
+        "width": 982
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122179177482797056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN-t9eXwAALY8F.jpg",
+        "width": 928
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122179177474412544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXN-t9cX0AAs3zb.jpg",
+        "width": 964
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2122179197514772863",
+        "created_at": "2026-11-16T04:17:21.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:17:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122182209314652553"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1918274202580467713",
+              "start": 0,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122182209314652553",
+        "in_reply_to_user_id": "1918274202580467713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122179197514772863",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CyberKanjousen 还好"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122179177482764289",
+            "3_2122179177470214144",
+            "3_2122179177461755904",
+            "3_2122179177474363392",
+            "3_2122179177482797056",
+            "3_2122179177474412544"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "conversation_id": "2122179197514772863",
+        "created_at": "2026-11-16T04:05:23.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:05:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122179197514772863"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KyeCBxRRLS",
+              "end": 54,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2122179197514772863/photo/1",
+              "media_key": "3_2122179177482764289",
+              "start": 31,
+              "url": "https://t.co/KyeCBxRRLS"
+            },
+            {
+              "display_url": "pic.x.com/KyeCBxRRLS",
+              "end": 54,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2122179197514772863/photo/2",
+              "media_key": "3_2122179177470214144",
+              "start": 31,
+              "url": "https://t.co/KyeCBxRRLS"
+            },
+            {
+              "display_url": "pic.x.com/KyeCBxRRLS",
+              "end": 54,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2122179197514772863/photo/3",
+              "media_key": "3_2122179177461755904",
+              "start": 31,
+              "url": "https://t.co/KyeCBxRRLS"
+            },
+            {
+              "display_url": "pic.x.com/KyeCBxRRLS",
+              "end": 54,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2122179197514772863/photo/4",
+              "media_key": "3_2122179177474363392",
+              "start": 31,
+              "url": "https://t.co/KyeCBxRRLS"
+            },
+            {
+              "display_url": "pic.x.com/KyeCBxRRLS",
+              "end": 54,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2122179197514772863/photo/5",
+              "media_key": "3_2122179177482797056",
+              "start": 31,
+              "url": "https://t.co/KyeCBxRRLS"
+            },
+            {
+              "display_url": "pic.x.com/KyeCBxRRLS",
+              "end": 54,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2122179197514772863/photo/6",
+              "media_key": "3_2122179177474412544",
+              "start": 31,
+              "url": "https://t.co/KyeCBxRRLS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122179197514772863",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122179177482764289"
+          },
+          {
+            "media_key": "3_2122179177470214144"
+          },
+          {
+            "media_key": "3_2122179177461755904"
+          },
+          {
+            "media_key": "3_2122179177474363392"
+          },
+          {
+            "media_key": "3_2122179177482797056"
+          },
+          {
+            "media_key": "3_2122179177474412544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 213,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我认为 DeepSeek 根本不应该在小红书上开设官方账号： https://t.co/KyeCBxRRLS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122182209314652553",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 778,
+          "like_count": 3820,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 2840
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 40,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 90,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 67,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 118,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 95,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2122179197514772863",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25944,
+          "following_count": 909,
+          "like_count": 39797,
+          "listed_count": 40,
+          "media_count": 4117,
+          "tweet_count": 16138
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

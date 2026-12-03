@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Family and Life Stages",
+          "id": "864925500627484672",
+          "name": "Family and life stages"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Moms",
+          "id": "847545709800767488",
+          "name": "Motherhood"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Moms",
+          "id": "847545709800767488",
+          "name": "Motherhood"
+        }
+      }
+    ],
+    "conversation_id": "2107291313662296221",
+    "created_at": "2026-10-06T02:06:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T03:06:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107291313662296221"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2058590640271765506",
+          "start": 3,
+          "username": "darkawo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107291313662296221",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 989
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107238359915446498",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @darkawo: Hoje minha mãe tava puta né por eu ser trans e o médico falou pra ela \"já pensou que deus te mandou um filho lgbt pra vc melho…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Family and Life Stages",
+              "id": "864925500627484672",
+              "name": "Family and life stages"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Moms",
+              "id": "847545709800767488",
+              "name": "Motherhood"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Moms",
+              "id": "847545709800767488",
+              "name": "Motherhood"
+            }
+          }
+        ],
+        "conversation_id": "2107291313662296221",
+        "created_at": "2026-10-06T02:06:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T03:06:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107291313662296221"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2058590640271765506",
+              "start": 3,
+              "username": "darkawo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107291313662296221",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 989
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107238359915446498",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @darkawo: Hoje minha mãe tava puta né por eu ser trans e o médico falou pra ela \"já pensou que deus te mandou um filho lgbt pra vc melho…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058590640271765506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Family and Life Stages",
+              "id": "864925500627484672",
+              "name": "Family and life stages"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Moms",
+              "id": "847545709800767488",
+              "name": "Motherhood"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Moms",
+              "id": "847545709800767488",
+              "name": "Motherhood"
+            }
+          }
+        ],
+        "conversation_id": "2107238359915446498",
+        "created_at": "2026-10-05T22:35:50.000Z",
+        "display_text_range": [
+          0,
+          182
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T23:35:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107238359915446498"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107238359915446498",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 402,
+          "impression_count": 70560,
+          "like_count": 11797,
+          "quote_count": 23,
+          "reply_count": 30,
+          "retweet_count": 989
+        },
+        "reply_settings": "everyone",
+        "text": "Hoje minha mãe tava puta né por eu ser trans e o médico falou pra ela \"já pensou que deus te mandou um filho lgbt pra vc melhorar como pessoa e quebrar seus preconceitos?\" fiquei gag"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2107291313662296221",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 746,
+          "following_count": 698,
+          "like_count": 2806,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 2249
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-24T16:48:49.000Z",
+        "description": "ele/elu | 21y | artista autista | maior fã existente dês lilly | @Yasmin_Frienta ♡ @ketdrk ♡ icon: @cao_nas",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 65,
+                "username": "Yasmin_Frienta"
+              },
+              {
+                "end": 90,
+                "start": 83,
+                "username": "ketdrk"
+              },
+              {
+                "end": 107,
+                "start": 99,
+                "username": "cao_nas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "darkvessel.straw.page",
+                "end": 23,
+                "expanded_url": "http://darkvessel.straw.page",
+                "start": 0,
+                "url": "https://t.co/IedpBtMSUw"
+              }
+            ]
+          }
+        },
+        "id": "2058590640271765506",
+        "is_identity_verified": false,
+        "location": "hallownest",
+        "most_recent_tweet_id": "2107286176302276875",
+        "name": "kawο ࣪ ִֶָ☾.",
+        "pinned_tweet_id": "2103249977333961029",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058590640271765506/1790287634",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103244895229972480/BT4jAHlv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 250,
+          "following_count": 202,
+          "like_count": 2536,
+          "listed_count": 0,
+          "media_count": 263,
+          "tweet_count": 2985
+        },
+        "url": "https://t.co/IedpBtMSUw",
+        "username": "darkawo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

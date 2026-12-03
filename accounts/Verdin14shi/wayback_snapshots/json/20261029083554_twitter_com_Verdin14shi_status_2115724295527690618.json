@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2115724295527690618",
+    "created_at": "2026-10-29T08:35:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T09:35:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115724295527690618"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1874809413229527040",
+          "start": 3,
+          "username": "zmx8067"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115724295527690618",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 173
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115383079703306463",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zmx8067: 🇨🇳🇮🇳中印邊境最新：解放軍小哥拿著手機給旁邊的印度士兵深情獻唱寶萊塢神曲《Aankhein Khuli》，印度老哥跟著打拍子、開心得眼淚都要笑出來了！\n\n邊境上要是天天都這麼和平該有多好啊，新德里的政客就不能收起那可憐的野心嗎？🤔 https://t…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 31811,
+        "height": 2560,
+        "media_key": "13_2115285732252348416",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115285732252348416/img/Hhpa4OLIwu_duCVZ.jpg",
+        "public_metrics": {
+          "view_count": 204417
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115285732252348416/vid/avc1/320x568/nyTUTpZBUbnmJ38i.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115285732252348416/vid/avc1/720x1280/YHQsDJuQipRM3P3w.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115285732252348416/vid/avc1/1440x2560/1xT7urQQ7JZEvcHe.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115285732252348416/pl/KOJKQ0jJHvj-CT5m.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115285732252348416/vid/avc1/480x852/5fhUifjflZmlJCr9.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2115724295527690618",
+        "created_at": "2026-10-29T08:35:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:35:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115724295527690618"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1874809413229527040",
+              "start": 3,
+              "username": "zmx8067"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115724295527690618",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 173
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115383079703306463",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zmx8067: 🇨🇳🇮🇳中印邊境最新：解放軍小哥拿著手機給旁邊的印度士兵深情獻唱寶萊塢神曲《Aankhein Khuli》，印度老哥跟著打拍子、開心得眼淚都要笑出來了！\n\n邊境上要是天天都這麼和平該有多好啊，新德里的政客就不能收起那可憐的野心嗎？🤔 https://t…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115285732252348416"
+          ]
+        },
+        "author_id": "1874809413229527040",
+        "conversation_id": "2115383079703306463",
+        "created_at": "2026-10-28T10:00:02.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115383079703306463"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F0TOlTrKpI",
+              "end": 140,
+              "expanded_url": "https://x.com/zmx8067/status/2115383079703306463/video/1",
+              "media_key": "13_2115285732252348416",
+              "start": 117,
+              "url": "https://t.co/F0TOlTrKpI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115383079703306463",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115285732252348416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 709,
+          "impression_count": 320419,
+          "like_count": 3220,
+          "quote_count": 47,
+          "reply_count": 249,
+          "retweet_count": 173
+        },
+        "reply_settings": "everyone",
+        "text": "🇨🇳🇮🇳中印邊境最新：解放軍小哥拿著手機給旁邊的印度士兵深情獻唱寶萊塢神曲《Aankhein Khuli》，印度老哥跟著打拍子、開心得眼淚都要笑出來了！\n\n邊境上要是天天都這麼和平該有多好啊，新德里的政客就不能收起那可憐的野心嗎？🤔 https://t.co/F0TOlTrKpI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2115724295527690618",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 782,
+          "following_count": 709,
+          "like_count": 3116,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 2426
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T13:26:25.000Z",
+        "description": "關注與中國🇨🇳有關的時政新聞和八卦。\n\nFollow political news and gossip related to China.",
+        "id": "1874809413229527040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115712523009929399",
+        "name": "油爆琵琶拌着面🇨🇳",
+        "pinned_tweet_id": "2109821106668662977",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874809413229527040/1788419464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1914664813873258498/lx4gOiqV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21558,
+          "following_count": 3047,
+          "like_count": 46779,
+          "listed_count": 101,
+          "media_count": 3080,
+          "tweet_count": 21041
+        },
+        "url": "",
+        "username": "zmx8067",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

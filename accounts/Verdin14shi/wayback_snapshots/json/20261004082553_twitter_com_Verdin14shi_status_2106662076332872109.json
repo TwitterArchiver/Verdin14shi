@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106662076332872109",
+    "created_at": "2026-10-04T08:25:53.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T09:25:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106662076332872109"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/HESAEI258/stat…",
+          "end": 101,
+          "expanded_url": "https://twitter.com/HESAEI258/status/2106594538592821581",
+          "start": 78,
+          "url": "https://t.co/aP56j48bPZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106662076332872109",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106594538592821581",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "严重被压抑的时代娱乐至上才是真理\n无论怎样严肃的东西都会被娱乐化的\n政治娱乐化还好，像幺幺这种未成年人死亡的东西都能被娱乐化说明这个社会被压抑的有多么严重 https://t.co/aP56j48bPZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 37151,
+        "height": 1920,
+        "media_key": "13_2106594062963023872",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106594062963023872/img/N6mmb-aVcwBYfwfD.jpg",
+        "public_metrics": {
+          "view_count": 5216
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106594062963023872/vid/avc1/1080x1920/5X_VZuhfDVdP-Bty.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106594062963023872/vid/avc1/480x852/f7p4ipQrYz05ngpF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106594062963023872/pl/_oONpOrszzFgLr8W.m3u8?v=6fe"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106594062963023872/vid/avc1/320x568/DbL6PbKfEwke7L1x.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106594062963023872/vid/avc1/720x1280/yD8VGQqT1H02OHdA.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106662076332872109",
+        "created_at": "2026-10-04T08:25:53.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T09:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106662076332872109"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HESAEI258/stat…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/HESAEI258/status/2106594538592821581",
+              "start": 78,
+              "url": "https://t.co/aP56j48bPZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106662076332872109",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106594538592821581",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "严重被压抑的时代娱乐至上才是真理\n无论怎样严肃的东西都会被娱乐化的\n政治娱乐化还好，像幺幺这种未成年人死亡的东西都能被娱乐化说明这个社会被压抑的有多么严重 https://t.co/aP56j48bPZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106594062963023872"
+          ]
+        },
+        "author_id": "1909553877739085825",
+        "conversation_id": "2106594538592821581",
+        "created_at": "2026-10-04T03:57:31.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T04:57:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106594538592821581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WUpuiEpuqa",
+              "end": 36,
+              "expanded_url": "https://x.com/HESAEI258/status/2106594538592821581/video/1",
+              "media_key": "13_2106594062963023872",
+              "start": 13,
+              "url": "https://t.co/WUpuiEpuqa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106594538592821581",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106594062963023872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 8097,
+          "like_count": 39,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "玩梗要有底线！\n\n😡😡😡 https://t.co/WUpuiEpuqa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106662076332872109",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 689,
+          "like_count": 2660,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2189
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-08T10:28:26.000Z",
+        "description": "简体中文🇨🇳/繁體中文🇹🇼/日本語🇯🇵/English🇺🇸\n无立场日子人，平时发点女装照转点正能量小视频，保持独立思考，不参与任何政治讨论\n欢迎友好交流，极端魔怔人直接b",
+        "id": "1909553877739085825",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106606503650279733",
+        "name": "西雪蓮",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1909553877739085825/1791017108",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101204877594746880/0mboL0kn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8146,
+          "following_count": 623,
+          "like_count": 1355,
+          "listed_count": 38,
+          "media_count": 576,
+          "tweet_count": 878
+        },
+        "url": "",
+        "username": "HESAEI258",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2118128765977211078",
+    "created_at": "2026-11-04T23:50:25.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:50:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118128765977211078"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1727493061247107072",
+          "start": 3,
+          "username": "LPLinsider_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118128765977211078",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 56
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118060052250575227",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LPLinsider_: 📸Bastidores do Worlds\n\nO fotógrafo chinês Yicun compartilhou um relato emocionante sobre os bastidores do Mundial, com des…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1066,
+        "media_key": "3_2118059686238748672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTcEAtWAAAgbLs.jpg",
+        "width": 1600
+      },
+      {
+        "height": 534,
+        "media_key": "3_2118059720858591232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTcGBrW4AASUbW.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2118128765977211078",
+        "created_at": "2026-11-04T23:50:25.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:50:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118128765977211078"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1727493061247107072",
+              "start": 3,
+              "username": "LPLinsider_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118128765977211078",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 56
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118060052250575227",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LPLinsider_: 📸Bastidores do Worlds\n\nO fotógrafo chinês Yicun compartilhou um relato emocionante sobre os bastidores do Mundial, com des…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118059686238748672",
+            "3_2118059720858591232"
+          ]
+        },
+        "author_id": "1727493061247107072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          }
+        ],
+        "conversation_id": "2118060052250575227",
+        "created_at": "2026-11-04T19:17:22.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T20:17:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118060052250575227"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B3evkPOeOu",
+              "end": 299,
+              "expanded_url": "https://x.com/LPLinsider_/status/2118060052250575227/photo/1",
+              "media_key": "3_2118059686238748672",
+              "start": 276,
+              "url": "https://t.co/B3evkPOeOu"
+            },
+            {
+              "display_url": "pic.x.com/B3evkPOeOu",
+              "end": 299,
+              "expanded_url": "https://x.com/LPLinsider_/status/2118060052250575227/photo/1",
+              "media_key": "3_2118059720858591232",
+              "start": 276,
+              "url": "https://t.co/B3evkPOeOu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118060052250575227",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2118059686238748672"
+          },
+          {
+            "media_key": "3_2118059720858591232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "📸Bastidores do Worlds\n\nO fotógrafo chinês Yicun compartilhou um relato emocionante sobre os bastidores do Mundial, com destaque para o top laner 369.\n\n\"Hoje fui ao camarim e o \"Irmão Nove\" (369) estava conversando com a maquiadora da Riot. Ele disse uma frase em inglês: \"THE LAST DANCE\".\n\nEu sei que o inglês do 369 nunca foi dos melhores, mas essa frase saiu perfeita. De repente percebi: ele estava encarando a partida de hoje com esse sentimento.\n\nNormalmente, na waiting room entre os jogos, sempre o víamos ali tomando um ar. O 369 sempre está sorridente, conversando com todo mundo, até com estrangeiros, usando uma língua que nenhum dos dois entende.\n\nA série acabou, e ele continua parado naquele lugar, como sempre.\nNão sei se ele sente arrependimento, mas, pelo menos naquele momento, o que vi foi o mesmo 369 sorridente.\n\nIsso me lembrou do PROFEK, da Vitality (VALORANT), que, outro dia, no primeiro segundo após a derrota, já tinha digerido toda a emoção negativa antes mesmo de percebermos.\n\nClaro, não sei o que eles realmente pensam. Mas esses momentos sempre me fazem sentir que a forma como os jogadores encaram a derrota também merece ser registrada.\n\nO WORLDS só acontece uma vez por ano. Todos se importam com quem chega até o fim. Eu também gosto muito de me esforçar para registrar esses momentos, é um trabalho que valorizo demais. Mas, depois de tantos anos fotografando, percebo que cada vez mais gosto de prestar atenção em outra coisa: como aqueles que não chegaram até a final deixam o palco. Alguns cobrem o rosto, outros baixam a cabeça, outros não seguram as lágrimas.\n\nNa verdade, pensando bem, a vida da maioria de nós não é assim também? Nem todo esforço leva ao destino que esperamos. Na maioria das vezes, o que temos é a jornada, são os momentos que vamos vivendo. Por isso, quero cada vez mais registrar como uma pessoa enfrenta a derrota, como lida com o próprio inconformismo.\n\nConseguir aceitar a derrota com serenidade, permitir-se ficar triste, permitir que o esforço não tenha resultado, aceitar a própria imperfeição. Isso também pode ser uma habilidade e tanto.\n\nO Worlds do 369 me lembrou a história do Sakuragi Hanamichi em Slam Dunk.\n\nSakuragi se joga desesperadamente para salvar uma bola que ia sair, e machuca as costas. Depois, o técnico Anzai, preocupado com a lesão, quer tirá-lo de quadra, mas Sakuragi insiste em continuar.\nNaquele momento, ele diz a frase mais épica da obra:\n\n\"Velho, qual foi o momento mais glorioso da sua vida? Foi na seleção japonesa? E eu? O momento mais glorioso é agora!\"\n\nNão sei por quê, mas ver o 369 neste Mundial me lembra sempre esse momento do Sakuragi. Eles têm algo muito parecido. Os olhos só enxergam a bola diante deles, a teamfight diante deles. Se dá para lutar, lutem. Se dá para jogar, jogem. Não pensam muito no futuro distante, nem têm pressa de escrever a resposta da própria vida. Enquanto estão jogando, querem dar o melhor de si naquele momento, porque, para eles, o agora é o momento mais importante.\n\n\"THIS IS OUR MOMENT.\"\n\nCada vez mais sinto que o que mais fica na memória são justamente esses instantes brilhantes. Fico muito feliz de, neste Mundial, ter visto o 369 jogar feliz e intensamente. E é uma honra poder registrar com a câmera esses momentos que pertencem a você.\n\nSem perguntar pelo amanhã, só lutar pelo agora.'"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 15807,
+          "like_count": 429,
+          "quote_count": 11,
+          "reply_count": 3,
+          "retweet_count": 56
+        },
+        "reply_settings": "everyone",
+        "text": "📸Bastidores do Worlds\n\nO fotógrafo chinês Yicun compartilhou um relato emocionante sobre os bastidores do Mundial, com destaque para o top laner 369.\n\n\"Hoje fui ao camarim e o \"Irmão Nove\" (369) estava conversando com a maquiadora da Riot. Ele disse uma frase em inglês: \"THE https://t.co/B3evkPOeOu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118128765977211078",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "pinned_tweet_id": "2117963631925289255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 736,
+          "like_count": 3341,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 2609
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-23T01:03:46.000Z",
+        "description": "Notícias, vazamentos, análises e opiniões sobre a Liga Chinesa de LOL, em português. | ✉ lplinsider2@gmail.com | https://t.co/ASnCvwjV3I",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/lplinsider",
+                "end": 136,
+                "expanded_url": "http://ko-fi.com/lplinsider",
+                "start": 113,
+                "url": "https://t.co/ASnCvwjV3I"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/hubinsider",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/hubinsider",
+                "start": 0,
+                "url": "https://t.co/ivh2vr09cl"
+              }
+            ]
+          }
+        },
+        "id": "1727493061247107072",
+        "is_identity_verified": false,
+        "location": "Brasil",
+        "most_recent_tweet_id": "2118060052250575227",
+        "name": "LPL Insider",
+        "pinned_tweet_id": "2116686957946560839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1727493061247107072/1791997263",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110415586312306688/7gttbZB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6731,
+          "following_count": 120,
+          "like_count": 4497,
+          "listed_count": 13,
+          "media_count": 10104,
+          "tweet_count": 13278
+        },
+        "url": "https://t.co/ivh2vr09cl",
+        "username": "LPLinsider_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

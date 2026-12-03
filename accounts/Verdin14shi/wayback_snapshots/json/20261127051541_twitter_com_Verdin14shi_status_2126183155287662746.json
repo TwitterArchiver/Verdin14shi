@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126098891871572175",
+    "created_at": "2026-11-27T05:15:41.000Z",
+    "display_text_range": [
+      28,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T06:15:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126183155287662746"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1363778249277382656",
+          "start": 0,
+          "username": "JuannaGillespy"
+        },
+        {
+          "end": 27,
+          "id": "2090322811479027712",
+          "start": 16,
+          "username": "Irosasmeow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126183155287662746",
+    "in_reply_to_user_id": "1363778249277382656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126157635288227961",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@JuannaGillespy @Irosasmeow 🤣🤣🤣还真是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126098891871572175",
+        "created_at": "2026-11-27T05:15:41.000Z",
+        "display_text_range": [
+          28,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:15:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126183155287662746"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1363778249277382656",
+              "start": 0,
+              "username": "JuannaGillespy"
+            },
+            {
+              "end": 27,
+              "id": "2090322811479027712",
+              "start": 16,
+              "username": "Irosasmeow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126183155287662746",
+        "in_reply_to_user_id": "1363778249277382656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126157635288227961",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@JuannaGillespy @Irosasmeow 🤣🤣🤣还真是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1363778249277382656",
+        "conversation_id": "2126098891871572175",
+        "created_at": "2026-11-27T03:34:17.000Z",
+        "display_text_range": [
+          12,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T04:34:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126157635288227961"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2090322811479027712",
+              "start": 0,
+              "username": "Irosasmeow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126157635288227961",
+        "in_reply_to_user_id": "2090322811479027712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 180,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126098891871572175",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Irosasmeow 一丘之貉，因为这种小事而支持 另一个大傻逼 那你离脑残也不远了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126183155287662746",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1099,
+          "following_count": 598,
+          "like_count": 4584,
+          "listed_count": 2,
+          "media_count": 185,
+          "tweet_count": 3220
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-22T09:10:56.000Z",
+        "description": "至聖棄辯-大道至簡 This evil one changed my Avatar @Octopus_Damasci and don't figure her gender, she's just an octopus",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 42,
+                "username": "Octopus_Damasci"
+              }
+            ]
+          }
+        },
+        "id": "1363778249277382656",
+        "is_identity_verified": false,
+        "location": "67.67km - Rattay, Bohemia",
+        "most_recent_tweet_id": "2126158454767161412",
+        "name": "يوانا بنت بيركشتاين(Joanna de Pirkstein)",
+        "pinned_tweet_id": "2054057274277302458",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363778249277382656/1795222972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125528190651179008/JRsDfFg4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 504,
+          "following_count": 554,
+          "like_count": 17299,
+          "listed_count": 0,
+          "media_count": 286,
+          "tweet_count": 9661
+        },
+        "url": "",
+        "username": "JuannaGillespy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T06:20:51.000Z",
+        "description": "对于枯叶来说，呼气如同狂风一样\n对于寒冬而言，碎裂同凝固并无不同\n转轮拉回，火光在孔隙中闪烁\n11年MtF/性别女🏳️‍⚧️/GAHT 30.04.26\n友跨跨女@Irosas_sub\n友顺跨女@Irosasmjau",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 81,
+                "username": "Irosas_sub"
+              },
+              {
+                "end": 108,
+                "start": 97,
+                "username": "Irosasmjau"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+pTT11Ynf_5VhO…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+pTT11Ynf_5VhODNh",
+                "start": 0,
+                "url": "https://t.co/DjTCwIJxcc"
+              }
+            ]
+          }
+        },
+        "id": "2090322811479027712",
+        "is_identity_verified": false,
+        "location": "Jinan",
+        "most_recent_tweet_id": "2126098891871572175",
+        "name": "Irosas 4.0🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2124387338637987860",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090322811479027712/1788028974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119397849175891968/Y9R08SNs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1347,
+          "following_count": 586,
+          "like_count": 3180,
+          "listed_count": 1,
+          "media_count": 187,
+          "tweet_count": 1166
+        },
+        "url": "https://t.co/DjTCwIJxcc",
+        "username": "Irosasmeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

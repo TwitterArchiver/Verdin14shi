@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106626242955063402",
+    "created_at": "2026-10-04T06:27:30.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T07:27:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106632282958360720"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1953488617151832064",
+          "start": 0,
+          "username": "Dxcksaus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106632282958360720",
+    "in_reply_to_user_id": "1953488617151832064",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106626242955063402",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dxcksaus 摸摸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106626242955063402",
+        "created_at": "2026-10-04T06:27:30.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T07:27:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106632282958360720"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1953488617151832064",
+              "start": 0,
+              "username": "Dxcksaus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106632282958360720",
+        "in_reply_to_user_id": "1953488617151832064",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106626242955063402",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dxcksaus 摸摸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1953488617151832064",
+        "conversation_id": "2106626242955063402",
+        "created_at": "2026-10-04T06:03:30.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T07:03:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106626242955063402"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106626242955063402",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "糖，碳酸钡，pr全被爹妈收了…\n还威胁要给我休学断资金甚至要扫地出门\n不是不想活只是很难找到足以支持我活下去的意义了…\n或许说我可以再忍一忍坚持到毕业再逃离\n那其实还是很遥远的，你也不知道接下来的这一段时间到底会怎么样，情况是会恶化还是好转\n更何况现在都觉得含糖晚了\n碳酸钡我还偷偷留着点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106632282958360720",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 689,
+          "like_count": 2627,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2177
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T16:09:32.000Z",
+        "description": "2010 | MtF🍥🏳️‍⚧️ | DIY | 重度社恐 |hrt: 26•9•12 | 不割不o | 主观唯心主义 | 不鉴证 | 电子噪声爱好者 |p主、曲师(艺名Dxcksaus)\n开学不常在线，消息可能不能及时查看\n生活乐观积极(真的吗) 只想好好活着.冲1000fo中.100%互fo,想找同类玩",
+        "id": "1953488617151832064",
+        "is_identity_verified": false,
+        "location": "重庆",
+        "most_recent_tweet_id": "2106629679037952363",
+        "name": "Yuta醬🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1953488617151832064/1788580583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096085007106514944/uThsr2TY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 618,
+          "following_count": 719,
+          "like_count": 1301,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 142
+        },
+        "url": "",
+        "username": "Dxcksaus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119055015021334528"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2119055029638447187",
+    "created_at": "2026-11-07T13:11:03.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:11:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119055029638447187"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/DkNzRTnnkn",
+          "end": 68,
+          "expanded_url": "https://x.com/Verdin14shi/status/2119055029638447187/photo/1",
+          "media_key": "3_2119055015021334528",
+          "start": 45,
+          "url": "https://t.co/DkNzRTnnkn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119055029638447187",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119055015021334528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "哈哈，不小心发出来了，刚刚打捞的琪露诺制冰机，电鳗发电机已经过时了，群里的小妹妹别联系我 https://t.co/DkNzRTnnkn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 648,
+        "media_key": "3_2119055015021334528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhlTxXbUAAPX3e.jpg",
+        "width": 488
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119055015021334528"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2119055029638447187",
+        "created_at": "2026-11-07T13:11:03.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:11:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119055029638447187"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DkNzRTnnkn",
+              "end": 68,
+              "expanded_url": "https://x.com/Verdin14shi/status/2119055029638447187/photo/1",
+              "media_key": "3_2119055015021334528",
+              "start": 45,
+              "url": "https://t.co/DkNzRTnnkn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119055029638447187",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119055015021334528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哈哈，不小心发出来了，刚刚打捞的琪露诺制冰机，电鳗发电机已经过时了，群里的小妹妹别联系我 https://t.co/DkNzRTnnkn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2119055029638447187",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 746,
+          "like_count": 3486,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 2666
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

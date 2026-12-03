@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2117828370394407380",
+    "created_at": "2026-11-22T09:43:03.000Z",
+    "display_text_range": [
+      24,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T10:43:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124438501857120383"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1993746165607866368",
+          "start": 0,
+          "username": "mnib113875"
+        },
+        {
+          "end": 23,
+          "id": "1558098506505539589",
+          "start": 12,
+          "username": "Frostwu260"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124438501857120383",
+    "in_reply_to_user_id": "1993746165607866368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124437946841358818",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mnib113875 @Frostwu260 妈妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1506,
+        "media_key": "3_2124437939392274432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuFDNTW4AAGn2Y.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2117828370394407380",
+        "created_at": "2026-11-22T09:43:03.000Z",
+        "display_text_range": [
+          24,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:43:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124438501857120383"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1993746165607866368",
+              "start": 0,
+              "username": "mnib113875"
+            },
+            {
+              "end": 23,
+              "id": "1558098506505539589",
+              "start": 12,
+              "username": "Frostwu260"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124438501857120383",
+        "in_reply_to_user_id": "1993746165607866368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124437946841358818",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mnib113875 @Frostwu260 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124437939392274432"
+          ]
+        },
+        "author_id": "1993746165607866368",
+        "conversation_id": "2117828370394407380",
+        "created_at": "2026-11-22T09:40:51.000Z",
+        "display_text_range": [
+          24,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:40:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124437946841358818"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1558098506505539589",
+              "start": 0,
+              "username": "Frostwu260"
+            },
+            {
+              "end": 24,
+              "id": "2040516492479823872",
+              "start": 12,
+              "username": "Verdin14shi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vUkmXLudXq",
+              "end": 48,
+              "expanded_url": "https://x.com/mnib113875/status/2124437946841358818/photo/1",
+              "media_key": "3_2124437939392274432",
+              "start": 25,
+              "url": "https://t.co/vUkmXLudXq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124437946841358818",
+        "in_reply_to_user_id": "1558098506505539589",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2124437939392274432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124419803460829451",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Frostwu260 @Verdin14shi https://t.co/vUkmXLudXq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2124438501857120383",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1008,
+          "following_count": 597,
+          "like_count": 4283,
+          "listed_count": 2,
+          "media_count": 180,
+          "tweet_count": 3053
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-26T18:18:49.000Z",
+        "description": "娘西皮的，骂的就是你们这帮狗娘养的支黑。当汉奸的我直接给你扔黄河里洗澡",
+        "id": "1993746165607866368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124438514406240519",
+        "name": "蒋介石🇹🇼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1993746165607866368/1793483528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116649446695972864/vVCpQ83H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 70,
+          "like_count": 1225,
+          "listed_count": 0,
+          "media_count": 196,
+          "tweet_count": 398
+        },
+        "url": "",
+        "username": "mnib113875",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-12T14:30:20.000Z",
+        "description": "伪人😇/探索世界中|厌男|厌女|厌蠢|厌人类|\n精神病|抽象|疯癫|毒舌|中立邪恶👿|乐子人👻|\n我挺想在这写点不为人知的日记的 可惜一直没搞定账号认证",
+        "id": "1558098506505539589",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2124419803460829451",
+        "name": "半死梧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1558098506505539589/1788038912",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093813073287041024/RSDBNvqJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 45,
+          "like_count": 4206,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 795
+        },
+        "url": "",
+        "username": "Frostwu260",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

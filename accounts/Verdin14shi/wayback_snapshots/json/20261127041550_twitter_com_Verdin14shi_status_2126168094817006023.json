@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126168094817006023",
+    "created_at": "2026-11-27T04:15:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T05:15:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126168094817006023"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2124108717130207233",
+          "start": 3,
+          "username": "mikunailong"
+        },
+        {
+          "end": 26,
+          "id": "2026283442259017729",
+          "start": 17,
+          "username": "bigjusir"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126168094817006023",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125776324514267316",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mikunailong: @bigjusir 毛岸英一生清贫和穷人一样同吃同住，看见蛋炒饭都眼馋:贪婪鬼，独裁者\n华盛顿富人家庭殴打黑人奴隶，把奴隶的牙打下来做成假牙给自己用:民主派，最自由\n我是真没明白反贼编故事为什么能越描越显得这个人清廉，还能觉得自己编的故事特别能…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126168094817006023",
+        "created_at": "2026-11-27T04:15:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126168094817006023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2124108717130207233",
+              "start": 3,
+              "username": "mikunailong"
+            },
+            {
+              "end": 26,
+              "id": "2026283442259017729",
+              "start": 17,
+              "username": "bigjusir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126168094817006023",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125776324514267316",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mikunailong: @bigjusir 毛岸英一生清贫和穷人一样同吃同住，看见蛋炒饭都眼馋:贪婪鬼，独裁者\n华盛顿富人家庭殴打黑人奴隶，把奴隶的牙打下来做成假牙给自己用:民主派，最自由\n我是真没明白反贼编故事为什么能越描越显得这个人清廉，还能觉得自己编的故事特别能…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124108717130207233",
+        "conversation_id": "2125611524266062229",
+        "created_at": "2026-11-26T02:19:05.000Z",
+        "display_text_range": [
+          10,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T03:19:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125776324514267316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2026283442259017729",
+              "start": 0,
+              "username": "bigjusir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125776324514267316",
+        "in_reply_to_user_id": "2026283442259017729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 8790,
+          "like_count": 155,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125611524266062229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bigjusir 毛岸英一生清贫和穷人一样同吃同住，看见蛋炒饭都眼馋:贪婪鬼，独裁者\n华盛顿富人家庭殴打黑人奴隶，把奴隶的牙打下来做成假牙给自己用:民主派，最自由\n我是真没明白反贼编故事为什么能越描越显得这个人清廉，还能觉得自己编的故事特别能撑的起他们的理论"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126168094817006023",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1098,
+          "following_count": 598,
+          "like_count": 4581,
+          "listed_count": 2,
+          "media_count": 185,
+          "tweet_count": 3217
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-21T11:55:30.000Z",
+        "description": "串子奶蛙爱评论，混沌中立左右摆，红蓝卫兵别拷打，你发唐话我认输",
+        "id": "2124108717130207233",
+        "is_identity_verified": false,
+        "location": "中国吉林省长春市",
+        "most_recent_tweet_id": "2126157177819996641",
+        "name": "奶龙第五帝国元首",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124108717130207233/1795412631",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125205212298362880/RMvszeYt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 94,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 1139
+        },
+        "url": "",
+        "username": "mikunailong",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T13:10:10.000Z",
+        "description": "内容创作者，二次元爱好者，时政评论",
+        "id": "2026283442259017729",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126164863466512771",
+        "name": "jusir",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026283442259017729/1783157974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026287531831259136/bziZOz9V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10599,
+          "following_count": 5099,
+          "like_count": 11982,
+          "listed_count": 32,
+          "media_count": 2208,
+          "tweet_count": 6967
+        },
+        "url": "",
+        "username": "bigjusir",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

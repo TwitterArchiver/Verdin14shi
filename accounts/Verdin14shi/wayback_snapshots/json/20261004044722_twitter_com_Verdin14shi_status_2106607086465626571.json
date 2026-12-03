@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106607066450472960"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106607086465626571",
+    "created_at": "2026-10-04T04:47:22.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T05:47:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106607086465626571"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "這項色盲測試會即時產生檢測圖，圖形與背景只有顏色不同，並依你的作答自動調整難度，分別測量紅、綠、藍三個顏色通道的敏感度，約 3 分鐘即可取得詳細的色覺分析報告。",
+          "display_url": "arealme.com/color-blindnes…",
+          "end": 23,
+          "expanded_url": "https://www.arealme.com/color-blindness-test/zh/",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2105551559786737664/AQP1zN08?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2105551559786737664/AQP1zN08?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 0,
+          "status": 200,
+          "title": "色盲測試 / 色弱測試 / 辨色力測試",
+          "unwound_url": "https://www.arealme.com/color-blindness-test/zh/",
+          "url": "https://t.co/iSNdLcKDjH"
+        },
+        {
+          "display_url": "pic.x.com/c9GtSrAZhz",
+          "end": 62,
+          "expanded_url": "https://x.com/Verdin14shi/status/2106607086465626571/photo/1",
+          "media_key": "3_2106607066450472960",
+          "start": 39,
+          "url": "https://t.co/c9GtSrAZhz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106607086465626571",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106607066450472960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/iSNdLcKDjH\n我从小分不清楚红色与黑色…… https://t.co/c9GtSrAZhz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2510,
+        "media_key": "3_2106607066450472960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwr9zUbsAAZ5au.jpg",
+        "width": 1156
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106607066450472960"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106607086465626571",
+        "created_at": "2026-10-04T04:47:22.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T05:47:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106607086465626571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "這項色盲測試會即時產生檢測圖，圖形與背景只有顏色不同，並依你的作答自動調整難度，分別測量紅、綠、藍三個顏色通道的敏感度，約 3 分鐘即可取得詳細的色覺分析報告。",
+              "display_url": "arealme.com/color-blindnes…",
+              "end": 23,
+              "expanded_url": "https://www.arealme.com/color-blindness-test/zh/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2105551559786737664/AQP1zN08?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2105551559786737664/AQP1zN08?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "色盲測試 / 色弱測試 / 辨色力測試",
+              "unwound_url": "https://www.arealme.com/color-blindness-test/zh/",
+              "url": "https://t.co/iSNdLcKDjH"
+            },
+            {
+              "display_url": "pic.x.com/c9GtSrAZhz",
+              "end": 62,
+              "expanded_url": "https://x.com/Verdin14shi/status/2106607086465626571/photo/1",
+              "media_key": "3_2106607066450472960",
+              "start": 39,
+              "url": "https://t.co/c9GtSrAZhz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106607086465626571",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106607066450472960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/iSNdLcKDjH\n我从小分不清楚红色与黑色…… https://t.co/c9GtSrAZhz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号里推）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 135,
+                "start": 123,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106607086465626571",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 688,
+          "like_count": 2614,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2173
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

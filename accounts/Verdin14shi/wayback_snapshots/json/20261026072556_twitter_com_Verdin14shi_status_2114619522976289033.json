@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114534368366706689"
+      ],
+      "media_source_tweet_id": [
+        "2114534381100671460"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2114619522976289033",
+    "created_at": "2026-10-26T07:25:56.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T08:25:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114619522976289033"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2088478337371160576",
+          "start": 3,
+          "username": "NovaUnsent404"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YaskMzzXl1",
+          "end": 63,
+          "expanded_url": "https://x.com/NovaUnsent404/status/2114534381100671460/photo/1",
+          "media_key": "3_2114534368366706689",
+          "start": 40,
+          "url": "https://t.co/YaskMzzXl1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114619522976289033",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114534368366706689"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114534381100671460",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NovaUnsent404: 我逃课不应该给我退钱吗，扣我平时分干嘛? https://t.co/YaskMzzXl1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1215,
+        "media_key": "3_2114534368366706689",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhVzgPaQAEyIBx.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114534368366706689"
+          ],
+          "media_source_tweet_id": [
+            "2114534381100671460"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2114619522976289033",
+        "created_at": "2026-10-26T07:25:56.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:25:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114619522976289033"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2088478337371160576",
+              "start": 3,
+              "username": "NovaUnsent404"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YaskMzzXl1",
+              "end": 63,
+              "expanded_url": "https://x.com/NovaUnsent404/status/2114534381100671460/photo/1",
+              "media_key": "3_2114534368366706689",
+              "start": 40,
+              "url": "https://t.co/YaskMzzXl1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114619522976289033",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114534368366706689"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114534381100671460",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NovaUnsent404: 我逃课不应该给我退钱吗，扣我平时分干嘛? https://t.co/YaskMzzXl1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114534368366706689"
+          ]
+        },
+        "author_id": "2088478337371160576",
+        "conversation_id": "2114534381100671460",
+        "created_at": "2026-10-26T01:47:37.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T02:47:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114534381100671460"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YaskMzzXl1",
+              "end": 44,
+              "expanded_url": "https://x.com/NovaUnsent404/status/2114534381100671460/photo/1",
+              "media_key": "3_2114534368366706689",
+              "start": 21,
+              "url": "https://t.co/YaskMzzXl1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114534381100671460",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114534368366706689"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 29716,
+          "like_count": 980,
+          "quote_count": 2,
+          "reply_count": 107,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "我逃课不应该给我退钱吗，扣我平时分干嘛? https://t.co/YaskMzzXl1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2114619522976289033",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 709,
+          "like_count": 3052,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2375
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T04:13:04.000Z",
+        "description": "Once a nova. Now just a fading light.",
+        "id": "2088478337371160576",
+        "is_identity_verified": true,
+        "location": "可观测宇宙超新星遗迹18A\n",
+        "most_recent_tweet_id": "2114618215997534251",
+        "name": "Nøva",
+        "pinned_tweet_id": "2110609382740476318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088478337371160576/1791944746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110234445697736704/Pejb3PUK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3243,
+          "following_count": 3749,
+          "like_count": 3091,
+          "listed_count": 0,
+          "media_count": 227,
+          "tweet_count": 3704
+        },
+        "url": "",
+        "username": "NovaUnsent404",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2118957563551367515",
+    "created_at": "2026-11-07T09:50:06.000Z",
+    "display_text_range": [
+      17,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T10:50:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119004458709623202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2107386235077685248",
+          "start": 0,
+          "username": "KillDie002ricee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119004458709623202",
+    "in_reply_to_user_id": "2107386235077685248",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118957563551367515",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KillDie002ricee 1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2118957563551367515",
+        "created_at": "2026-11-07T09:50:06.000Z",
+        "display_text_range": [
+          17,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:50:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119004458709623202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2107386235077685248",
+              "start": 0,
+              "username": "KillDie002ricee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119004458709623202",
+        "in_reply_to_user_id": "2107386235077685248",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118957563551367515",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KillDie002ricee 1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107386235077685248",
+        "conversation_id": "2118957563551367515",
+        "created_at": "2026-11-07T06:43:46.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T07:43:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118957563551367515"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118957563551367515",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1328,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 55,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "米嘉250fo抽奖喵！谢谢大家\n\n一等奖：10倍雌二醇凝胶一瓶\n\n二等奖：一杯奶茶×2（不超过30随便选喵）\n\n三等奖：13.14r×2\n\n截止11.11哦~关注米嘉且在此帖子下评论即可参与~谢谢喵~"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2119004458709623202",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 884,
+          "following_count": 743,
+          "like_count": 3457,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 2661
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-06T08:27:51.000Z",
+        "description": "最最喜欢的姐姐喵：@zaitianyu\nbirthday：2010.1.11｜INFP｜hrt：2026.7.21｜❤️来自你们｜\n可以叫我米嘉（我过去的名与未来的名）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "zaitianyu"
+              }
+            ]
+          }
+        },
+        "id": "2107386235077685248",
+        "is_identity_verified": false,
+        "location": "春风得意马蹄疾，一日看尽长安花",
+        "most_recent_tweet_id": "2118989704175792164",
+        "name": "禾舀·米嘉嘉🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2117668558385881519",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107386235077685248/1791299054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107392975332687872/TalqeLmM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 256,
+          "like_count": 363,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 320
+        },
+        "url": "",
+        "username": "KillDie002ricee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2107697619141046342",
+    "created_at": "2026-10-07T06:33:56.000Z",
+    "display_text_range": [
+      17,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T07:33:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107721067896971292"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2103857341032480768",
+          "start": 0,
+          "username": "serbestgazete16"
+        },
+        {
+          "end": 22,
+          "id": "1720665183188922368",
+          "start": 17,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107721067896971292",
+    "in_reply_to_user_id": "2103857341032480768",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107697619141046342",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@serbestgazete16 @grok 这是真的吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2107697593266360320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUALy0SWUAASci2.jpg",
+        "width": 2304
+      },
+      {
+        "height": 2733,
+        "media_key": "3_2107697612761509888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUALz86WsAAWaXd.jpg",
+        "width": 2733
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2107697619141046342",
+        "created_at": "2026-10-07T06:33:56.000Z",
+        "display_text_range": [
+          17,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:33:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107721067896971292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2103857341032480768",
+              "start": 0,
+              "username": "serbestgazete16"
+            },
+            {
+              "end": 22,
+              "id": "1720665183188922368",
+              "start": 17,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107721067896971292",
+        "in_reply_to_user_id": "2103857341032480768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107697619141046342",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@serbestgazete16 @grok 这是真的吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107697593266360320",
+            "3_2107697612761509888"
+          ]
+        },
+        "author_id": "2103857341032480768",
+        "conversation_id": "2107697619141046342",
+        "created_at": "2026-10-07T05:00:46.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:00:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107697619141046342"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uosbEA0GCj",
+              "end": 59,
+              "expanded_url": "https://x.com/serbestgazete16/status/2107697619141046342/photo/1",
+              "media_key": "3_2107697593266360320",
+              "start": 36,
+              "url": "https://t.co/uosbEA0GCj"
+            },
+            {
+              "display_url": "pic.x.com/uosbEA0GCj",
+              "end": 59,
+              "expanded_url": "https://x.com/serbestgazete16/status/2107697619141046342/photo/1",
+              "media_key": "3_2107697612761509888",
+              "start": 36,
+              "url": "https://t.co/uosbEA0GCj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107697619141046342",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2107697593266360320"
+          },
+          {
+            "media_key": "3_2107697612761509888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 178,
+          "impression_count": 151619,
+          "like_count": 2629,
+          "quote_count": 62,
+          "reply_count": 89,
+          "retweet_count": 95
+        },
+        "reply_settings": "everyone",
+        "text": "🔴 SONDAKİKA: Fransa Hükümeti düştü. https://t.co/uosbEA0GCj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2107721067896971292",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 768,
+          "following_count": 707,
+          "like_count": 2915,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 2281
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T14:45:48.000Z",
+        "description": "Gerçek ve Sansürsüz.",
+        "id": "2103857341032480768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107697619141046342",
+        "name": "Serbest Gazete",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103857341032480768/1790434812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103859073800101888/Qn5Z5ZBH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 6,
+          "like_count": 135,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 74
+        },
+        "url": "",
+        "username": "serbestgazete16",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2074224934159876096/aelorWHq_bigger.jpg",
+          "description": "SpaceXAI",
+          "url": "https://twitter.com/SpaceXAI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107721084254490810",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9145965,
+          "following_count": 4,
+          "like_count": 143,
+          "listed_count": 7743,
+          "media_count": 3988880,
+          "tweet_count": 139377943
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

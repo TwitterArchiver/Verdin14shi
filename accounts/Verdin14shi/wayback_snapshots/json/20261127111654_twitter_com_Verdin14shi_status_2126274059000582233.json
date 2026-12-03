@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2126259519692894557",
+    "created_at": "2026-11-27T11:16:54.000Z",
+    "display_text_range": [
+      17,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T12:16:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126274059000582233"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1451837616983212034",
+          "start": 0,
+          "username": "Caremi_official"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126274059000582233",
+    "in_reply_to_user_id": "1451837616983212034",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126271227618566150",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Caremi_official 但是中国不会像日本一样，日本产业过于单一了，而且发展瓶颈大，会比日本不前进的三十年好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2126259519692894557",
+        "created_at": "2026-11-27T11:16:54.000Z",
+        "display_text_range": [
+          17,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:16:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126274059000582233"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1451837616983212034",
+              "start": 0,
+              "username": "Caremi_official"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126274059000582233",
+        "in_reply_to_user_id": "1451837616983212034",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126271227618566150",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Caremi_official 但是中国不会像日本一样，日本产业过于单一了，而且发展瓶颈大，会比日本不前进的三十年好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1451837616983212034",
+        "conversation_id": "2126259519692894557",
+        "created_at": "2026-11-27T11:05:39.000Z",
+        "display_text_range": [
+          13,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:05:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126271227618566150"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126271227618566150",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126259519692894557",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi 别想了，参考日本失落的一代人。在历史的车轮面前你我只是发展的代价，至于谁享受了别问\n所以大家伙都开始知道毛主席为什么当年搞文革是正确的了，因为文革被打倒的那批人重新掌权以后就是这种德行"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN hsk5/EN B1学习中\n与孤鸿葬于冬，沥寒灰琗入土\n马克思人本主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 106,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2126274059000582233",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2125872120886341990",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1103,
+          "following_count": 589,
+          "like_count": 4594,
+          "listed_count": 2,
+          "media_count": 187,
+          "tweet_count": 3228
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-23T09:07:26.000Z",
+        "description": "is it fantasy?",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "114514.com",
+                "end": 23,
+                "expanded_url": "http://114514.com",
+                "start": 0,
+                "url": "https://t.co/nJVIP65q0B"
+              }
+            ]
+          }
+        },
+        "id": "1451837616983212034",
+        "is_identity_verified": false,
+        "location": "人民共和国",
+        "most_recent_tweet_id": "2126271227618566150",
+        "name": "Starboom",
+        "pinned_tweet_id": "2045898986788458852",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1451837616983212034/1711963842",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099504088664903680/lzM-78yQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59,
+          "following_count": 387,
+          "like_count": 7513,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 870
+        },
+        "url": "https://t.co/nJVIP65q0B",
+        "username": "Caremi_official",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

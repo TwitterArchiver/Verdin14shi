@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2107515112508490147",
+    "created_at": "2026-10-06T23:53:12.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T00:53:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107620217782411343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "755057897583804416",
+          "start": 0,
+          "username": "ProudSocialist"
+        },
+        {
+          "end": 21,
+          "id": "1720665183188922368",
+          "start": 16,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107620217782411343",
+    "in_reply_to_user_id": "755057897583804416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107515112508490147",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ProudSocialist @grok 这是真的吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 35548,
+        "height": 1920,
+        "media_key": "13_2107480094214103040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107480094214103040/img/a6xVoRvW89F1Isdy.jpg",
+        "public_metrics": {
+          "view_count": 3720116
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107480094214103040/vid/avc1/320x568/RMoiZcO_lxX8JA-j.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107480094214103040/vid/avc1/720x1280/eCgJOVOuzK1ux9K-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107480094214103040/pl/A-H7yxaXub7iA9NT.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107480094214103040/vid/avc1/1080x1920/A_ciMWq5SGxwpmBx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107480094214103040/vid/avc1/480x852/dYaJlnjndBCH1IrF.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2107515112508490147",
+        "created_at": "2026-10-06T23:53:12.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T00:53:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107620217782411343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "755057897583804416",
+              "start": 0,
+              "username": "ProudSocialist"
+            },
+            {
+              "end": 21,
+              "id": "1720665183188922368",
+              "start": 16,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107620217782411343",
+        "in_reply_to_user_id": "755057897583804416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107515112508490147",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ProudSocialist @grok 这是真的吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107480094214103040"
+          ],
+          "media_source_tweet_id": [
+            "2107481256753549454"
+          ]
+        },
+        "author_id": "755057897583804416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Progressive activist ",
+              "id": "1138075713309798400",
+              "name": "Ryan Knight "
+            }
+          }
+        ],
+        "conversation_id": "2107515112508490147",
+        "created_at": "2026-10-06T16:55:33.000Z",
+        "display_text_range": [
+          0,
+          185
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:55:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107515112508490147"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XyXc7AUz6d",
+              "end": 185,
+              "expanded_url": "https://x.com/enzorabouyy/status/2107481256753549454/video/1",
+              "media_key": "13_2107480094214103040",
+              "start": 162,
+              "url": "https://t.co/XyXc7AUz6d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107515112508490147",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2107480094214103040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2977,
+          "impression_count": 882438,
+          "like_count": 32215,
+          "quote_count": 396,
+          "reply_count": 918,
+          "retweet_count": 6150
+        },
+        "reply_settings": "everyone",
+        "text": "This has to be the video of the year. Bally Bagayoko who is the mayor of French city Saint-Denis shouts at police to “Stop!” and protects the student protesters. https://t.co/XyXc7AUz6d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2107620217782411343",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 765,
+          "following_count": 704,
+          "like_count": 2887,
+          "listed_count": 1,
+          "media_count": 110,
+          "tweet_count": 2270
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-18T15:13:26.000Z",
+        "description": "Independent socialist voice for a better world. Support my work on https://t.co/T4nOt08w09.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Patreon.com/AmpedUp",
+                "end": 90,
+                "expanded_url": "http://Patreon.com/AmpedUp",
+                "start": 67,
+                "url": "https://t.co/T4nOt08w09"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "patreon.com/AmpedUp",
+                "end": 23,
+                "expanded_url": "http://patreon.com/AmpedUp",
+                "start": 0,
+                "url": "https://t.co/HvktYk7jd3"
+              }
+            ]
+          }
+        },
+        "id": "755057897583804416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107607177389060379",
+        "name": "Power to the People ☭🕊",
+        "pinned_tweet_id": "2107106483783745606",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/755057897583804416/1604996000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074599909555142657/OUTDk4KE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 467364,
+          "following_count": 56564,
+          "like_count": 413543,
+          "listed_count": 2657,
+          "media_count": 7877,
+          "tweet_count": 101051
+        },
+        "url": "https://t.co/HvktYk7jd3",
+        "username": "ProudSocialist",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2074224934159876096/aelorWHq_bigger.jpg",
+          "description": "SpaceXAI",
+          "url": "https://twitter.com/SpaceXAI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107620233171087412",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9144971,
+          "following_count": 4,
+          "like_count": 143,
+          "listed_count": 7747,
+          "media_count": 3988245,
+          "tweet_count": 139327642
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

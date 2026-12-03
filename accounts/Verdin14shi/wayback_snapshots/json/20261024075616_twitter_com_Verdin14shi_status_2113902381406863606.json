@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113902371038539776"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2113902381406863606",
+    "created_at": "2026-10-24T07:56:16.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T08:56:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113902381406863606"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cotd8NSSWQ",
+          "end": 42,
+          "expanded_url": "https://x.com/Verdin14shi/status/2113902381406863606/photo/1",
+          "media_key": "3_2113902371038539776",
+          "start": 19,
+          "url": "https://t.co/cotd8NSSWQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113902381406863606",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113902371038539776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "遇到傻逼地方了，傻逼灰色博物馆广州店 https://t.co/cotd8NSSWQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2622,
+        "media_key": "3_2113902371038539776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVYXAaubsAAEjPS.jpg",
+        "width": 1966
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113902371038539776"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2113902381406863606",
+        "created_at": "2026-10-24T07:56:16.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:56:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113902381406863606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cotd8NSSWQ",
+              "end": 42,
+              "expanded_url": "https://x.com/Verdin14shi/status/2113902381406863606/photo/1",
+              "media_key": "3_2113902371038539776",
+              "start": 19,
+              "url": "https://t.co/cotd8NSSWQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113902381406863606",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113902371038539776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "遇到傻逼地方了，傻逼灰色博物馆广州店 https://t.co/cotd8NSSWQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n💗此账号为善良人格，不知何时病变\n😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2113902381406863606",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 771,
+          "following_count": 705,
+          "like_count": 3009,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 2341
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

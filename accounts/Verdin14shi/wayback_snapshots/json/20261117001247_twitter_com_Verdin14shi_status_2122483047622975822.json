@@ -1,0 +1,578 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122482971169153024",
+        "3_2122482981986275328",
+        "3_2122482990538444801",
+        "3_2122482999191355392",
+        "3_2122483007647043584",
+        "3_2122483017465880576",
+        "3_2122483028077539328",
+        "3_2122483036067692544"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122483047622975822",
+    "created_at": "2026-11-17T00:12:47.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T01:12:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122483047622975822"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/1",
+          "media_key": "3_2122482971169153024",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/2",
+          "media_key": "3_2122482981986275328",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/3",
+          "media_key": "3_2122482990538444801",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/4",
+          "media_key": "3_2122482999191355392",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/5",
+          "media_key": "3_2122483007647043584",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/6",
+          "media_key": "3_2122483017465880576",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/7",
+          "media_key": "3_2122483028077539328",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "pic.x.com/W312ZyXTfm",
+          "end": 23,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/8",
+          "media_key": "3_2122483036067692544",
+          "start": 0,
+          "url": "https://t.co/W312ZyXTfm"
+        },
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/amber_medusozoa/status/2122449477974057117",
+          "start": 24,
+          "url": "https://t.co/GgiJpqhatU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122483047622975822",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2122482971169153024"
+      },
+      {
+        "media_key": "3_2122482981986275328"
+      },
+      {
+        "media_key": "3_2122482990538444801"
+      },
+      {
+        "media_key": "3_2122482999191355392"
+      },
+      {
+        "media_key": "3_2122483007647043584"
+      },
+      {
+        "media_key": "3_2122483017465880576"
+      },
+      {
+        "media_key": "3_2122483028077539328"
+      },
+      {
+        "media_key": "3_2122483036067692544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122449477974057117",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/W312ZyXTfm https://t.co/GgiJpqhatU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1219,
+        "media_key": "3_2122482971169153024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTBFJaYAAiEj6.jpg",
+        "width": 870
+      },
+      {
+        "height": 785,
+        "media_key": "3_2122482981986275328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTBtcakAALrdM.jpg",
+        "width": 1080
+      },
+      {
+        "height": 914,
+        "media_key": "3_2122482990538444801",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTCNTaUAEWQUF.jpg",
+        "width": 915
+      },
+      {
+        "height": 1156,
+        "media_key": "3_2122482999191355392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTCtibQAA2x5Q.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1267,
+        "media_key": "3_2122483007647043584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTDNCa0AAjR97.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1269,
+        "media_key": "3_2122483017465880576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTDxnaYAASOIf.jpg",
+        "width": 1260
+      },
+      {
+        "height": 484,
+        "media_key": "3_2122483028077539328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTEZJbcAAipJm.jpg",
+        "width": 506
+      },
+      {
+        "height": 484,
+        "media_key": "3_2122483036067692544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSTE26bgAAHTgK.jpg",
+        "width": 440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122482971169153024",
+            "3_2122482981986275328",
+            "3_2122482990538444801",
+            "3_2122482999191355392",
+            "3_2122483007647043584",
+            "3_2122483017465880576",
+            "3_2122483028077539328",
+            "3_2122483036067692544"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122483047622975822",
+        "created_at": "2026-11-17T00:12:47.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:12:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122483047622975822"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/1",
+              "media_key": "3_2122482971169153024",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/2",
+              "media_key": "3_2122482981986275328",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/3",
+              "media_key": "3_2122482990538444801",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/4",
+              "media_key": "3_2122482999191355392",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/5",
+              "media_key": "3_2122483007647043584",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/6",
+              "media_key": "3_2122483017465880576",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/7",
+              "media_key": "3_2122483028077539328",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "pic.x.com/W312ZyXTfm",
+              "end": 23,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122483047622975822/photo/8",
+              "media_key": "3_2122483036067692544",
+              "start": 0,
+              "url": "https://t.co/W312ZyXTfm"
+            },
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2122449477974057117",
+              "start": 24,
+              "url": "https://t.co/GgiJpqhatU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122483047622975822",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122482971169153024"
+          },
+          {
+            "media_key": "3_2122482981986275328"
+          },
+          {
+            "media_key": "3_2122482990538444801"
+          },
+          {
+            "media_key": "3_2122482999191355392"
+          },
+          {
+            "media_key": "3_2122483007647043584"
+          },
+          {
+            "media_key": "3_2122483017465880576"
+          },
+          {
+            "media_key": "3_2122483028077539328"
+          },
+          {
+            "media_key": "3_2122483036067692544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122449477974057117",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/W312ZyXTfm https://t.co/GgiJpqhatU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035882965671215104",
+        "conversation_id": "2122449477974057117",
+        "created_at": "2026-11-16T21:59:23.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T22:59:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122449477974057117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/frycarrot_chan…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/frycarrot_chan/status/2122317566089842729",
+              "start": 15,
+              "url": "https://t.co/K4EKGD8aoS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122449477974057117",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 552,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122317566089842729",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最会下载steam的性别来了 https://t.co/K4EKGD8aoS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122483047622975822",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 955,
+          "following_count": 575,
+          "like_count": 3862,
+          "listed_count": 1,
+          "media_count": 165,
+          "tweet_count": 2864
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✶ #ts #mtf 175cm 55kg\n❦ @noaayoyaoaya / ✦ @amber_toffee",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 37,
+                "start": 24,
+                "username": "noaayoyaoaya"
+              },
+              {
+                "end": 55,
+                "start": 42,
+                "username": "amber_toffee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🇨🇦 trt /🏳️‍⚧️☭ /🚪$50",
+        "most_recent_tweet_id": "2122475242501157318",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13349,
+          "following_count": 1568,
+          "like_count": 15552,
+          "listed_count": 28,
+          "media_count": 617,
+          "tweet_count": 9069
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

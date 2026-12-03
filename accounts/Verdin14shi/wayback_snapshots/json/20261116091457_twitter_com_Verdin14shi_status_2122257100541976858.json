@@ -1,0 +1,435 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122257030828466176",
+        "3_2122257038541750273",
+        "3_2122257046632599552",
+        "3_2122257055516172288",
+        "3_2122257063564996608",
+        "3_2122257071819395072",
+        "3_2122257079914393600",
+        "3_2122257088902803456"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122257100541976858",
+    "created_at": "2026-11-16T09:14:57.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T10:14:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122257100541976858"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/1",
+          "media_key": "3_2122257030828466176",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        },
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/2",
+          "media_key": "3_2122257038541750273",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        },
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/3",
+          "media_key": "3_2122257046632599552",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        },
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/4",
+          "media_key": "3_2122257055516172288",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        },
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/5",
+          "media_key": "3_2122257063564996608",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        },
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/6",
+          "media_key": "3_2122257071819395072",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        },
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/7",
+          "media_key": "3_2122257079914393600",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        },
+        {
+          "display_url": "pic.x.com/MOM8x7fIN2",
+          "end": 165,
+          "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/8",
+          "media_key": "3_2122257088902803456",
+          "start": 142,
+          "url": "https://t.co/MOM8x7fIN2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122257100541976858",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122257030828466176"
+      },
+      {
+        "media_key": "3_2122257038541750273"
+      },
+      {
+        "media_key": "3_2122257046632599552"
+      },
+      {
+        "media_key": "3_2122257055516172288"
+      },
+      {
+        "media_key": "3_2122257063564996608"
+      },
+      {
+        "media_key": "3_2122257071819395072"
+      },
+      {
+        "media_key": "3_2122257079914393600"
+      },
+      {
+        "media_key": "3_2122257088902803456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "以热爱祖国为荣、以危害祖国为耻\n以服务人民为荣、以背离人民为耻\n以崇尚科学为荣、以愚昧无知为耻\n以辛勤劳动为荣、以好逸恶劳为耻\n以团结互助为荣、以损人利己为耻\n以诚实守信为荣、以见利忘义为耻\n以遵纪守法为荣、以违法乱纪为耻\n以艰苦奋斗为荣、以骄奢淫逸为耻\n八荣八耻是我觉得不赖的口号\n至少作为一个马列主义者在客观上确实应该全部遵守"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "以热爱祖国为荣、以危害祖国为耻\n以服务人民为荣、以背离人民为耻\n以崇尚科学为荣、以愚昧无知为耻\n以辛勤劳动为荣、以好逸恶劳为耻\n以团结互助为荣、以损人利己为耻\n以诚实守信为荣、以见利忘义为耻\n以遵纪守法为荣、以违法乱纪为耻\n以艰苦奋斗为荣、以骄奢淫逸为耻\n八荣八耻是我觉得不赖的口号 https://t.co/MOM8x7fIN2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1117,
+        "media_key": "3_2122257030828466176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFhnybIAA-g3a.jpg",
+        "width": 800
+      },
+      {
+        "height": 1093,
+        "media_key": "3_2122257038541750273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFiEhagAEdR9R.jpg",
+        "width": 800
+      },
+      {
+        "height": 1111,
+        "media_key": "3_2122257046632599552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFiiqbEAAVzNJ.jpg",
+        "width": 800
+      },
+      {
+        "height": 1099,
+        "media_key": "3_2122257055516172288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFjDwboAA8Dnu.jpg",
+        "width": 800
+      },
+      {
+        "height": 1114,
+        "media_key": "3_2122257063564996608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFjhva8AA5e4S.jpg",
+        "width": 800
+      },
+      {
+        "height": 1114,
+        "media_key": "3_2122257071819395072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFkAfbEAAjpK9.jpg",
+        "width": 800
+      },
+      {
+        "height": 1107,
+        "media_key": "3_2122257079914393600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFkepa8AASNT4.jpg",
+        "width": 800
+      },
+      {
+        "height": 1107,
+        "media_key": "3_2122257088902803456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPFlAIbMAA4dWQ.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122257030828466176",
+            "3_2122257038541750273",
+            "3_2122257046632599552",
+            "3_2122257055516172288",
+            "3_2122257063564996608",
+            "3_2122257071819395072",
+            "3_2122257079914393600",
+            "3_2122257088902803456"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122257100541976858",
+        "created_at": "2026-11-16T09:14:57.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T10:14:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122257100541976858"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/1",
+              "media_key": "3_2122257030828466176",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            },
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/2",
+              "media_key": "3_2122257038541750273",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            },
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/3",
+              "media_key": "3_2122257046632599552",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            },
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/4",
+              "media_key": "3_2122257055516172288",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            },
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/5",
+              "media_key": "3_2122257063564996608",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            },
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/6",
+              "media_key": "3_2122257071819395072",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            },
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/7",
+              "media_key": "3_2122257079914393600",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            },
+            {
+              "display_url": "pic.x.com/MOM8x7fIN2",
+              "end": 165,
+              "expanded_url": "https://x.com/Verdin14shi/status/2122257100541976858/photo/8",
+              "media_key": "3_2122257088902803456",
+              "start": 142,
+              "url": "https://t.co/MOM8x7fIN2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122257100541976858",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122257030828466176"
+          },
+          {
+            "media_key": "3_2122257038541750273"
+          },
+          {
+            "media_key": "3_2122257046632599552"
+          },
+          {
+            "media_key": "3_2122257055516172288"
+          },
+          {
+            "media_key": "3_2122257063564996608"
+          },
+          {
+            "media_key": "3_2122257071819395072"
+          },
+          {
+            "media_key": "3_2122257079914393600"
+          },
+          {
+            "media_key": "3_2122257088902803456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "以热爱祖国为荣、以危害祖国为耻\n以服务人民为荣、以背离人民为耻\n以崇尚科学为荣、以愚昧无知为耻\n以辛勤劳动为荣、以好逸恶劳为耻\n以团结互助为荣、以损人利己为耻\n以诚实守信为荣、以见利忘义为耻\n以遵纪守法为荣、以违法乱纪为耻\n以艰苦奋斗为荣、以骄奢淫逸为耻\n八荣八耻是我觉得不赖的口号\n至少作为一个马列主义者在客观上确实应该全部遵守"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "以热爱祖国为荣、以危害祖国为耻\n以服务人民为荣、以背离人民为耻\n以崇尚科学为荣、以愚昧无知为耻\n以辛勤劳动为荣、以好逸恶劳为耻\n以团结互助为荣、以损人利己为耻\n以诚实守信为荣、以见利忘义为耻\n以遵纪守法为荣、以违法乱纪为耻\n以艰苦奋斗为荣、以骄奢淫逸为耻\n八荣八耻是我觉得不赖的口号 https://t.co/MOM8x7fIN2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122257100541976858",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 950,
+          "following_count": 734,
+          "like_count": 3848,
+          "listed_count": 1,
+          "media_count": 163,
+          "tweet_count": 2857
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

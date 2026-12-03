@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116405108988887040"
+      ],
+      "media_source_tweet_id": [
+        "2116405263364149486"
+      ]
+    },
+    "author_id": "2040516492479823872",
+    "conversation_id": "2116730575419756570",
+    "created_at": "2026-11-01T03:14:30.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T04:14:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116730575419756570"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2116162653316055040",
+          "start": 3,
+          "username": "kufhy5l"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TIrfP0m0Md",
+          "end": 49,
+          "expanded_url": "https://x.com/kufhy5l/status/2116405263364149486/video/1",
+          "media_key": "13_2116405108988887040",
+          "start": 26,
+          "url": "https://t.co/TIrfP0m0Md"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116730575419756570",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2116405108988887040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116405263364149486",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kufhy5l: 清醒点，不要被蛆给洗脑了 https://t.co/TIrfP0m0Md"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 31277,
+        "height": 1280,
+        "media_key": "13_2116405108988887040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116405108988887040/img/rzVwwCbp98qNCcUx.jpg",
+        "public_metrics": {
+          "view_count": 130277
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116405108988887040/vid/avc1/320x568/Iy7zm0Fqhx9GVa-0.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116405108988887040/vid/avc1/480x852/Iz5MYepb60ayFp_v.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116405108988887040/vid/avc1/720x1280/lFcPDiKQmfeDWoBo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116405108988887040/pl/u5lOFq5DmHJoRphQ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116405108988887040"
+          ],
+          "media_source_tweet_id": [
+            "2116405263364149486"
+          ]
+        },
+        "author_id": "2040516492479823872",
+        "conversation_id": "2116730575419756570",
+        "created_at": "2026-11-01T03:14:30.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:14:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116730575419756570"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2116162653316055040",
+              "start": 3,
+              "username": "kufhy5l"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TIrfP0m0Md",
+              "end": 49,
+              "expanded_url": "https://x.com/kufhy5l/status/2116405263364149486/video/1",
+              "media_key": "13_2116405108988887040",
+              "start": 26,
+              "url": "https://t.co/TIrfP0m0Md"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116730575419756570",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116405108988887040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116405263364149486",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kufhy5l: 清醒点，不要被蛆给洗脑了 https://t.co/TIrfP0m0Md"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116405108988887040"
+          ]
+        },
+        "author_id": "2116162653316055040",
+        "conversation_id": "2116405263364149486",
+        "created_at": "2026-10-31T05:41:50.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:41:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116405263364149486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TIrfP0m0Md",
+              "end": 36,
+              "expanded_url": "https://x.com/kufhy5l/status/2116405263364149486/video/1",
+              "media_key": "13_2116405108988887040",
+              "start": 13,
+              "url": "https://t.co/TIrfP0m0Md"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116405263364149486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116405108988887040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 156,
+          "impression_count": 224273,
+          "like_count": 4150,
+          "quote_count": 3,
+          "reply_count": 448,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "清醒点，不要被蛆给洗脑了 https://t.co/TIrfP0m0Md"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2116730575419756570",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 789,
+          "following_count": 711,
+          "like_count": 3211,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 2521
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-30T13:41:02.000Z",
+        "description": "",
+        "id": "2116162653316055040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116590205625126950",
+        "name": "红色",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116202488290521090/PlLVqApl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36,
+          "following_count": 1,
+          "like_count": 27,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 42
+        },
+        "url": "",
+        "username": "kufhy5l",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

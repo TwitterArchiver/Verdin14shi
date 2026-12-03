@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2122781073100927053",
+    "created_at": "2026-11-18T00:57:30.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:57:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122856689447940538"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1872183326938890240",
+          "start": 0,
+          "username": "baidie0219"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122856689447940538",
+    "in_reply_to_user_id": "1872183326938890240",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122781073100927053",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@baidie0219 我也是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2122781073100927053",
+        "created_at": "2026-11-18T00:57:30.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122856689447940538"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1872183326938890240",
+              "start": 0,
+              "username": "baidie0219"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122856689447940538",
+        "in_reply_to_user_id": "1872183326938890240",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122781073100927053",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@baidie0219 我也是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1872183326938890240",
+        "conversation_id": "2122781073100927053",
+        "created_at": "2026-11-17T19:57:01.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:57:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122781073100927053"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122781073100927053",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 314,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我喜欢你们呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2122856689447940538",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 553,
+          "like_count": 3947,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 2900
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-26T07:31:36.000Z",
+        "description": "LGBTQIA全友好🏳️‍🌈无性恋无浪漫🏳️‍⚧️AFAB跨性别 FTM/FTX/demiboy 把自己当小男孩看 偏好男性/非二元称呼和性别代词 | 出生09.02.19 | HRT还没吃（调整饮食准备吃中） | 半个家长党 | 不见证不割不od | 欢迎随时来找我闲聊or吐黑泥 | 然后温影是我妈妈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/baidie0219/bit",
+                "end": 23,
+                "expanded_url": "https://ngl.link/baidie0219/bit",
+                "start": 0,
+                "url": "https://t.co/nmQZBehCsY"
+              }
+            ]
+          }
+        },
+        "id": "1872183326938890240",
+        "is_identity_verified": false,
+        "location": "广东广州/佛山",
+        "most_recent_tweet_id": "2122806617800663449",
+        "name": "🏳️‍⚧️蓝孝子",
+        "pinned_tweet_id": "2122317525195399460",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1872183326938890240/1794588691",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122497224940875776/Kw_fTHmn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 222,
+          "following_count": 182,
+          "like_count": 3017,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 640
+        },
+        "url": "https://t.co/nmQZBehCsY",
+        "username": "baidie0219",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

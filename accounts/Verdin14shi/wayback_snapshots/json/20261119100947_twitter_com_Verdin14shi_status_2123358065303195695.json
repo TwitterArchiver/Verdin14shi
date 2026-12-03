@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2123293554189766827",
+    "created_at": "2026-11-19T10:09:47.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T11:09:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123358065303195695"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2123162568332087296",
+          "start": 0,
+          "username": "Shizuki202611"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123358065303195695",
+    "in_reply_to_user_id": "2123162568332087296",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123293554189766827",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shizuki202611 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1286,
+        "media_key": "3_2123293535570997249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd0OI2XsAE_S39.jpg",
+        "width": 1024
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123293535562530816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd0OI0WgAA5S2O.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2123293554189766827",
+        "created_at": "2026-11-19T10:09:47.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:09:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123358065303195695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2123162568332087296",
+              "start": 0,
+              "username": "Shizuki202611"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123358065303195695",
+        "in_reply_to_user_id": "2123162568332087296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123293554189766827",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shizuki202611 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123293535570997249",
+            "3_2123293535562530816"
+          ]
+        },
+        "author_id": "2123162568332087296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123293554189766827",
+        "created_at": "2026-11-19T05:53:26.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:53:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123293554189766827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N60nNS6CN2",
+              "end": 146,
+              "expanded_url": "https://x.com/Shizuki202611/status/2123293554189766827/photo/1",
+              "media_key": "3_2123293535570997249",
+              "start": 123,
+              "url": "https://t.co/N60nNS6CN2"
+            },
+            {
+              "display_url": "pic.x.com/N60nNS6CN2",
+              "end": 146,
+              "expanded_url": "https://x.com/Shizuki202611/status/2123293554189766827/photo/2",
+              "media_key": "3_2123293535562530816",
+              "start": 123,
+              "url": "https://t.co/N60nNS6CN2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123293554189766827",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123293535570997249"
+          },
+          {
+            "media_key": "3_2123293535562530816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 875,
+          "like_count": 45,
+          "quote_count": 1,
+          "reply_count": 30,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "求巡回互关🥲🥲我是 shizuki\n开个小抽奖 我除了烂命一条和药什么也没有\n需要转赞评+关注\n一等奖：iso \n二等奖：一盒普瑞巴林（150mg）\n三等奖：一盒愈美片（两板）\n四等奖：5.2 ×10\n只希望我的号不要再被炸 登录不上去无法开奖 https://t.co/N60nNS6CN2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN 天残党(发育超早)\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 122,
+                "start": 110,
+                "username": "Hoshineyosa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yosasky.com",
+                "end": 23,
+                "expanded_url": "http://yosasky.com",
+                "start": 0,
+                "url": "https://t.co/U9RwtarjiQ"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2123358065303195695",
+        "name": "Hoshineyosa🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 566,
+          "like_count": 4040,
+          "listed_count": 2,
+          "media_count": 171,
+          "tweet_count": 2959
+        },
+        "url": "https://t.co/U9RwtarjiQ",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-18T21:15:22.000Z",
+        "description": "🚪52/88/188/520/888 常驻珠三角 \n 需要线下非绿请 dm 1888 起 \n最大爱好是打偶像梦幻祭 \n巡回互关中 欢迎 oder 互关",
+        "id": "2123162568332087296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123357520408215631",
+        "name": "Shizukiki",
+        "pinned_tweet_id": "2123293554189766827",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123162568332087296/1795069560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123163243040460800/1puw2vQg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 73,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 19
+        },
+        "url": "",
+        "username": "Shizuki202611",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

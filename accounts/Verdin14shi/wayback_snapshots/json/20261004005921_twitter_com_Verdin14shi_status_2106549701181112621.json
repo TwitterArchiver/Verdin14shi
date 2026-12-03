@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106537624425124276",
+    "created_at": "2026-10-04T00:59:21.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T01:59:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106549701181112621"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1801504752968339456",
+          "start": 0,
+          "username": "JianW61254"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106549701181112621",
+    "in_reply_to_user_id": "1801504752968339456",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106537624425124276",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JianW61254 抱抱……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106537624425124276",
+        "created_at": "2026-10-04T00:59:21.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T01:59:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106549701181112621"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1801504752968339456",
+              "start": 0,
+              "username": "JianW61254"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106549701181112621",
+        "in_reply_to_user_id": "1801504752968339456",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106537624425124276",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JianW61254 抱抱……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1801504752968339456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Family and Life Stages",
+              "id": "864925500627484672",
+              "name": "Family and life stages"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Dads",
+              "id": "847545883637891072",
+              "name": "Fatherhood"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Dads",
+              "id": "847545883637891072",
+              "name": "Fatherhood"
+            }
+          }
+        ],
+        "conversation_id": "2106537624425124276",
+        "created_at": "2026-10-04T00:11:21.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T01:11:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106537624425124276"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106537624425124276",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "昨晚上床没睡着就听到了父母的谈话\n父：我今晚就睡沙发了\n母：别人讲你不听，你晚上要腰疼的\n母：你看看你满脸褶子，将来你儿子结婚上台不好看\n…\n\n我这样做真的对的起家人吗，虽然嘴上会说我决定好的事情没人拦得住，但是愧疚感真的太致命了。希望时间能照顾好我的父母吧，这可能是最后几次陪家里人了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 66,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨晚上床没睡着就听到了父母的谈话\n父：我今晚就睡沙发了\n母：别人讲你不听，你晚上要腰疼的\n母：你看看你满脸褶子，将来你儿子结婚上台不好看\n…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号里推）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 135,
+                "start": 123,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106549701181112621",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 717,
+          "following_count": 684,
+          "like_count": 2541,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 2153
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-14T06:39:51.000Z",
+        "description": "06 mtf | ZJU-CS(SE) 在读| infj\nLinux / VLM model / math\n含糖 | 🍥 | 🏳️‍⚧️\n博客持续运营中……",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shanchui.cc",
+                "end": 23,
+                "expanded_url": "https://shanchui.cc",
+                "start": 0,
+                "url": "https://t.co/Oa05J9JQ1g"
+              }
+            ]
+          }
+        },
+        "id": "1801504752968339456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106537624425124276",
+        "name": "yamabuki 山吹 🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801504752968339456/1784965752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080837948677984256/-JOmfV4o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 408,
+          "following_count": 445,
+          "like_count": 123,
+          "listed_count": 2,
+          "media_count": 31,
+          "tweet_count": 310
+        },
+        "url": "https://t.co/Oa05J9JQ1g",
+        "username": "JianW61254",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

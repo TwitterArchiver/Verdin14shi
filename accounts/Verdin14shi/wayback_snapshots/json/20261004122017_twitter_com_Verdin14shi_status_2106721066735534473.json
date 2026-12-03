@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2106542975371129189",
+    "created_at": "2026-10-04T12:20:17.000Z",
+    "display_text_range": [
+      22,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T13:20:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106721066735534473"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2008034704134754304",
+          "start": 0,
+          "username": "kk2b2t"
+        },
+        {
+          "end": 21,
+          "id": "1699985068721082368",
+          "start": 8,
+          "username": "RX_Xron28390"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106721066735534473",
+    "in_reply_to_user_id": "2008034704134754304",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106717287478964241",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kk2b2t @RX_Xron28390 是哦，我确实有ptsd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106542975371129189",
+        "created_at": "2026-10-04T12:20:17.000Z",
+        "display_text_range": [
+          22,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106721066735534473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2008034704134754304",
+              "start": 0,
+              "username": "kk2b2t"
+            },
+            {
+              "end": 21,
+              "id": "1699985068721082368",
+              "start": 8,
+              "username": "RX_Xron28390"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106721066735534473",
+        "in_reply_to_user_id": "2008034704134754304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106717287478964241",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kk2b2t @RX_Xron28390 是哦，我确实有ptsd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2008034704134754304",
+        "conversation_id": "2106542975371129189",
+        "created_at": "2026-10-04T12:05:16.000Z",
+        "display_text_range": [
+          27,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:05:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106717287478964241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040516492479823872",
+              "start": 0,
+              "username": "Verdin14shi"
+            },
+            {
+              "end": 26,
+              "id": "1699985068721082368",
+              "start": 13,
+              "username": "RX_Xron28390"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106717287478964241",
+        "in_reply_to_user_id": "2040516492479823872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106556027265327340",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Verdin14shi @RX_Xron28390 ...接受过专业心理治疗吗？伴复杂创伤应激？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106721066735534473",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 723,
+          "following_count": 690,
+          "like_count": 2678,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2197
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-05T04:36:05.000Z",
+        "description": "...",
+        "id": "2008034704134754304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106717489380180199",
+        "name": "k k",
+        "pinned_tweet_id": "2106271968832135351",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008034704134754304/1787164203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090691783026192384/u_tkipf9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 146,
+          "like_count": 10934,
+          "listed_count": 3,
+          "media_count": 1480,
+          "tweet_count": 11409
+        },
+        "url": "",
+        "username": "kk2b2t",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-08T03:16:52.000Z",
+        "description": "17岁在美宾洲男高/德拉无疑是美味的😋/战雷elb🇷🇺/apex/kards/崩/舟/洲/BF/卡丘\n精罗，但是罗斯也是罗，绿罗也是罗，萝卜也是罗（\n蓝标会回fo的，或者私信。鉴证打咩",
+        "id": "1699985068721082368",
+        "is_identity_verified": false,
+        "location": "凡爾登，378號高地陣地，1916",
+        "most_recent_tweet_id": "2106600899187544274",
+        "name": "𝑇𝑦𝑟 𝑉𝑜𝑛 𝑊𝑒𝑙𝑡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699985068721082368/1772490472",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061669969558147072/IWw1uzlk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2066,
+          "following_count": 574,
+          "like_count": 15900,
+          "listed_count": 5,
+          "media_count": 1860,
+          "tweet_count": 11607
+        },
+        "url": "",
+        "username": "RX_Xron28390",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

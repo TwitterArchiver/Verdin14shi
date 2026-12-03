@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2114553251068862764",
+    "created_at": "2026-10-26T03:02:36.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T04:02:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114553251068862764"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1395849229868879873",
+          "start": 3,
+          "username": "devxlsuzzy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114553251068862764",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 350
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114449140755132917",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @devxlsuzzy: se lula ganhar vou postar nudes todo dia ate 2030"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2114553251068862764",
+        "created_at": "2026-10-26T03:02:36.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:02:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114553251068862764"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1395849229868879873",
+              "start": 3,
+              "username": "devxlsuzzy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114553251068862764",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 350
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114449140755132917",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @devxlsuzzy: se lula ganhar vou postar nudes todo dia ate 2030"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1395849229868879873",
+        "conversation_id": "2114449140755132917",
+        "created_at": "2026-10-25T20:08:54.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T21:08:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114449140755132917"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114449140755132917",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4293,
+          "impression_count": 780849,
+          "like_count": 18727,
+          "quote_count": 75,
+          "reply_count": 732,
+          "retweet_count": 350
+        },
+        "reply_settings": "everyone",
+        "text": "se lula ganhar vou postar nudes todo dia ate 2030"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  \n🦈175l63kg \n🩷双/mtf/intp   \n🏠烟台入 青岛上学 \n📔CN/EN\n就算被砍掉头颅，也要拿起大刀朝资本砍去\n实践为真，以人为本\n🛠️马克思人本主义\n神秘人格（小号）@Hoshineyosa\n裡推@Lovelyhoshine\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 115,
+                "username": "Hoshineyosa"
+              },
+              {
+                "end": 144,
+                "start": 130,
+                "username": "Lovelyhoshine"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2114553251068862764",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 776,
+          "following_count": 709,
+          "like_count": 3047,
+          "listed_count": 0,
+          "media_count": 119,
+          "tweet_count": 2371
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-21T21:09:33.000Z",
+        "description": "𑣲⋆｡˚  única conta oficial 🍥 | clica no link embaixo e vem ver mais o que eu faço rsrs — ᨳଓ .",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "allmylinks.com/devilsuzzy",
+                "end": 23,
+                "expanded_url": "https://allmylinks.com/devilsuzzy",
+                "start": 0,
+                "url": "https://t.co/LOa0GupyQA"
+              }
+            ]
+          }
+        },
+        "id": "1395849229868879873",
+        "is_identity_verified": false,
+        "location": "Brasil",
+        "most_recent_tweet_id": "2114513760719151342",
+        "name": "𝐬𝐮𝐳𝐲 💋",
+        "pinned_tweet_id": "1954321200722919580",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1395849229868879873/1790654474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009770018704117760/qjCwN1pb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61693,
+          "following_count": 98,
+          "like_count": 12291,
+          "listed_count": 94,
+          "media_count": 134,
+          "tweet_count": 5380
+        },
+        "url": "https://t.co/LOa0GupyQA",
+        "username": "devxlsuzzy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2040516492479823872",
+    "conversation_id": "2118900044900524470",
+    "created_at": "2026-11-07T02:55:12.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T03:55:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118900044900524470"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ygsmdxh/status…",
+          "end": 118,
+          "expanded_url": "https://twitter.com/ygsmdxh/status/2118544042447524130",
+          "start": 95,
+          "url": "https://t.co/IukPXHIdcz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118900044900524470",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118544042447524130",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "妈的一早晨看到这我真不行了，抛开阶级直接说男女矛盾都是耍流氓，顺直无论男女能不能都图图了😅😅😅\n他妈的顺直男我们骂的最狠了，你意淫啥呢臭顺直，只会玩弄你拿弱智女拳理论抛开阶级理论不谈🤣🤣🤣 https://t.co/IukPXHIdcz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2118900044900524470",
+        "created_at": "2026-11-07T02:55:12.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T03:55:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118900044900524470"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ygsmdxh/status…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/ygsmdxh/status/2118544042447524130",
+              "start": 95,
+              "url": "https://t.co/IukPXHIdcz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118900044900524470",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118544042447524130",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "妈的一早晨看到这我真不行了，抛开阶级直接说男女矛盾都是耍流氓，顺直无论男女能不能都图图了😅😅😅\n他妈的顺直男我们骂的最狠了，你意淫啥呢臭顺直，只会玩弄你拿弱智女拳理论抛开阶级理论不谈🤣🤣🤣 https://t.co/IukPXHIdcz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079431751332757504",
+        "conversation_id": "2118310381798240591",
+        "created_at": "2026-11-06T03:20:35.000Z",
+        "display_text_range": [
+          30,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T04:20:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118544042447524130"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            },
+            {
+              "end": 29,
+              "id": "1757076114739003392",
+              "start": 14,
+              "username": "SheilaBank7509"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118544042447524130",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 10364,
+          "like_count": 142,
+          "quote_count": 5,
+          "reply_count": 18,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118528152024776802",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 @SheilaBank7509 压迫你们和造成你们这般处境的是性别男的人，望周知。如果不是他们各种犯罪闹事骚扰女人让女人感到很不安全，谁闲着没事举报你？不去骂真正造成这种后果的男人，只敢骂女人，跨子真是太飒了😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 Hrt🍥：2026/09/13  🦈175l63kg \n双/mtf/infp   \n🏠烟台入 青岛上学 \n📔CN/EN\n与孤鸿葬于冬，沥寒灰琗入土\n容易精神失常的马列主义者\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜\n逃离人间，逃避现实",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2118900044900524470",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 742,
+          "like_count": 3439,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 2649
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T05:03:45.000Z",
+        "description": "",
+        "id": "2079431751332757504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118739206755561588",
+        "name": "moon",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079431751332757504/1785086073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081427655094890496/LB2XRtdH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 26,
+          "like_count": 1827,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 768
+        },
+        "url": "",
+        "username": "ygsmdxh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2118895978665386254",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2137,
+          "following_count": 1210,
+          "like_count": 3766,
+          "listed_count": 1,
+          "media_count": 763,
+          "tweet_count": 5388
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
